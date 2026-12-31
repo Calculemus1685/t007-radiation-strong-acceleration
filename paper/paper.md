@@ -71,12 +71,8 @@ reproducibility:
       what: "NA63 2021: spectra of diamond and silicon, read off the figures"
     - url: https://arxiv.org/abs/1906.09144
       what: "NA63 2019: silicon"
-    - url: https://arxiv.org/abs/1206.6577
-      what: "NA63 2012: germanium"
-    - url: https://arxiv.org/abs/hep-ph/0607235
-      what: tungsten data of 2001, second hand
-    - url: https://arxiv.org/abs/2305.00573
-      what: fields in ten advanced collider designs
+    - url: https://github.com/Calculemus1685/t007-radiation-strong-acceleration/blob/main/paper.json
+      what: "the other 3 sources, with addresses, under \"data\""
   code:
     - url: https://github.com/Calculemus1685/t007-radiation-strong-acceleration
       what: the analysis code that produced every number and figure here
