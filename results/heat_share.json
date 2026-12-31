@@ -1,0 +1,185 @@
+{
+ "runs": [
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 0,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 283.13173295748146,
+   "printed_heat_W_per_m": 282.71,
+   "own_over_printed": 1.0014917511141506,
+   "share_printed": 0.42344346209020606,
+   "photons_5_to_95_percent_of_heat_keV": [
+    2.874864686324435,
+    13.625940632297564
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.3214729521506819,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 1.9009420876522576,
+    "energy": 4.86741488390392,
+    "absorption": -0.2926271055463614
+   }
+  },
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 5.8,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 210.9688145600721,
+   "printed_heat_W_per_m": 210.74,
+   "own_over_printed": 1.001085767106729,
+   "share_printed": 0.3156466881287894,
+   "photons_5_to_95_percent_of_heat_keV": [
+    3.502906828283177,
+    14.551444111574488
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.4024147141442748,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 2.172481248850189,
+    "energy": 5.424830750114129,
+    "absorption": -0.4041459172635764
+   }
+  },
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 38.8,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 98.1783208869556,
+   "printed_heat_W_per_m": 98.21,
+   "own_over_printed": 0.9996774349552552,
+   "share_printed": 0.1470990853237563,
+   "photons_5_to_95_percent_of_heat_keV": [
+    5.2133310452359245,
+    16.913815747925387
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.6060807400704993,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 2.874958890090218,
+    "energy": 6.873600089609466,
+    "absorption": -0.6468119539919881
+   }
+  },
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 49.2,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 84.82937254690954,
+   "printed_heat_W_per_m": 84.86,
+   "own_over_printed": 0.9996390825702279,
+   "share_printed": 0.12710343529756601,
+   "photons_5_to_95_percent_of_heat_keV": [
+    5.540268026513557,
+    17.358185566357506
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.63887456852044,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 3.007613860228142,
+    "energy": 7.148293500367142,
+    "absorption": -0.6902426923717897
+   }
+  },
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 98.4,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 51.4060610777035,
+   "printed_heat_W_per_m": 51.43,
+   "own_over_printed": 0.9995345338849602,
+   "share_printed": 0.07703193114958544,
+   "photons_5_to_95_percent_of_heat_keV": [
+    6.65378902448346,
+    18.86481364817633
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.735185341286316,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 3.458501102164946,
+    "energy": 8.084607403839005,
+    "absorption": -0.8361918729415163
+   }
+  },
+  {
+   "E_GeV": 1.894,
+   "critical_energy_keV": 2.993933035693792,
+   "Al_um": 147.6,
+   "unfiltered_W_per_m": 667.6452119593107,
+   "own_heat_W_per_m": 36.26474729907603,
+   "printed_heat_W_per_m": 36.29,
+   "own_over_printed": 0.9993041416113537,
+   "share_printed": 0.05435521643823558,
+   "photons_5_to_95_percent_of_heat_keV": [
+    7.421692221736662,
+    19.899495482043797
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.788645863635883,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 3.769480116303403,
+    "energy": 8.732767434640444,
+    "absorption": -0.936122778829529
+   }
+  },
+  {
+   "E_GeV": 1.522,
+   "critical_energy_keV": 1.5513049657119828,
+   "Al_um": 0,
+   "unfiltered_W_per_m": 277.9940603460403,
+   "own_heat_W_per_m": 51.93462322485706,
+   "printed_heat_W_per_m": 51.91,
+   "own_over_printed": 1.000474344535871,
+   "share_printed": 0.18673060832804728,
+   "photons_5_to_95_percent_of_heat_keV": [
+    2.5003626005513895,
+    8.395225543443063
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.567999351501231,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 2.68287651644874,
+    "energy": 6.476129898338789,
+    "absorption": -0.537408312949339
+   }
+  },
+  {
+   "E_GeV": 1.522,
+   "critical_energy_keV": 1.5513049657119828,
+   "Al_um": 5.8,
+   "unfiltered_W_per_m": 277.9940603460403,
+   "own_heat_W_per_m": 30.740847525977557,
+   "printed_heat_W_per_m": 30.71,
+   "own_over_printed": 1.0010044782148342,
+   "share_printed": 0.11046998616363576,
+   "photons_5_to_95_percent_of_heat_keV": [
+    3.0360969170915277,
+    9.214931178273872
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.6689636167519539,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 3.1360326745935474,
+    "energy": 7.414454433028594,
+    "absorption": -0.7286439469360917
+   }
+  },
+  {
+   "E_GeV": 1.522,
+   "critical_energy_keV": 1.5513049657119828,
+   "Al_um": 38.8,
+   "unfiltered_W_per_m": 277.9940603460403,
+   "own_heat_W_per_m": 7.871036679187732,
+   "printed_heat_W_per_m": 7.88,
+   "own_over_printed": 0.9988625227395599,
+   "share_printed": 0.02834592937054542,
+   "photons_5_to_95_percent_of_heat_keV": [
+    4.538323681645929,
+    11.301401490922434
+   ],
+   "share_of_power_where_less_than_1_percent_passes": 0.8602828918903712,
+   "percent_change_of_heat_for_1_percent_more": {
+    "field": 4.331827132195509,
+    "energy": 9.910046415020158,
+    "absorption": -1.1399276364594035
+   }
+  }
+ ],
+ "share_printed_thickest_filter": 0.02394984598642565
+}

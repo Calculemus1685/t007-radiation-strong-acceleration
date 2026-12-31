@@ -1,0 +1,5424 @@
+{
+ "base": {
+  "grades": {
+   "I 1e-14": "entries without a usable error",
+   "I 1e-12": "entries without a usable error",
+   "I 1e-8": "relative or fitted only",
+   "I 1e-7": "tested",
+   "I 1e-6": "tested",
+   "I 1e-3": "entries without a usable error",
+   "II": "relative or fitted only",
+   "III": "relative or fitted only",
+   "IV": "relative or fitted only",
+   "V": "relative or fitted only"
+  },
+  "O1_met": [
+   "colliding beams: I 1e-4",
+   "colliding beams: III",
+   "colliding beams: V",
+   "colliding beams: VI",
+   "proton rings: I 1e-14",
+   "pulsars: II",
+   "pulsars: III"
+  ],
+  "covered": [
+   "storage rings: I 1e-6",
+   "storage rings: I 1e-7"
+  ]
+ },
+ "cases": {
+  "good up to 5%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "good up to 20%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "rough up to 20%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "rough up to 50%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "highest chi": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: I 1e-4"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "B counted as absolute": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "second hand left out": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "B absolute, second hand left out": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested",
+    "III": "tested",
+    "IV": "tested",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "B absolute, highest chi": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "II": "tested",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested"
+   },
+   "O1_met": [
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: II",
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "B absolute, 5% and 20%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested once, roughly"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "fixed",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ]
+   }
+  },
+  "protons with the electron's critical field": {
+   "grades": {
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-8",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "proton rings: I 1e-8"
+   ],
+   "O1_lost": [
+    "proton rings: I 1e-14"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "acceleration in decades": {
+   "grades": {
+    "a 1e17": "entries without a usable error",
+    "a 1e18": "entries without a usable error",
+    "a 1e19": "entries without a usable error",
+    "a 1e21": "relative or fitted only",
+    "a 1e22": "tested",
+    "a 1e23": "tested",
+    "a 1e26": "entries without a usable error",
+    "a 1e27": "relative or fitted only",
+    "a 1e28": "relative or fitted only",
+    "a 1e29": "relative or fitted only",
+    "a 1e30": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: a 1e26",
+    "colliding beams: a 1e28",
+    "colliding beams: a 1e29",
+    "colliding beams: a 1e30",
+    "colliding beams: a 1e32",
+    "colliding beams: a 1e33",
+    "pulsars: a 1e27",
+    "pulsars: a 1e28"
+   ],
+   "covered": [
+    "storage rings: a 1e22",
+    "storage rings: a 1e23"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "colliding beams: a 1e26",
+    "colliding beams: a 1e28",
+    "colliding beams: a 1e29",
+    "colliding beams: a 1e30",
+    "colliding beams: a 1e32",
+    "colliding beams: a 1e33",
+    "pulsars: a 1e27",
+    "pulsars: a 1e28"
+   ],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "a 1e17": [
+     null,
+     "entries without a usable error"
+    ],
+    "a 1e18": [
+     null,
+     "entries without a usable error"
+    ],
+    "a 1e19": [
+     null,
+     "entries without a usable error"
+    ],
+    "a 1e21": [
+     null,
+     "relative or fitted only"
+    ],
+    "a 1e22": [
+     null,
+     "tested"
+    ],
+    "a 1e23": [
+     null,
+     "tested"
+    ],
+    "a 1e26": [
+     null,
+     "entries without a usable error"
+    ],
+    "a 1e27": [
+     null,
+     "relative or fitted only"
+    ],
+    "a 1e28": [
+     null,
+     "relative or fitted only"
+    ],
+    "a 1e29": [
+     null,
+     "relative or fitted only"
+    ],
+    "a 1e30": [
+     null,
+     "relative or fitted only"
+    ]
+   }
+  },
+  "chi in decades throughout": {
+   "grades": {
+    "chi 1e-14": "entries without a usable error",
+    "chi 1e-12": "entries without a usable error",
+    "chi 1e-8": "relative or fitted only",
+    "chi 1e-7": "tested",
+    "chi 1e-6": "tested",
+    "chi 1e-3": "entries without a usable error",
+    "chi 1e-2": "relative or fitted only",
+    "chi 1e-1": "relative or fitted only",
+    "chi 1e0": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: chi 1e-2",
+    "colliding beams: chi 1e-4",
+    "colliding beams: chi 1e0",
+    "colliding beams: chi 1e1",
+    "colliding beams: chi 1e2",
+    "proton rings: chi 1e-14",
+    "pulsars: chi 1e-1",
+    "pulsars: chi 1e-2"
+   ],
+   "covered": [
+    "storage rings: chi 1e-6",
+    "storage rings: chi 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "colliding beams: chi 1e-2",
+    "colliding beams: chi 1e-4",
+    "colliding beams: chi 1e0",
+    "colliding beams: chi 1e1",
+    "colliding beams: chi 1e2",
+    "proton rings: chi 1e-14",
+    "pulsars: chi 1e-1",
+    "pulsars: chi 1e-2"
+   ],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "chi 1e-14": [
+     null,
+     "entries without a usable error"
+    ],
+    "chi 1e-12": [
+     null,
+     "entries without a usable error"
+    ],
+    "chi 1e-8": [
+     null,
+     "relative or fitted only"
+    ],
+    "chi 1e-7": [
+     null,
+     "tested"
+    ],
+    "chi 1e-6": [
+     null,
+     "tested"
+    ],
+    "chi 1e-3": [
+     null,
+     "entries without a usable error"
+    ],
+    "chi 1e-2": [
+     null,
+     "relative or fitted only"
+    ],
+    "chi 1e-1": [
+     null,
+     "relative or fitted only"
+    ],
+    "chi 1e0": [
+     null,
+     "relative or fitted only"
+    ]
+   }
+  },
+  "gamma in decades": {
+   "grades": {
+    "gamma 1e0": "entries without a usable error",
+    "gamma 1e2": "tested",
+    "gamma 1e3": "tested",
+    "gamma 1e4": "relative or fitted only",
+    "gamma 1e5": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: gamma 1e5",
+    "colliding beams: gamma 1e6",
+    "colliding beams: gamma 1e7",
+    "storage rings: gamma 1e5"
+   ],
+   "covered": [
+    "proton rings: gamma 1e2",
+    "storage rings: gamma 1e2",
+    "storage rings: gamma 1e3"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "colliding beams: gamma 1e5",
+    "colliding beams: gamma 1e6",
+    "colliding beams: gamma 1e7",
+    "storage rings: gamma 1e5"
+   ],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "gamma 1e0": [
+     null,
+     "entries without a usable error"
+    ],
+    "gamma 1e2": [
+     null,
+     "tested"
+    ],
+    "gamma 1e3": [
+     null,
+     "tested"
+    ],
+    "gamma 1e4": [
+     null,
+     "relative or fitted only"
+    ],
+    "gamma 1e5": [
+     null,
+     "relative or fitted only"
+    ]
+   }
+  },
+  "radiation over applied force (laboratory) in decades": {
+   "grades": {
+    "eta 1e-14": "entries without a usable error",
+    "eta 1e-12": "entries without a usable error",
+    "eta 1e-8": "relative or fitted only",
+    "eta 1e-7": "tested",
+    "eta 1e-6": "tested",
+    "eta 1e-5": "tested",
+    "eta 1e-4": "entries without a usable error",
+    "eta 1e-3": "relative or fitted only",
+    "eta 1e-1": "relative or fitted only",
+    "eta 1e0": "relative or fitted only",
+    "eta 1e1": "relative or fitted only",
+    "eta 1e2": "relative or fitted only",
+    "eta 1e3": "relative or fitted only",
+    "eta 1e4": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: eta 1e3",
+    "colliding beams: eta 1e4",
+    "colliding beams: eta 1e7",
+    "proton rings: eta 1e-14",
+    "storage rings: eta 1e-3"
+   ],
+   "covered": [
+    "storage rings: eta 1e-5",
+    "storage rings: eta 1e-6",
+    "storage rings: eta 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "colliding beams: eta 1e3",
+    "colliding beams: eta 1e4",
+    "colliding beams: eta 1e7",
+    "proton rings: eta 1e-14",
+    "storage rings: eta 1e-3"
+   ],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "eta 1e-14": [
+     null,
+     "entries without a usable error"
+    ],
+    "eta 1e-12": [
+     null,
+     "entries without a usable error"
+    ],
+    "eta 1e-8": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e-7": [
+     null,
+     "tested"
+    ],
+    "eta 1e-6": [
+     null,
+     "tested"
+    ],
+    "eta 1e-5": [
+     null,
+     "tested"
+    ],
+    "eta 1e-4": [
+     null,
+     "entries without a usable error"
+    ],
+    "eta 1e-3": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e-1": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e0": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e1": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e2": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e3": [
+     null,
+     "relative or fitted only"
+    ],
+    "eta 1e4": [
+     null,
+     "relative or fitted only"
+    ]
+   }
+  },
+  "region limits times 0.5": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "II": "entries without a usable error",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: III",
+    "pulsars: IV"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "pulsars: IV"
+   ],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "pulsars: II"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "entries without a usable error"
+    ]
+   }
+  },
+  "region limits times 2": {
+   "grades": {
+    "I 1e-15": "entries without a usable error",
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-9": "relative or fitted only",
+    "I 1e-8": "tested",
+    "I 1e-7": "tested",
+    "I 1e-6": "relative or fitted only",
+    "I 1e-4": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6"
+   ],
+   "covered": [
+    "storage rings: I 1e-7",
+    "storage rings: I 1e-8"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [
+    "storage rings: I 1e-6"
+   ],
+   "O1_lost": [
+    "proton rings: I 1e-14"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "I 1e-15": [
+     null,
+     "entries without a usable error"
+    ],
+    "I 1e-9": [
+     null,
+     "relative or fitted only"
+    ],
+    "I 1e-8": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "I 1e-6": [
+     "tested",
+     "relative or fitted only"
+    ],
+    "I 1e-4": [
+     null,
+     "entries without a usable error"
+    ]
+   }
+  },
+  "without alba_streak": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "without als_calorimetry": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "without atf_ring": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "without slc_ring": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "without surf2": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "energy only": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "motion only": {
+   "grades": {
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "III": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "ALS heat counted as fitted": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "ALS heat counted as fitted, energy only": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested once, roughly",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "I 1e-6": [
+     "tested",
+     "tested once, roughly"
+    ]
+   }
+  },
+  "only tests of the whole loss (heat behind filters and light at one wavelength left out)": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "LEP counted as absolute": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "fitted entries counted as absolute (A, B, C)": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "tested",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7",
+    "storage rings: I 1e-8"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "I 1e-8": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "II": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "without the tune scan of phase 4": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "shielded gold beams in the main list": {
+   "grades": {
+    "I 1e-17": "tested once, roughly",
+    "I 1e-15": "entries without a usable error",
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "I 1e-17": [
+     null,
+     "tested once, roughly"
+    ],
+    "I 1e-15": [
+     null,
+     "entries without a usable error"
+    ]
+   }
+  },
+  "one design is regular use": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: I 1e-5",
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-8"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [
+    "colliding beams: I 1e-5",
+    "colliding beams: IV",
+    "storage rings: I 1e-8"
+   ],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "three designs are regular use": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: V",
+    "colliding beams: VI",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "proton rings: I 1e-14",
+    "pulsars: II"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "built machines only": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI"
+   ],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "closed crystal measurements assumed absolute, 10%": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "tested",
+    "V": "tested"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "colliding beams: IV",
+    "colliding beams: V",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, inclusion",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: V"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: V"
+   ],
+   "changed_grades": {
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "crystals at the chi weighted with the radiated power": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "the same, B counted as absolute": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, coordinates",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "SPS protons with the spread of the two pressures as error": {
+   "grades": {
+    "I 1e-14": "tested",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "proton rings: I 1e-14",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [
+    "proton rings: I 1e-14"
+   ],
+   "O1_lost_because_tested": [
+    "proton rings: I 1e-14"
+   ],
+   "changed_grades": {
+    "I 1e-14": [
+     "entries without a usable error",
+     "tested"
+    ]
+   }
+  },
+  "SLC collisions, 'about 20%' taken as an absolute error": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "tested once, roughly",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {
+    "I 1e-3": [
+     "entries without a usable error",
+     "tested once, roughly"
+    ]
+   }
+  },
+  "all errors doubled": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "relative or fitted only",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: III",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "covered": [
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [],
+   "O1_lost_because_tested": [],
+   "changed_grades": {}
+  },
+  "Poder 2018 as absolute, error of the prediction only": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "relative or fitted only",
+    "III": "tested",
+    "IV": "relative or fitted only",
+    "V": "relative or fitted only"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: V",
+    "colliding beams: VI",
+    "proton rings: I 1e-14",
+    "pulsars: II"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ]
+   }
+  },
+  "B absolute, common error of 10% added to it": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested once, roughly",
+    "III": "tested",
+    "IV": "tested",
+    "V": "tested once, roughly"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ]
+   }
+  },
+  "B absolute, common error of 20% added to it": {
+   "grades": {
+    "I 1e-14": "entries without a usable error",
+    "I 1e-12": "entries without a usable error",
+    "I 1e-8": "relative or fitted only",
+    "I 1e-7": "tested",
+    "I 1e-6": "tested",
+    "I 1e-3": "entries without a usable error",
+    "II": "tested once, roughly",
+    "III": "tested once, roughly",
+    "IV": "tested",
+    "V": "tested once, roughly"
+   },
+   "O1_met": [
+    "colliding beams: I 1e-4",
+    "colliding beams: VI",
+    "proton rings: I 1e-14"
+   ],
+   "covered": [
+    "colliding beams: III",
+    "colliding beams: IV",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III",
+    "storage rings: I 1e-6",
+    "storage rings: I 1e-7"
+   ],
+   "kind": "added, errors",
+   "O1_gained": [],
+   "O1_lost": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "O1_lost_because_tested": [
+    "colliding beams: III",
+    "colliding beams: V",
+    "pulsars: II",
+    "pulsars: III"
+   ],
+   "changed_grades": {
+    "II": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ],
+    "III": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ],
+    "IV": [
+     "relative or fitted only",
+     "tested"
+    ],
+    "V": [
+     "relative or fitted only",
+     "tested once, roughly"
+    ]
+   }
+  }
+ },
+ "O1_stability_fixed": {
+  "colliding beams: I 1e-4": {
+   "fixed": 8,
+   "tested in": 0,
+   "of": 10
+  },
+  "colliding beams: III": {
+   "fixed": 6,
+   "tested in": 4,
+   "of": 10
+  },
+  "colliding beams: V": {
+   "fixed": 7,
+   "tested in": 3,
+   "of": 10
+  },
+  "colliding beams: VI": {
+   "fixed": 10,
+   "tested in": 0,
+   "of": 10
+  },
+  "proton rings: I 1e-14": {
+   "fixed": 10,
+   "tested in": 0,
+   "of": 10
+  },
+  "pulsars: II": {
+   "fixed": 6,
+   "tested in": 4,
+   "of": 10
+  },
+  "pulsars: III": {
+   "fixed": 6,
+   "tested in": 4,
+   "of": 10
+  }
+ },
+ "damping": {
+  "limit": {
+   "errors x 1, common error 0%": [
+    "slc_damping_1995_pv",
+    "slc_damping_1992_tune8.305_h",
+    "slc_damping_1992_tune8.272_v",
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.213a_h",
+    "slc_damping_1992_tune8.213b_h",
+    "slc_damping_1992_tune8.186_h",
+    "atf_damping_off_vertical_first_set"
+   ],
+   "errors x 1.5, common error 0%": [
+    "slc_damping_1992_tune8.305_h",
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.213a_h",
+    "slc_damping_1992_tune8.186_h"
+   ],
+   "errors x 2, common error 0%": [
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.186_h"
+   ],
+   "errors x 1, common error 3%": [
+    "slc_damping_1995_pv",
+    "slc_damping_1992_tune8.305_h",
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.213a_h",
+    "slc_damping_1992_tune8.213b_h",
+    "slc_damping_1992_tune8.186_h"
+   ],
+   "errors x 1, common error 5%": [
+    "slc_damping_1992_tune8.305_h",
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.213a_h",
+    "slc_damping_1992_tune8.213b_h",
+    "slc_damping_1992_tune8.186_h"
+   ],
+   "errors x 1, common error 10%": [
+    "slc_damping_1992_tune8.229_h",
+    "slc_damping_1992_tune8.213a_h",
+    "slc_damping_1992_tune8.213b_h",
+    "slc_damping_1992_tune8.186_h"
+   ]
+  },
+  "usual settings only": [
+   "slc_damping_1995_pv",
+   "atf_damping_off_vertical_first_set"
+  ],
+  "vertical": {
+   "all": {
+    "n": 15,
+    "R": 0.9510287251585349,
+    "err": 0.005902554156788529,
+    "chi2": 42.92440202652745,
+    "scale": 1.751007914368331,
+    "err_scaled": 0.010335419043524405,
+    "sigma": -8.296624400327314,
+    "sigma_scaled": -4.738199257837329,
+    "common_error_for_2_sigma": 0.02219742221732812,
+    "common_error_for_3_sigma": 0.012635038488052417,
+    "range": [
+     0.8537170263788969,
+     1.0193236714975846
+    ]
+   },
+   "usual settings": {
+    "n": 9,
+    "R": 0.9273150812986557,
+    "err": 0.009057138648531816,
+    "chi2": 16.338013213475126,
+    "scale": 1.4290737040770118,
+    "err_scaled": 0.012943318676796423,
+    "sigma": -8.025152481587185,
+    "sigma_scaled": -5.615632320916818,
+    "common_error_for_2_sigma": 0.03395945896633441,
+    "common_error_for_3_sigma": 0.020481243238357996,
+    "range": [
+     0.8537170263788969,
+     1.0193236714975846
+    ]
+   },
+   "SLC": {
+    "n": 11,
+    "R": 0.956773837421728,
+    "err": 0.007145464480968335,
+    "chi2": 34.16212636042403,
+    "scale": 1.8482999312996804,
+    "err_scaled": 0.013206961509278081,
+    "sigma": -6.049454544684008,
+    "sigma_scaled": -3.2729831572466574,
+    "common_error_for_2_sigma": 0.017108519822101768,
+    "common_error_for_3_sigma": 0.005760851021962644,
+    "range": [
+     0.8537170263788969,
+     1.0130548302872062
+    ]
+   },
+   "SLC, usual settings": {
+    "n": 5,
+    "R": 0.8935853310659666,
+    "err": 0.01803756271882088,
+    "chi2": 4.935280947011969,
+    "scale": 1.1107746111398982,
+    "err_scaled": 0.020035666714909788,
+    "sigma": -5.899614631581985,
+    "sigma_scaled": -5.311261683887145,
+    "common_error_for_2_sigma": 0.049290896729254574,
+    "common_error_for_3_sigma": 0.029271203706679665,
+    "range": [
+     0.8537170263788969,
+     0.9822784810126581
+    ]
+   },
+   "ATF": {
+    "n": 4,
+    "R": 0.9386864814807613,
+    "err": 0.010473172659164863,
+    "chi2": 6.727049511314596,
+    "scale": 1.4974477744164787,
+    "err_scaled": 0.015683029089545938,
+    "sigma": -5.854340467268482,
+    "sigma_scaled": -3.9095456731703284,
+    "common_error_for_2_sigma": 0.026341592337569747,
+    "common_error_for_3_sigma": 0.013105261625253732,
+    "range": [
+     0.9163987138263665,
+     1.0193236714975846
+    ]
+   },
+   "without the two beyond the limit": {
+    "n": 7,
+    "R": 0.9437163011859582,
+    "err": 0.011422419082572077,
+    "chi2": 7.288410120952205,
+    "scale": 1.1021501804013376,
+    "err_scaled": 0.012589221252476496,
+    "sigma": -4.927476255876262,
+    "sigma_scaled": -4.470784783687073,
+    "common_error_for_2_sigma": 0.02516893315783642,
+    "common_error_for_3_sigma": 0.013910261306338333,
+    "range": [
+     0.8661800486618004,
+     1.0193236714975846
+    ]
+   },
+   "SLC 1992, seven tunes": {
+    "n": 7,
+    "R": 0.965824549019967,
+    "err": 0.007590000058221543,
+    "chi2": 17.159235759826036,
+    "scale": 1.691115793385442,
+    "err_scaled": 0.012835568970254875,
+    "sigma": -4.502694429233101,
+    "sigma_scaled": -2.6625583220526634,
+    "common_error_for_2_sigma": 0.011280005834749852,
+    "common_error_for_3_sigma": 0.0,
+    "range": [
+     0.8818181818181817,
+     1.0130548302872062
+    ]
+   }
+  },
+  "horizontal and longitudinal": {
+   "usual settings": {
+    "n": 10,
+    "R": 0.9932014612026023,
+    "err": 0.015911725123638126,
+    "chi2": 4.061159511290138,
+    "scale": 1,
+    "err_scaled": 0.015911725123638126,
+    "sigma": -0.42726597804897354,
+    "sigma_scaled": -0.42726597804897354,
+    "common_error_for_2_sigma": 0.0,
+    "common_error_for_3_sigma": 0.0,
+    "range": [
+     0.8367346938775511,
+     1.0602409638554218
+    ]
+   },
+   "SLC 1992 horizontal, seven tunes": {
+    "n": 7,
+    "R": 0.7790496987200428,
+    "err": 0.013383547398698634,
+    "chi2": 256.38971598311184,
+    "scale": 6.536942659265005,
+    "err_scaled": 0.08748748192284829,
+    "sigma": -16.50909842493938,
+    "sigma_scaled": -2.525507608903459,
+    "common_error_for_2_sigma": 0.06745887203122548,
+    "common_error_for_3_sigma": 0.0,
+    "range": [
+     0.4124597207303974,
+     1.0267379679144384
+    ]
+   }
+  },
+  "tune scan": {
+   "horizontal_ms": [
+    3.74,
+    9.31
+   ],
+   "horizontal_predicted_ms": 3.84,
+   "vertical_ms": [
+    3.83,
+    4.4
+   ],
+   "vertical_predicted_ms": 3.88,
+   "horizontal_beyond_limit": 5,
+   "vertical_beyond_limit": 1,
+   "n": 7
+  },
+  "energy": {
+   "SURF II": {
+    "R": 0.99407920034488,
+    "err": 0.013415857335371323
+   },
+   "heat, NIST tables": 1.0010029761904762,
+   "heat, Biggs tables": {
+    "als_heat_1.5GeV": 0.961,
+    "als_heat_1.9GeV": 0.9917142857142858,
+    "als_heat_1.9GeV_filters": 0.954
+   },
+   "three places, NIST tables": {
+    "R": 0.9958504465556078,
+    "err": 0.01216305040431917
+   },
+   "three places, Biggs tables": {
+    "R": 0.9905742207270252,
+    "err": 0.01216305040431917
+   },
+   "total power, two places": {
+    "R": 1.0040275182254044,
+    "err": 0.028825567512616904
+   },
+   "total power, two places, Biggs tables": {
+    "R": 0.9743932576498503,
+    "err": 0.028825567512616904
+   },
+   "weights of the two places": {
+    "heat": 0.923237047138261,
+    "ALBA": 0.07676295286173897
+   },
+   "highest absolute chi without ALBA": 1.0538306676267173e-06,
+   "weights of the three places": {
+    "SURF II": 0.821955205694073,
+    "heat": 0.16437755015334302,
+    "ALBA": 0.013667244152583876
+   }
+  },
+  "chance": {
+   "n_usual": 26,
+   "n_all": 38,
+   "p_of_4.36_sigma": 1.3185726795647927e-05,
+   "expected_among_usual": 0.0003428288966868461
+  },
+  "SLC loss per turn": {
+   "tau_1.153_from_84.4": 3.8976488832631007,
+   "tau_1.153_from_84.0": 3.9162091160405437,
+   "energy_1995_from_prediction_GeV": 1.1883568642716538,
+   "loss_needed_for_measured_vertical_keV": 72.0537170263789,
+   "measured_keV": 84.0,
+   "energy_error_needed_percent": {
+    "slc_damping_1995_pv": -5.135297810200601,
+    "atf_damping_off_vertical_first_set": -2.8681880614462862
+   }
+  },
+  "damping added by the wigglers, ATF": {
+   "horizontal": {
+    "R": 0.8152292775388201,
+    "err": 0.30004036675031126
+   },
+   "vertical_first_set": {
+    "R": 1.047543915689393,
+    "err": 0.07989518121908633
+   },
+   "vertical_second_set": {
+    "R": 1.2958864309645228,
+    "err": 0.16996037929725083
+   }
+  },
+  "sum of rates": {
+   "x+y+z": {
+    "n": 3,
+    "R": 0.9400345573160431,
+    "err_scaled": 0.028371355753225334,
+    "sigma_scaled": -2.1135910178398802,
+    "chi2": 0.41924530908182345,
+    "energy_error_that_does_it_percent": 2.0401887223472026
+   },
+   "x+y": {
+    "n": 7,
+    "R": 0.9580888830931352,
+    "err_scaled": 0.010639159407044393,
+    "sigma_scaled": -3.9393259658384867,
+    "chi2": 5.442190643938504,
+    "energy_error_that_does_it_percent": 1.4170218971105375
+   },
+   "x+y, SLC": {
+    "n": 5,
+    "R": 0.9398886439439691,
+    "err_scaled": 0.01500025419048842,
+    "sigma_scaled": -4.007355828286376,
+    "chi2": 2.3834710958044325,
+    "energy_error_that_does_it_percent": 2.0452574672152
+   },
+   "x+y, ATF": {
+    "n": 2,
+    "R": 0.9765130607527768,
+    "err_scaled": 0.015092254762862642,
+    "sigma_scaled": -1.556224673931247,
+    "chi2": 0.09627264301030561,
+    "energy_error_that_does_it_percent": 0.7891085183866164
+   }
+  }
+ },
+ "class_B": {
+  "rows": [
+   {
+    "id": "ge_pairs_10GeV",
+    "chi": 0.0482,
+    "chi_power": 0.07149907233938328,
+    "reading": 0.0,
+    "quantum": {
+     "R": 43.57032085639965,
+     "err": 61.81645822898835,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 6.104916011536938,
+     "err": 8.661498887337773,
+     "model": 7.41781575774323,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 6.204944629992937,
+     "err": 8.803416935976161,
+     "model": 7.539356145982149,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 7.21154272462419,
+     "err": 10.231552599131659,
+     "model": 8.762429353534799,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 7.306312790837722,
+     "err": 10.366009948177936,
+     "model": 8.87758030552048,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": 0.4476523280228994,
+     "classical, no loss, to E": 0.44906596730987347,
+     "classical": 0.46110861420187643,
+     "classical, to E": 0.46207150421426296,
+     "quantum": 0.6886567441102056
+    },
+    "sigma, printed error only": {
+     "classical, no loss": 0.5893802075065557,
+     "classical, no loss, to E": 0.5912414086310442,
+     "classical": 0.6070967885315233,
+     "classical, to E": 0.6083645320006856,
+     "quantum": 0.6886567441102056
+    }
+   },
+   {
+    "id": "ge_pairs_20GeV",
+    "chi": 0.0964,
+    "chi_power": 0.13774050557819645,
+    "reading": 0.0,
+    "quantum": {
+     "R": 1.9763918851950388,
+     "err": 0.8186569796418756,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.715707135090537,
+     "err": 0.2964587367062266,
+     "model": 0.16908590213230826,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.7706694951310302,
+     "err": 0.31922513237997685,
+     "model": 0.18207076671604883,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.8519458910266443,
+     "err": 0.3528912738362876,
+     "model": 0.20127232563348801,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.9008650117951901,
+     "err": 0.37315445137466413,
+     "model": 0.2128294741669067,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -0.8329987200211496,
+     "classical, no loss, to E": -0.6240327449429419,
+     "classical": -0.36443675686649074,
+     "classical, to E": -0.23077085558130866,
+     "quantum": 1.192675210101018
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -0.9589626808373699,
+     "classical, no loss, to E": -0.718397399224806,
+     "classical": -0.4195459620292016,
+     "classical, to E": -0.26566744102772033,
+     "quantum": 1.192675210101018
+    }
+   },
+   {
+    "id": "ge_pairs_50GeV",
+    "chi": 0.241,
+    "chi_power": 0.3213589228637171,
+    "reading": 0.0,
+    "quantum": {
+     "R": 1.1905029593593273,
+     "err": 0.2651905186791826,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.14664501523197623,
+     "err": 0.032665914305675114,
+     "model": 0.015465616028898748,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.25886972852118084,
+     "err": 0.05766453332784257,
+     "model": 0.027301165446916967,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.219827291440154,
+     "err": 0.048967634207500416,
+     "model": 0.023183634825283288,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.34014495959153435,
+     "err": 0.07576899960730189,
+     "model": 0.03587269114389152,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -23.611144406195056,
+     "classical, no loss, to E": -11.616302067408979,
+     "classical": -14.40004196921281,
+     "classical, to E": -7.871166720138473,
+     "quantum": 0.7183626334310635
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -26.12371344584617,
+     "classical, no loss, to E": -12.852445493059667,
+     "classical": -15.932415792314227,
+     "classical, to E": -8.70877329552171,
+     "quantum": 0.7183626334310635
+    }
+   },
+   {
+    "id": "ge_pairs_100GeV",
+    "chi": 0.482,
+    "chi_power": 0.6014202931060574,
+    "reading": 0.0,
+    "quantum": {
+     "R": 1.0420403352708567,
+     "err": 0.1085665284188817,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.18552918468975552,
+     "err": 0.01932963515938827,
+     "model": 0.006032179258829132,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.42523952708075247,
+     "err": 0.04430421514311558,
+     "model": 0.013825970612549476,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.3211779315599818,
+     "err": 0.03346240241761936,
+     "model": 0.010442577324907219,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.5616740401541258,
+     "err": 0.058518848626613655,
+     "model": 0.01826191658690323,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -40.222768244132965,
+     "classical, no loss, to E": -12.384028212147632,
+     "classical": -19.365063331819098,
+     "classical, to E": -7.150254606242443,
+     "quantum": 0.3872310912314769
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -42.13586074410006,
+     "classical, no loss, to E": -12.9730426566096,
+     "classical": -20.286112753296813,
+     "classical, to E": -7.490338072826145,
+     "quantum": 0.3872310912314769
+    }
+   },
+   {
+    "id": "ge_pairs_120GeV",
+    "chi": 0.5783999999999999,
+    "chi_power": 0.7079021740606661,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.8707079180392321,
+     "err": 0.057472685907035075,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.15103060844248947,
+     "err": 0.009969054537726727,
+     "model": 0.011315860196411618,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.3825932858877674,
+     "err": 0.025253777178786806,
+     "model": 0.02866552800017546,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.2777171596097153,
+     "err": 0.018331234567369493,
+     "model": 0.020807759332339148,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.5084589729806244,
+     "err": 0.03356177455757599,
+     "model": 0.03809592448308711,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.02959731388266127,
+    "sigma": {
+     "classical, no loss": -56.294692350148125,
+     "classical, no loss, to E": -16.1612293328653,
+     "classical": -26.046236034728437,
+     "classical, to E": -9.68153558523299,
+     "quantum": -2.249626582093349
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -85.16047217363338,
+     "classical, no loss, to E": -24.448093833300103,
+     "classical": -39.40175647940177,
+     "classical, to E": -14.645859269930016,
+     "quantum": -2.249626582093349
+    }
+   },
+   {
+    "id": "ge_pairs_150GeV",
+    "chi": 0.723,
+    "chi_power": 0.863414265249925,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.904610136781358,
+     "err": 0.1300571147870915,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.14670394183408084,
+     "err": 0.021091839044299156,
+     "model": 0.018269601134261706,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.4262869402805692,
+     "err": 0.06128789328137731,
+     "model": 0.0530871377435721,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.294288411046638,
+     "err": 0.04231027279020439,
+     "model": 0.03664885769966891,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.5720212052813068,
+     "err": 0.08224032047730916,
+     "model": 0.0712359813252225,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -30.5794921609309,
+     "classical, no loss, to E": -7.075628470819999,
+     "classical": -12.607425246082986,
+     "classical, to E": -3.9335297134703,
+     "quantum": -0.733445943151967
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -40.4562189372744,
+     "classical, no loss, to E": -9.360952530795457,
+     "classical": -16.67943840619121,
+     "classical, to E": -5.204002030084213,
+     "quantum": -0.733445943151967
+    }
+   },
+   {
+    "id": "ge_glass_10GeV",
+    "chi": 0.0482,
+    "chi_power": 0.07149907233938328,
+    "reading": 0.0,
+    "quantum": {
+     "R": 3.7531535147020074,
+     "err": 2.4480982932354287,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 1.1266380754900625,
+     "err": 0.7348808778796406,
+     "model": 0.0720490866160073,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 1.1364718865419567,
+     "err": 0.7412952534062045,
+     "model": 0.0726779639100178,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 1.287053297961257,
+     "err": 0.8395161481403333,
+     "model": 0.08230772291615703,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 1.2957744180062922,
+     "err": 0.8452047401506836,
+     "model": 0.08286544304579141,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": 0.17150234350898724,
+     "classical, no loss, to E": 0.18322075973181015,
+     "classical": 0.34029548769616297,
+     "classical, to E": 0.3482742681028622,
+     "quantum": 1.1246090576957246
+    },
+    "sigma, printed error only": {
+     "classical, no loss": 0.17232463015700258,
+     "classical, no loss, to E": 0.1840992316015476,
+     "classical": 0.3419270714412432,
+     "classical, to E": 0.34994410697881484,
+     "quantum": 1.1246090576957246
+    }
+   },
+   {
+    "id": "ge_glass_20GeV",
+    "chi": 0.0964,
+    "chi_power": 0.13774050557819645,
+    "reading": 0.0,
+    "quantum": {
+     "R": 1.268199550019308,
+     "err": 0.2548737563205789,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.5528646231909554,
+     "err": 0.11111081315814607,
+     "model": 0.04523436511506142,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.5881338280843942,
+     "err": 0.11819896796272238,
+     "model": 0.04812002649498423,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.6458706928210336,
+     "err": 0.12980251378749139,
+     "model": 0.052843950418751014,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.6761703045317214,
+     "err": 0.13589191497963063,
+     "model": 0.05532300883825213,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -3.727194608340841,
+     "classical, no loss, to E": -3.2273183084777597,
+     "classical": -2.5268422486104587,
+     "classical, to E": -2.207102058336513,
+     "quantum": 1.052283898864691
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -4.024229182560553,
+     "classical, no loss, to E": -3.4845158042792748,
+     "classical": -2.7282160941716107,
+     "classical, to E": -2.3829945697418324,
+     "quantum": 1.052283898864691
+    }
+   },
+   {
+    "id": "ge_glass_50GeV",
+    "chi": 0.241,
+    "chi_power": 0.3213589228637171,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.7093232088060247,
+     "err": 0.0566753682502236,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.25780532596828554,
+     "err": 0.020598806869319815,
+     "model": 0.04589286635038124,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.3551487142375661,
+     "err": 0.02837660450570686,
+     "model": 0.06322131792971335,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.34143660918718005,
+     "err": 0.02728099873168389,
+     "model": 0.06078037609852259,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.4255121867358634,
+     "err": 0.033998689989020045,
+     "model": 0.0757469763007523,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.13383255160239613,
+    "sigma": {
+     "classical, no loss": -14.754264951474108,
+     "classical, no loss, to E": -9.305526561252833,
+     "classical": -9.885055903889903,
+     "classical, to E": -6.919272699454972,
+     "quantum": -5.128802867422541
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -36.03095454703985,
+     "classical, no loss, to E": -22.724751498465817,
+     "classical": -24.140002984860324,
+     "classical, to E": -16.897351440589883,
+     "quantum": -5.128802867422541
+    }
+   },
+   {
+    "id": "ge_glass_100GeV",
+    "chi": 0.482,
+    "chi_power": 0.6014202931060574,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.7521998016783141,
+     "err": 0.050811437254590794,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.19420670833503342,
+     "err": 0.013118751099068066,
+     "model": 0.031872630440800194,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.389273827596686,
+     "err": 0.02629562334588641,
+     "model": 0.06388646897748165,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.3136700609953754,
+     "err": 0.02118855467303918,
+     "model": 0.051478602465172336,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.48640247593709646,
+     "err": 0.032856707528254474,
+     "model": 0.07982693540270809,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.11300191332977286,
+    "sigma": {
+     "classical, no loss": -23.378767129521624,
+     "classical, no loss, to E": -8.840025370350554,
+     "classical": -12.328835574136756,
+     "classical, to E": -5.949621383395138,
+     "quantum": -4.87685867022581
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -61.423018516008646,
+     "classical, no loss, to E": -23.225392468167282,
+     "classical": -32.3915410746693,
+     "classical, to E": -15.631436096305316,
+     "quantum": -4.87685867022581
+    }
+   },
+   {
+    "id": "ge_glass_120GeV",
+    "chi": 0.5783999999999999,
+    "chi_power": 0.7079021740606661,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.6423131141413462,
+     "err": 0.024859180719021007,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.14849696177600116,
+     "err": 0.005747216937879335,
+     "model": 0.01955352078780322,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.3362251858023971,
+     "err": 0.01301278531004568,
+     "model": 0.044272866470407936,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.25743470878386776,
+     "err": 0.009963389829836833,
+     "model": 0.03389803312811575,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.42529220034952225,
+     "err": 0.01645990940261624,
+     "model": 0.056000875579993926,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.17710730705646918,
+    "sigma": {
+     "classical, no loss": -41.7799854436386,
+     "classical, no loss, to E": -14.384347892977269,
+     "classical": -21.016829245698407,
+     "classical, to E": -9.84598849016126,
+     "quantum": -14.388522691134774
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -148.15919555982427,
+     "classical, no loss, to E": -51.00943405906947,
+     "classical": -74.52938245901125,
+     "classical, to E": -34.91561135562083,
+     "quantum": -14.388522691134774
+    }
+   },
+   {
+    "id": "ge_glass_150GeV",
+    "chi": 0.723,
+    "chi_power": 0.863414265249925,
+    "reading": 0.0,
+    "quantum": {
+     "R": 0.6795451100170024,
+     "err": 0.09211519399621795,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.13589410662018603,
+     "err": 0.01842101695639891,
+     "model": 0.012072441769458288,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.36127800076475153,
+     "err": 0.04897275050096117,
+     "model": 0.032094899001093996,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.2598581672338636,
+     "err": 0.03522486606613958,
+     "model": 0.023085052547694343,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.46423570539260317,
+     "err": 0.06292909982258688,
+     "model": 0.04124136550174057,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.13110158337542271,
+    "sigma": {
+     "classical, no loss": -39.23388412830506,
+     "classical, no loss, to E": -10.908507098555894,
+     "classical": -17.57411811807344,
+     "classical, to E": -7.120822956437649,
+     "quantum": -3.4788494284249656
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -46.908696486468926,
+     "classical, no loss, to E": -13.042395877330035,
+     "classical": -21.01191332782976,
+     "classical, to E": -8.513776553579385,
+     "quantum": -3.4788494284249656
+    }
+   },
+   {
+    "id": "w_35GeV",
+    "chi": 0.7000000000000001,
+    "chi_power": 1.1427077457058639,
+    "reading": 0.0046455653259729335,
+    "quantum": {
+     "R": 0.9152899111180661,
+     "err": 0.07748099248495394,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.11307179223299892,
+     "err": 0.009571737411115378,
+     "model": 0.0008541542911801843,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.38176854331508486,
+     "err": 0.032317416893031074,
+     "model": 0.0028839132472424167,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.4502504283500139,
+     "err": 0.03811453576792969,
+     "model": 0.003401231446728971,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.7364674037122692,
+     "err": 0.06234333480496894,
+     "model": 0.005563339722244004,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -92.15682469715057,
+     "classical, no loss, to E": -19.025858795730795,
+     "classical": -14.345116384605493,
+     "classical, to E": -4.204110497889815,
+     "quantum": -1.09165893600031
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -92.66115122809757,
+     "classical, no loss, to E": -19.12997745863255,
+     "classical": -14.4236197706114,
+     "classical, to E": -4.22711741539252,
+     "quantum": -1.0933015461615796
+    }
+   },
+   {
+    "id": "w_70GeV",
+    "chi": 1.4000000000000001,
+    "chi_power": 2.088051903092943,
+    "reading": 0.0046455653259729335,
+    "quantum": {
+     "R": 0.9013310905891655,
+     "err": 0.13864070636522766,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.06275604114204983,
+     "err": 0.009652992073014887,
+     "model": 0.0008245916536056274,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.387671374915527,
+     "err": 0.05963073260985071,
+     "model": 0.005093861471815587,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.4365984327405896,
+     "err": 0.06715658179897062,
+     "model": 0.005736745292780409,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 0.886891618275885,
+     "err": 0.13641965944700166,
+     "model": 0.011653434677750216,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -96.69752292447684,
+     "classical, no loss, to E": -10.226783592866008,
+     "classical": -8.355147411681706,
+     "classical, to E": -0.8257383907905123,
+     "quantum": -0.7113635131872746
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -97.09362151845464,
+     "classical, no loss, to E": -10.268675199595306,
+     "classical": -8.38937230226995,
+     "classical, to E": -0.8291208333360266,
+     "quantum": -0.7116878729029728
+    }
+   },
+   {
+    "id": "w_110GeV",
+    "chi": 2.2,
+    "chi_power": 3.083281892190514,
+    "reading": 0.0046455653259729335,
+    "quantum": {
+     "R": 1.0677403604287992,
+     "err": 0.0791536758172903,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.050075283557747895,
+     "err": 0.003712178454692005,
+     "model": 0.0007584524637239016,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.473659759597976,
+     "err": 0.03511332197263508,
+     "model": 0.007174166297424214,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.516874315220583,
+     "err": 0.03831690128190311,
+     "model": 0.007828704501744149,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 1.2267894347522512,
+     "err": 0.09094429396249447,
+     "model": 0.018581252129811092,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -250.24343955940301,
+     "classical, no loss, to E": -14.65875257122851,
+     "classical": -12.33025633752096,
+     "classical, to E": 2.43865139006592,
+     "quantum": 0.8541326774578663
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -255.89414087611965,
+     "classical, no loss, to E": -14.989759180638549,
+     "classical": -12.608683599568499,
+     "classical, to E": 2.4937181308568896,
+     "quantum": 0.8558081444652503
+    }
+   },
+   {
+    "id": "w_149GeV",
+    "chi": 2.98,
+    "chi_power": 4.001853970750401,
+    "reading": 0.0046455653259729335,
+    "quantum": {
+     "R": 1.0007457984252848,
+     "err": 0.05135225726195064,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.035976283715050954,
+     "err": 0.0018460865682087125,
+     "model": 0.0005044689554148636,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.4546723230836522,
+     "err": 0.023331049844646068,
+     "model": 0.006375535441591526,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.4847498811202522,
+     "err": 0.024874449277885905,
+     "model": 0.0067972909070624,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 1.285359900939644,
+     "err": 0.06595694172397364,
+     "model": 0.018023656131216842,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -501.819624571533,
+     "classical, no loss, to E": -22.461318377708707,
+     "classical": -19.90566137617075,
+     "classical, to E": 4.15761643691974,
+     "quantum": 0.01446403365714312
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -522.1985430620173,
+     "classical, no loss, to E": -23.373473570521206,
+     "classical": -20.71403121828389,
+     "classical, to E": 4.326457435425982,
+     "quantum": 0.014523186809109743
+    }
+   },
+   {
+    "id": "w_243GeV",
+    "chi": 4.86,
+    "chi_power": 6.087289877575408,
+    "reading": 0.0046455653259729335,
+    "quantum": {
+     "R": 1.0593292096545857,
+     "err": 0.06224460681046129,
+     "how": "quoted curve (read off)"
+    },
+    "classical, no loss": {
+     "R": 0.025430557418408533,
+     "err": 0.001494261682820809,
+     "model": 0.00032519236582523943,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, no loss, to E": {
+     "R": 0.502047396749349,
+     "err": 0.029499557386006993,
+     "model": 0.0064199135716601395,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical": {
+     "R": 0.512750316874738,
+     "err": 0.030128445033828815,
+     "model": 0.0065567767893847505,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "classical, to E": {
+     "R": 1.6417252983868553,
+     "err": 0.09646533368243244,
+     "model": 0.02099350498039453,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "common_error_needed_for_2_sigma": 0.0,
+    "sigma": {
+     "classical, no loss": -635.3977477085508,
+     "classical, no loss, to E": -16.44493072612838,
+     "classical": -15.75557976074278,
+     "classical, to E": 6.480931492523917,
+     "quantum": 0.9501971332380679
+    },
+    "sigma, printed error only": {
+     "classical, no loss": -652.2080126834527,
+     "classical, no loss, to E": -16.88000252799905,
+     "classical": -16.17241389584389,
+     "classical, to E": 6.65239287410169,
+     "quantum": 0.953162252839781
+    }
+   },
+   {
+    "id": "c_el_2021_1.5mm",
+    "chi": 0.0576,
+    "chi_power": 0.21492116490811078,
+    "reading": 0.018506611313371613,
+    "quantum": {
+     "R": 0.9513767626506475,
+     "err": 0.016486158755529834,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.5973431274966504,
+     "err": 0.010351202612934426,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.003043579441754712,
+    "sigma": {
+     "quantum light, no loss": -26.587660555596976,
+     "quantum": -2.01585928018015
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -38.89952574208204,
+     "quantum": -2.949336960196573
+    }
+   },
+   {
+    "id": "si_pos_2019_6.2mm_100microrad",
+    "chi": 0.0139,
+    "chi_power": 0.026336987514890206,
+    "reading": 0.011051579290133895,
+    "quantum": {
+     "R": 0.8906843072437919,
+     "err": 0.010437977431493196,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.7115618465088385,
+     "err": 0.008338831654005938,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.05274120714168158,
+    "sigma": {
+     "quantum light, no loss": -25.164797474479055,
+     "quantum": -7.61924777753849
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -34.589756150383145,
+     "quantum": -10.472880735149285
+    }
+   },
+   {
+    "id": "si_pos_2019_2.0mm_100microrad",
+    "chi": 0.0155,
+    "chi_power": 0.029257942378432978,
+    "reading": 0.011051579290133895,
+    "quantum": {
+     "R": 0.9315266274932026,
+     "err": 0.008095090293004542,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.8570321835613844,
+     "err": 0.007447723666912436,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.03163283832059846,
+    "sigma": {
+     "quantum light, no loss": -11.86550847041006,
+     "quantum": -5.228434184415144
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -19.196176285885883,
+     "quantum": -8.45862986432275
+    }
+   },
+   {
+    "id": "si_pos_2019_6.2mm_85microrad",
+    "chi": 0.0139,
+    "chi_power": 0.026336987514890206,
+    "reading": 0.011051579290133895,
+    "quantum": {
+     "R": 0.8142251922720151,
+     "err": 0.008075529931353081,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.642443125830367,
+     "err": 0.006371786013348923,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.09209713933499175,
+    "sigma": {
+     "quantum light, no loss": -37.48012369881679,
+     "quantum": -15.365010282241911
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -56.115643780338765,
+     "quantum": -23.004658431977077
+    }
+   },
+   {
+    "id": "si_pos_2019_4.2mm_85microrad",
+    "chi": 0.0143,
+    "chi_power": 0.02758106805464088,
+    "reading": 0.011051579290133895,
+    "quantum": {
+     "R": 0.8313731154763355,
+     "err": 0.008061399400384034,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.6988773861328925,
+     "err": 0.0067766561567073275,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.08342272652430802,
+    "sigma": {
+     "quantum light, no loss": -29.3059252500229,
+     "quantum": -13.795704833021977
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -44.43528001181903,
+     "quantum": -20.917817881053175
+    }
+   },
+   {
+    "id": "si_pos_2019_1.1mm_85microrad",
+    "chi": 0.0155,
+    "chi_power": 0.030130906710418633,
+    "reading": 0.011051579290133895,
+    "quantum": {
+     "R": 0.8126002100229501,
+     "err": 0.012857523675524432,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "quantum light, no loss": {
+     "R": 0.774510290310975,
+     "err": 0.012254838568561792,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "common_error_needed_for_2_sigma": 0.09237805336990847,
+    "sigma": {
+     "quantum light, no loss": -15.084791094314815,
+     "quantum": -11.94901027276054
+    },
+    "sigma, printed error only": {
+     "quantum light, no loss": -18.400055490530068,
+     "quantum": -14.575107517303966
+    }
+   }
+  ],
+  "with_common_error": {
+   "0%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_2.0mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ],
+     "beyond_3, scaled": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_2.0mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ]
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_2.0mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ],
+     "beyond_3, scaled": [
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_2.0mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ]
+    },
+    "quantum, printed error only": [
+     "ge_glass_50GeV",
+     "ge_glass_100GeV",
+     "ge_glass_120GeV",
+     "ge_glass_150GeV",
+     "si_pos_2019_6.2mm_100microrad",
+     "si_pos_2019_2.0mm_100microrad",
+     "si_pos_2019_6.2mm_85microrad",
+     "si_pos_2019_4.2mm_85microrad",
+     "si_pos_2019_1.1mm_85microrad"
+    ]
+   },
+   "5%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ],
+     "beyond_3, scaled": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_2.0mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ]
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ],
+     "beyond_3, scaled": [
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad",
+      "si_pos_2019_1.1mm_85microrad"
+     ]
+    },
+    "quantum, printed error only": [
+     "ge_glass_50GeV",
+     "ge_glass_100GeV",
+     "ge_glass_120GeV",
+     "ge_glass_150GeV",
+     "si_pos_2019_6.2mm_85microrad",
+     "si_pos_2019_4.2mm_85microrad",
+     "si_pos_2019_1.1mm_85microrad"
+    ]
+   },
+   "10%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_243GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_85microrad"
+     ],
+     "beyond_3, scaled": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_100microrad",
+      "si_pos_2019_6.2mm_85microrad",
+      "si_pos_2019_4.2mm_85microrad"
+     ]
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [
+      "ge_glass_120GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_glass_50GeV",
+      "ge_glass_120GeV"
+     ]
+    },
+    "quantum, printed error only": [
+     "ge_glass_120GeV"
+    ]
+   },
+   "15%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_20GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_120GeV",
+      "ge_glass_50GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "c_el_2021_1.5mm",
+      "si_pos_2019_6.2mm_85microrad"
+     ]
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "ge_glass_120GeV"
+     ]
+    },
+    "quantum, printed error only": []
+   },
+   "20%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_120GeV",
+      "ge_glass_50GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [
+      "ge_pairs_50GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "c_el_2021_1.5mm"
+     ]
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [],
+     "beyond_3, scaled": []
+    },
+    "quantum, printed error only": []
+   },
+   "30%": {
+    "classical, no loss": {
+     "of": 17,
+     "beyond_3": [
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, no loss, to E": {
+     "of": 17,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical": {
+     "of": 17,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_100GeV",
+      "ge_pairs_120GeV",
+      "ge_pairs_150GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV",
+      "w_35GeV",
+      "w_70GeV",
+      "w_110GeV",
+      "w_149GeV",
+      "w_243GeV"
+     ]
+    },
+    "classical, to E": {
+     "of": 17,
+     "beyond_3": [],
+     "beyond_3, scaled": [
+      "ge_pairs_50GeV",
+      "ge_pairs_120GeV",
+      "ge_glass_50GeV",
+      "ge_glass_100GeV",
+      "ge_glass_120GeV",
+      "ge_glass_150GeV"
+     ]
+    },
+    "quantum light, no loss": {
+     "of": 6,
+     "beyond_3": [],
+     "beyond_3, scaled": []
+    },
+    "quantum": {
+     "of": 23,
+     "beyond_3": [],
+     "beyond_3, scaled": []
+    },
+    "quantum, printed error only": []
+   }
+  },
+  "shared_height": {
+   "tungsten": {
+    "classical, no loss": {
+     "n": 5,
+     "height_if_free": 0.032942956083946505,
+     "height_error": 0.0011273138788888489,
+     "chi2_if_free": 125.63287842734232,
+     "10%": {
+      "height": 0.03306583761449609,
+      "chi2": 219.14092770113933,
+      "p": 2.2698018668345765e-45
+     },
+     "15%": {
+      "height": 0.03299757395316667,
+      "chi2": 167.19494543145356,
+      "p": 2.8940194796614654e-34
+     },
+     "30%": {
+      "height": 0.03295661112966326,
+      "chi2": 136.02383532711465,
+      "p": 1.2519397572967499e-27
+     }
+    },
+    "classical, no loss, to E": {
+     "n": 5,
+     "height_if_free": 0.4502166457007746,
+     "height_error": 0.014450592267571677,
+     "chi2_if_free": 8.918312409255892,
+     "10%": {
+      "height": 0.4614623679019855,
+      "chi2": 38.526214988376736,
+      "p": 2.957685667502099e-07
+     },
+     "15%": {
+      "height": 0.4552721946615136,
+      "chi2": 22.22863596476916,
+      "p": 0.0004737036289017498
+     },
+     "30%": {
+      "height": 0.45148931005777787,
+      "chi2": 12.269001820204972,
+      "p": 0.03128207319760541
+     }
+    },
+    "classical": {
+     "n": 5,
+     "height_if_free": 0.4886913905541942,
+     "height_error": 0.015635903049425717,
+     "chi2_if_free": 2.748738895268241,
+     "10%": {
+      "height": 0.5008936164958158,
+      "chi2": 28.268477986773195,
+      "p": 3.225366106240453e-05
+     },
+     "15%": {
+      "height": 0.49418747001757907,
+      "chi2": 14.243241177293871,
+      "p": 0.014135951469203534
+     },
+     "30%": {
+      "height": 0.49007657749806505,
+      "chi2": 5.645719296193913,
+      "p": 0.34223162387431866
+     }
+    },
+    "classical, to E": {
+     "n": 5,
+     "height_if_free": 1.1073006151694316,
+     "height_error": 0.03681828532718056,
+     "chi2_if_free": 75.09834056753523,
+     "10%": {
+      "height": 1.094491481020132,
+      "chi2": 76.1122399717083,
+      "p": 5.4505510579533e-15
+     },
+     "15%": {
+      "height": 1.10120329166121,
+      "chi2": 75.58097058764275,
+      "p": 7.036549015675711e-15
+     },
+     "30%": {
+      "height": 1.1057084276273819,
+      "chi2": 75.22436922656868,
+      "p": 8.352076237535891e-15
+     }
+    },
+    "quantum": {
+     "n": 5,
+     "height_if_free": 1.0070036828671924,
+     "height_error": 0.03147101306728335,
+     "chi2_if_free": 3.2808579115236345,
+     "10%": {
+      "height": 1.0063725316187864,
+      "chi2": 3.2853210305755485,
+      "p": 0.6560897643128765
+     },
+     "15%": {
+      "height": 1.0067083872160394,
+      "chi2": 3.282946063373033,
+      "p": 0.65645362663653
+     },
+     "30%": {
+      "height": 1.0069274482494015,
+      "chi2": 3.2813969965304977,
+      "p": 0.6566909750768337
+     }
+    }
+   },
+   "germanium, pair spectrometer": {
+    "classical, no loss": {
+     "n": 6,
+     "height_if_free": 0.1600384354909803,
+     "height_error": 0.010603395397600041,
+     "chi2_if_free": 5.229830816500099,
+     "10%": {
+      "height": 0.1693772922172483,
+      "chi2": 74.99894573109194,
+      "p": 3.8402397349070663e-14
+     },
+     "15%": {
+      "height": 0.16421483516222904,
+      "chi2": 36.431049245414016,
+      "p": 2.2727270153853353e-06
+     },
+     "30%": {
+      "height": 0.1610864435344435,
+      "chi2": 13.05933240957382,
+      "p": 0.042103359775871825
+     }
+    },
+    "classical, no loss, to E": {
+     "n": 6,
+     "height_if_free": 0.38192845552107674,
+     "height_error": 0.025362312402423853,
+     "chi2_if_free": 6.262048139796975,
+     "10%": {
+      "height": 0.41928290225371023,
+      "chi2": 42.15451949073368,
+      "p": 1.7140080543959967e-07
+     },
+     "15%": {
+      "height": 0.3991072291353613,
+      "chi2": 22.76848027110929,
+      "p": 0.0008778464545912129
+     },
+     "30%": {
+      "height": 0.38631458038606936,
+      "chi2": 10.476509196741176,
+      "p": 0.10596684344254259
+     }
+    },
+    "classical": {
+     "n": 6,
+     "height_if_free": 0.28651300579114086,
+     "height_error": 0.018965715283111095,
+     "chi2_if_free": 4.814258138344362,
+     "10%": {
+      "height": 0.3112859374116293,
+      "chi2": 53.95311077689923,
+      "p": 7.539522854151449e-10
+     },
+     "15%": {
+      "height": 0.29773975493664845,
+      "chi2": 27.08330486735003,
+      "p": 0.00013969522113246345
+     },
+     "30%": {
+      "height": 0.28935321114436535,
+      "chi2": 10.448005264175304,
+      "p": 0.10700960840073656
+     }
+    },
+    "classical, to E": {
+     "n": 6,
+     "height_if_free": 0.5059123487926934,
+     "height_error": 0.033591180906351534,
+     "chi2_if_free": 6.202682006666741,
+     "10%": {
+      "height": 0.5560106600475754,
+      "chi2": 28.139647020484333,
+      "p": 8.843980560247573e-05
+     },
+     "15%": {
+      "height": 0.5295073947493218,
+      "chi2": 16.53444139505404,
+      "p": 0.01115548309775207
+     },
+     "30%": {
+      "height": 0.5120302287810631,
+      "chi2": 8.881569096908201,
+      "p": 0.18034891240064255
+     }
+    },
+    "quantum": {
+     "n": 6,
+     "height_if_free": 0.9199029333795183,
+     "height_error": 0.046503180144455904,
+     "chi2_if_free": 5.194816814008191,
+     "10%": {
+      "height": 0.9341444890094144,
+      "chi2": 5.722300139122071,
+      "p": 0.455005870209922
+     },
+     "15%": {
+      "height": 0.9269262785667268,
+      "chi2": 5.454949735512521,
+      "p": 0.4869182786134175
+     },
+     "30%": {
+      "height": 0.9217823690077085,
+      "chi2": 5.264427956235811,
+      "p": 0.5103728221804897
+     }
+    }
+   },
+   "germanium, lead glass": {
+    "classical, no loss": {
+     "n": 6,
+     "height_if_free": 0.16331087149859688,
+     "height_error": 0.013156424870954175,
+     "chi2_if_free": 18.656504273171628,
+     "10%": {
+      "height": 0.17754683791445905,
+      "chi2": 87.47026621502907,
+      "p": 1.0152136714736702e-16
+     },
+     "15%": {
+      "height": 0.16969834578988366,
+      "chi2": 49.532253937808775,
+      "p": 5.833506412870071e-09
+     },
+     "30%": {
+      "height": 0.16491693586574574,
+      "chi2": 26.419892286024638,
+      "p": 0.00018590610028835976
+     }
+    },
+    "classical, no loss, to E": {
+     "n": 6,
+     "height_if_free": 0.3678389831006806,
+     "height_error": 0.028372380550985538,
+     "chi2_if_free": 4.656330118301546,
+     "10%": {
+      "height": 0.41493615341977347,
+      "chi2": 41.64178573881987,
+      "p": 2.1638507083981634e-07
+     },
+     "15%": {
+      "height": 0.38967484333045327,
+      "chi2": 21.8040533040552,
+      "p": 0.0013139439657233116
+     },
+     "30%": {
+      "height": 0.37344313036620735,
+      "chi2": 9.057272650001021,
+      "p": 0.17038262629244227
+     }
+    },
+    "classical": {
+     "n": 6,
+     "height_if_free": 0.28779462255342103,
+     "height_error": 0.022558056411138342,
+     "chi2_if_free": 9.974029540462606,
+     "10%": {
+      "height": 0.3222814111336482,
+      "chi2": 58.241511879074906,
+      "p": 1.0237562111378491e-10
+     },
+     "15%": {
+      "height": 0.3035458133446534,
+      "chi2": 32.019292512956895,
+      "p": 1.6179235580364802e-05
+     },
+     "30%": {
+      "height": 0.2917988384187208,
+      "chi2": 15.57830371370817,
+      "p": 0.016205565362457163
+     }
+    },
+    "classical, to E": {
+     "n": 6,
+     "height_if_free": 0.4603784738531178,
+     "height_error": 0.03541609050754995,
+     "chi2_if_free": 3.761932302035679,
+     "10%": {
+      "height": 0.5205196665177709,
+      "chi2": 29.635723233145328,
+      "p": 4.6098024152022265e-05
+     },
+     "15%": {
+      "height": 0.488872136378748,
+      "chi2": 16.020403316413255,
+      "p": 0.013644872888816294
+     },
+     "30%": {
+      "height": 0.4677956256639958,
+      "chi2": 6.952920487605026,
+      "p": 0.32522305770871096
+     }
+    },
+    "quantum": {
+     "n": 6,
+     "height_if_free": 0.6741326776454392,
+     "height_error": 0.020202058707271337,
+     "chi2_if_free": 11.402535472163459,
+     "10%": {
+      "height": 0.6869105823943374,
+      "chi2": 21.605096489434075,
+      "p": 0.001427384680153077
+     },
+     "15%": {
+      "height": 0.6799382168219155,
+      "chi2": 16.037987750930945,
+      "p": 0.01355151800624338
+     },
+     "30%": {
+      "height": 0.6756037180993921,
+      "chi2": 12.577092669549307,
+      "p": 0.05026551683116674
+     }
+    }
+   },
+   "silicon, 85 microrad beam": {
+    "quantum light, no loss": {
+     "n": 3,
+     "height_if_free": 0.6875836178912972,
+     "height_error": 0.006332822040611704,
+     "chi2_if_free": 57.41429698911601,
+     "10%": {
+      "height": 0.6888315476118907,
+      "chi2": 67.13570920126172,
+      "p": 1.751511664693178e-14
+     },
+     "15%": {
+      "height": 0.6881394868712676,
+      "chi2": 61.74453402174899,
+      "p": 2.4914629287164686e-13
+     },
+     "30%": {
+      "height": 0.6877227708278988,
+      "chi2": 58.498302790814655,
+      "p": 1.2302944639165245e-12
+     }
+    },
+    "quantum": {
+     "n": 3,
+     "height_if_free": 0.8203713190217227,
+     "height_error": 0.007537916063610619,
+     "chi2_if_free": 1.314066656922242,
+     "10%": {
+      "height": 0.8213862057901447,
+      "chi2": 4.522482682766423,
+      "p": 0.2102936289161367
+     },
+     "15%": {
+      "height": 0.8208238000740535,
+      "chi2": 2.7445192993843714,
+      "p": 0.43271464435537677
+     },
+     "30%": {
+      "height": 0.8204846534000786,
+      "chi2": 1.6723567116455995,
+      "p": 0.643096916562836
+     }
+    }
+   },
+   "silicon, 100 microrad beam": {
+    "quantum light, no loss": {
+     "n": 2,
+     "height_if_free": 0.780666969699494,
+     "height_error": 0.008304621257840279,
+     "chi2_if_free": 76.51844863837007,
+     "10%": {
+      "height": 0.7821692770572606,
+      "chi2": 81.29619589392817,
+      "p": 2.2220578521036168e-18
+     },
+     "15%": {
+      "height": 0.7813372122935869,
+      "chi2": 78.65000294244135,
+      "p": 8.34389557527379e-18
+     },
+     "30%": {
+      "height": 0.7808349152567533,
+      "chi2": 77.052561329179,
+      "p": 1.8545942079546836e-17
+     }
+    },
+    "quantum": {
+     "n": 2,
+     "height_if_free": 0.9129633223038094,
+     "height_error": 0.0096725918736129,
+     "chi2_if_free": 4.420440658376156,
+     "10%": {
+      "height": 0.9137700810914572,
+      "chi2": 5.170957224357307,
+      "p": 0.07536000275330597
+     },
+     "15%": {
+      "height": 0.9133237377406543,
+      "chi2": 4.755730165139586,
+      "p": 0.09274837641848566
+     },
+     "30%": {
+      "height": 0.9130537068722103,
+      "chi2": 4.504524174952179,
+      "p": 0.10516107175878314
+     }
+    }
+   },
+   "diamond": {
+    "quantum light, no loss": {
+     "n": 1,
+     "height_if_free": 0.5973431274966504,
+     "height_error": 0.015144501775978413,
+     "chi2_if_free": 0.0,
+     "10%": {
+      "height": 0.6063712367624883,
+      "chi2": 15.849732673257796,
+      "p": 6.857622341525456e-05
+     },
+     "15%": {
+      "height": 0.6014062317640866,
+      "chi2": 7.133178671875462,
+      "p": 0.0075670464104735215
+     },
+     "30%": {
+      "height": 0.5983666496323863,
+      "chi2": 1.7968936528007264,
+      "p": 0.1800884912271159
+     }
+    },
+    "quantum": {
+     "n": 1,
+     "height_if_free": 0.9513767626506475,
+     "height_error": 0.024120352956882585,
+     "chi2_if_free": 0.0,
+     "10%": {
+      "height": 0.9540500890743608,
+      "chi2": 0.22342334251189552,
+      "p": 0.6364437919893318
+     },
+     "15%": {
+      "height": 0.9526023426807396,
+      "chi2": 0.10242789073945208,
+      "p": 0.7489352972777168
+     },
+     "30%": {
+      "height": 0.9516890614270993,
+      "chi2": 0.02610038036444596,
+      "p": 0.8716554133214665
+     }
+    }
+   }
+  },
+  "tungsten_and_germanium": {
+   "factor_no_loss": [
+    8.094767873069474,
+    39.322771559703426
+   ],
+   "R_no_loss": [
+    0.025430557418408533,
+    0.11307179223299892
+   ],
+   "R_with_loss": [
+    0.4365984327405896,
+    0.516874315220583
+   ],
+   "R_with_loss_to_E": [
+    0.7364674037122692,
+    1.6417252983868553
+   ],
+   "old_rescaling_over_matched": [
+    1.7004810943771034,
+    1.9615759920203388
+   ],
+   "smallest_sigma_with_loss": 8.355147411681706,
+   "own_over_printed": {
+    "w_": [
+     1.007554088197524,
+     1.0151462440117636
+    ],
+    "ge_": [
+     0.8945370491834731,
+     1.2362501277997164
+    ]
+   },
+   "fixed_distance_over_printed": [
+    0.35465746709934637,
+    0.45704735614112496
+   ]
+  },
+  "silicon_2019": {
+   "si_pos_2019_6.2mm_100microrad": {
+    "quantum": 0.8906843072437919,
+    "loss_changes_prediction_by": 0.20110656410826966
+   },
+   "si_pos_2019_2.0mm_100microrad": {
+    "quantum": 0.9315266274932026,
+    "loss_changes_prediction_by": 0.07997027860844663
+   },
+   "si_pos_2019_6.2mm_85microrad": {
+    "quantum": 0.8142251922720151,
+    "loss_changes_prediction_by": 0.21097611333089206
+   },
+   "si_pos_2019_4.2mm_85microrad": {
+    "quantum": 0.8313731154763355,
+    "loss_changes_prediction_by": 0.15936975453858593
+   },
+   "si_pos_2019_1.1mm_85microrad": {
+    "quantum": 0.8126002100229501,
+    "loss_changes_prediction_by": 0.04687411994503354
+   }
+  },
+  "reading_error": {
+   "si_pos_2019": 0.011051579290133895,
+   "c_el": 0.018506611313371613,
+   "w_": 0.0046455653259729335,
+   "ge_": 0.0
+  },
+  "silicon, error per run": {
+   "85microrad": {
+    "quantum light, no loss": {
+     "0%": {
+      "height": 0.6875836178912972,
+      "chi2": 57.41429698911601,
+      "dof": 2,
+      "p": 3.409132003156525e-13
+     },
+     "2%": {
+      "height": 0.6927890048485368,
+      "chi2": 24.432256087285776,
+      "dof": 2,
+      "p": 4.9499749418803235e-06
+     },
+     "3%": {
+      "height": 0.6945536232786944,
+      "chi2": 14.28130857849959,
+      "dof": 2,
+      "p": 0.0007922335769413721
+     },
+     "5%": {
+      "height": 0.6960154611602286,
+      "chi2": 6.137942518487725,
+      "dof": 2,
+      "p": 0.04646893476373472
+     },
+     "10%": {
+      "height": 0.6968332024720622,
+      "chi2": 1.671851604383247,
+      "dof": 2,
+      "p": 0.43347298536883605
+     }
+    },
+    "quantum": {
+     "0%": {
+      "height": 0.8203713190217226,
+      "chi2": 1.314066656922242,
+      "dof": 2,
+      "p": 0.5183869393268913
+     },
+     "2%": {
+      "height": 0.8197270456200677,
+      "chi2": 0.4916314474629855,
+      "dof": 2,
+      "p": 0.7820663279123219
+     },
+     "3%": {
+      "height": 0.8195203458414693,
+      "chi2": 0.2768421190931814,
+      "dof": 2,
+      "p": 0.8707319845338202
+     },
+     "5%": {
+      "height": 0.8193526307108259,
+      "chi2": 0.11558083919830903,
+      "dof": 2,
+      "p": 0.943847738696902
+     },
+     "10%": {
+      "height": 0.8192600807652852,
+      "chi2": 0.030996159411860666,
+      "dof": 2,
+      "p": 0.9846213975125481
+     }
+    },
+    "error per run at which the calculation without loss is off by 3 sigma only": 0.03399999999999995
+   },
+   "100microrad": {
+    "quantum light, no loss": {
+     "0%": {
+      "height": 0.780666969699494,
+      "chi2": 76.51844863837007,
+      "dof": 1,
+      "p": 2.1816535033029407e-18
+     },
+     "2%": {
+      "height": 0.7744084773642442,
+      "chi2": 27.380016437837263,
+      "dof": 1,
+      "p": 1.6714963707065662e-07
+     },
+     "3%": {
+      "height": 0.7728556666000995,
+      "chi2": 15.188152588389965,
+      "dof": 1,
+      "p": 9.731203943950606e-05
+     },
+     "5%": {
+      "height": 0.7717189694931318,
+      "chi2": 6.263397115144171,
+      "dof": 1,
+      "p": 0.012325763147522505
+     },
+     "10%": {
+      "height": 0.7711337128541902,
+      "chi2": 1.668265870745834,
+      "dof": 1,
+      "p": 0.19649096784362896
+     }
+    },
+    "quantum": {
+     "0%": {
+      "height": 0.9129633223038094,
+      "chi2": 4.420440658376157,
+      "dof": 1,
+      "p": 0.03551086464273822
+     },
+     "2%": {
+      "height": 0.911194886042627,
+      "chi2": 1.601191540498065,
+      "dof": 1,
+      "p": 0.20573443379244688
+     },
+     "3%": {
+      "height": 0.9107493569897276,
+      "chi2": 0.8909271012606934,
+      "dof": 1,
+      "p": 0.3452261958923808
+     },
+     "5%": {
+      "height": 0.9104214849895906,
+      "chi2": 0.3682320698064398,
+      "dof": 1,
+      "p": 0.5439695221081184
+     },
+     "10%": {
+      "height": 0.9102520968738562,
+      "chi2": 0.09819276652745931,
+      "dof": 1,
+      "p": 0.7540092588733823
+     }
+    },
+    "error per run at which the calculation without loss is off by 3 sigma only": 0.040900000000000145
+   }
+  },
+  "shape of the spectra": {
+   "diamond": {
+    "LL": {
+     "2 to 42 GeV": {
+      "dof": 21,
+      "chi2, 0% per point added": 400.2828193586415,
+      "height": 1.1489597136446075,
+      "chi2, 3% per point added": 309.22894266755065,
+      "chi2, 5% per point added": 228.57080940316715
+     },
+     "all points": {
+      "dof": 35,
+      "chi2, 0% per point added": 982.9892403206211,
+      "height": 0.9389518073711505,
+      "chi2, 3% per point added": 811.769203046229,
+      "chi2, 5% per point added": 642.7084371122105
+     }
+    },
+    "no_reaction": {
+     "2 to 42 GeV": {
+      "dof": 21,
+      "chi2, 0% per point added": 345.9568150820386,
+      "height": 0.7188826031217401,
+      "chi2, 3% per point added": 270.79238537643744,
+      "chi2, 5% per point added": 202.84406792862967
+     },
+     "all points": {
+      "dof": 35,
+      "chi2, 0% per point added": 517.2152406753235,
+      "height": 0.6972689771099985,
+      "chi2, 3% per point added": 424.6523233218749,
+      "chi2, 5% per point added": 338.10379074370263
+     }
+    },
+    "LL_with_G": {
+     "2 to 42 GeV": {
+      "dof": 21,
+      "chi2, 0% per point added": 74.95825375561223,
+      "height": 0.9228493910165086,
+      "chi2, 3% per point added": 57.743930688398734,
+      "chi2, 5% per point added": 42.66175800895324
+     },
+     "all points": {
+      "dof": 35,
+      "chi2, 0% per point added": 300.9695302450297,
+      "height": 0.8392011269328995,
+      "chi2, 3% per point added": 251.76136268232446,
+      "chi2, 5% per point added": 202.41160358650112
+     }
+    },
+    "stochastic": {
+     "2 to 42 GeV": {
+      "dof": 21,
+      "chi2, 0% per point added": 20.382097091762517,
+      "height": 1.0033804721741408,
+      "chi2, 3% per point added": 16.87093930034405,
+      "chi2, 5% per point added": 13.740671510228296
+     },
+     "all points": {
+      "dof": 35,
+      "chi2, 0% per point added": 173.7007653248912,
+      "height": 0.9351140855934343,
+      "chi2, 3% per point added": 145.36648944395554,
+      "chi2, 5% per point added": 118.16942462523107
+     }
+    }
+   },
+   "silicon 6.2 mm, 100 microrad": {
+    "with loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 239.6148455223317,
+      "height": 0.9861099931076519,
+      "chi2, 3% per point added": 182.16959529190237,
+      "chi2, 5% per point added": 144.4530040894603
+     },
+     "all points": {
+      "dof": 54,
+      "chi2, 0% per point added": 366.49840201058714,
+      "height": 0.962548135285334,
+      "chi2, 3% per point added": 277.96094982194467,
+      "chi2, 5% per point added": 227.47420531987285
+     }
+    },
+    "without loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 431.98970775688923,
+      "height": 0.8039395491293838,
+      "chi2, 3% per point added": 265.556505209833,
+      "chi2, 5% per point added": 187.36089740353518
+     },
+     "all points": {
+      "dof": 54,
+      "chi2, 0% per point added": 594.405545795085,
+      "height": 0.8106463525458829,
+      "chi2, 3% per point added": 397.4119553128022,
+      "chi2, 5% per point added": 298.9704095667428
+     }
+    }
+   },
+   "silicon 2.0 mm, 100 microrad": {
+    "with loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 814.3555752500804,
+      "height": 1.0607805225444245,
+      "chi2, 3% per point added": 423.749125343063,
+      "chi2, 5% per point added": 286.65128788598156
+     },
+     "all points": {
+      "dof": 54,
+      "chi2, 0% per point added": 914.8854228042568,
+      "height": 1.0401184062187696,
+      "chi2, 3% per point added": 451.40975116756107,
+      "chi2, 5% per point added": 305.51621469529863
+     }
+    },
+    "without loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 972.1384878320706,
+      "height": 0.9875514733078927,
+      "chi2, 3% per point added": 445.82638274297284,
+      "chi2, 5% per point added": 286.6247320124985
+     },
+     "all points": {
+      "dof": 54,
+      "chi2, 0% per point added": 1030.7082184446867,
+      "height": 0.9800807312863917,
+      "chi2, 3% per point added": 480.84626586454846,
+      "chi2, 5% per point added": 313.5555800928928
+     }
+    }
+   },
+   "silicon 6.2 mm, 85 microrad": {
+    "with loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 197.47835746611588,
+      "height": 0.8697428345278463,
+      "chi2, 3% per point added": 122.59861061584535,
+      "chi2, 5% per point added": 95.47286150184632
+     },
+     "all points": {
+      "dof": 53,
+      "chi2, 0% per point added": 206.8555986340958,
+      "height": 0.8709974114310159,
+      "chi2, 3% per point added": 133.17329553635582,
+      "chi2, 5% per point added": 105.1373618295177
+     }
+    },
+    "without loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 539.7533256767342,
+      "height": 0.7030631100388857,
+      "chi2, 3% per point added": 225.80185030955388,
+      "chi2, 5% per point added": 143.69455518623545
+     },
+     "all points": {
+      "dof": 53,
+      "chi2, 0% per point added": 712.7779186319984,
+      "height": 0.725215311130671,
+      "chi2, 3% per point added": 291.59482677677994,
+      "chi2, 5% per point added": 182.17777356281934
+     }
+    }
+   },
+   "silicon 4.2 mm, 85 microrad": {
+    "with loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 1031.8117592773413,
+      "height": 0.9456926042347554,
+      "chi2, 3% per point added": 499.12726062022,
+      "chi2, 5% per point added": 324.9054563430254
+     },
+     "all points": {
+      "dof": 53,
+      "chi2, 0% per point added": 1102.7091807414572,
+      "height": 0.9557803191505301,
+      "chi2, 3% per point added": 562.0048549425751,
+      "chi2, 5% per point added": 370.63249774860964
+     }
+    },
+    "without loss": {
+     "2 to 42 GeV": {
+      "dof": 43,
+      "chi2, 0% per point added": 1573.788355923089,
+      "height": 0.8038080450033159,
+      "chi2, 3% per point added": 609.0620026607291,
+      "chi2, 5% per point added": 360.4610807909952
+     },
+     "all points": {
+      "dof": 53,
+      "chi2, 0% per point added": 1887.7740586948423,
+      "height": 0.8245757201963761,
+      "chi2, 3% per point added": 768.8602550689916,
+      "chi2, 5% per point added": 458.2677903864573
+     }
+    }
+   },
+   "silicon 1.1 mm, 85 microrad": {
+    "with loss": {
+     "2 to 42 GeV": {
+      "dof": 41,
+      "chi2, 0% per point added": 304.9021408117064,
+      "height": 0.8929024450362438,
+      "chi2, 3% per point added": 203.64339465996036,
+      "chi2, 5% per point added": 153.2033144299206
+     },
+     "all points": {
+      "dof": 50,
+      "chi2, 0% per point added": 310.14698300211427,
+      "height": 0.8979321163593719,
+      "chi2, 3% per point added": 213.9080747022754,
+      "chi2, 5% per point added": 164.22556688389417
+     }
+    },
+    "without loss": {
+     "2 to 42 GeV": {
+      "dof": 41,
+      "chi2, 0% per point added": 360.7543290167383,
+      "height": 0.8545946523968366,
+      "chi2, 3% per point added": 229.66306553139694,
+      "chi2, 5% per point added": 167.60538031282726
+     },
+     "all points": {
+      "dof": 50,
+      "chi2, 0% per point added": 382.4642868010906,
+      "height": 0.8676462631536411,
+      "chi2, 3% per point added": 251.20357850393728,
+      "chi2, 5% per point added": 186.13510596318392
+     }
+    }
+   }
+  },
+  "germanium background": {
+   "b": 0.8888888888888888,
+   "pair spectrometer": {
+    "quantum": {
+     "b -0.04": {
+      "common height": 0.7007502949073121,
+      "beyond 3": 2
+     },
+     "b -0.02": {
+      "common height": 0.7936115823955351,
+      "beyond 3": 1
+     },
+     "b -0.01": {
+      "common height": 0.851543394773509,
+      "beyond 3": 1
+     },
+     "b +0.00": {
+      "common height": 0.9199029333795183,
+      "beyond 3": 0
+     },
+     "b +0.01": {
+      "common height": 1.0017841389625406,
+      "beyond 3": 0
+     },
+     "b +0.02": {
+      "common height": 1.1016392677223237,
+      "beyond 3": 0
+     },
+     "b +0.04": {
+      "common height": 1.3856022901329568,
+      "beyond 3": 2
+     },
+     "b that makes the common height 1": 0.8985999999999561
+    },
+    "classical": {
+     "b -0.04": {
+      "common height": 0.21931651460940324,
+      "beyond 3": 4
+     },
+     "b -0.02": {
+      "common height": 0.2477912692128489,
+      "beyond 3": 4
+     },
+     "b -0.01": {
+      "common height": 0.2655538815662127,
+      "beyond 3": 4
+     },
+     "b +0.00": {
+      "common height": 0.28651300579114086,
+      "beyond 3": 4
+     },
+     "b +0.01": {
+      "common height": 0.3116173176479059,
+      "beyond 3": 4
+     },
+     "b +0.02": {
+      "common height": 0.34223199697724066,
+      "beyond 3": 4
+     },
+     "b +0.04": {
+      "common height": 0.4292928234529352,
+      "beyond 3": 4
+     },
+     "b that makes the common height 1": 0.9707999999999481
+    }
+   },
+   "lead glass": {
+    "quantum": {
+     "b -0.04": {
+      "common height": 0.5132771682404292,
+      "beyond 3": 4
+     },
+     "b -0.02": {
+      "common height": 0.5814362823950945,
+      "beyond 3": 4
+     },
+     "b -0.01": {
+      "common height": 0.6239575646200232,
+      "beyond 3": 4
+     },
+     "b +0.00": {
+      "common height": 0.6741326776454392,
+      "beyond 3": 4
+     },
+     "b +0.01": {
+      "common height": 0.7342325383022561,
+      "beyond 3": 3
+     },
+     "b +0.02": {
+      "common height": 0.8075250512983743,
+      "beyond 3": 1
+     },
+     "b +0.04": {
+      "common height": 1.0159506351310854,
+      "beyond 3": 0
+     },
+     "b that makes the common height 1": 0.9275999999999529
+    },
+    "classical": {
+     "b -0.04": {
+      "common height": 0.21931705742080107,
+      "beyond 3": 5
+     },
+     "b -0.02": {
+      "common height": 0.2483358177217798,
+      "beyond 3": 5
+     },
+     "b -0.01": {
+      "common height": 0.2664369592293079,
+      "beyond 3": 5
+     },
+     "b +0.00": {
+      "common height": 0.28779462255342103,
+      "beyond 3": 4
+     },
+     "b +0.01": {
+      "common height": 0.3133750190426301,
+      "beyond 3": 4
+     },
+     "b +0.02": {
+      "common height": 0.3445685480719567,
+      "beyond 3": 4
+     },
+     "b +0.04": {
+      "common height": 0.43326708350514326,
+      "beyond 3": 4
+     },
+     "b that makes the common height 1": 0.9703999999999482
+    }
+   }
+  }
+ },
+ "power_change_per_change_of_chi": {
+  "0.012": 1.9399275183199556,
+  "0.058": 1.7763729218502315,
+  "0.482": 1.3450336815598023,
+  "1.4": 1.1298129734079714,
+  "2.98": 1.0068128255271684,
+  "4.86": 0.9427192958881818
+ },
+ "sps_error_from_two_pressures": 0.07099999999999994,
+ "classical_formula_in_II_and_III": [
+  {
+   "id": "ge_pairs_10GeV",
+   "bin": "III",
+   "chi": 0.0482,
+   "no back-reaction": {
+    "R": 6.104916011536938,
+    "err": 8.661498887337773,
+    "model": 7.41781575774323,
+    "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+   },
+   "no back-reaction, quantum light": null,
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "ge_pairs_20GeV",
+   "bin": "III",
+   "chi": 0.0964,
+   "no back-reaction": {
+    "R": 0.715707135090537,
+    "err": 0.2964587367062266,
+    "model": 0.16908590213230826,
+    "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+   },
+   "no back-reaction, quantum light": null,
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "ge_glass_10GeV",
+   "bin": "III",
+   "chi": 0.0482,
+   "no back-reaction": {
+    "R": 1.1266380754900625,
+    "err": 0.7348808778796406,
+    "model": 0.0720490866160073,
+    "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+   },
+   "no back-reaction, quantum light": null,
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "ge_glass_20GeV",
+   "bin": "III",
+   "chi": 0.0964,
+   "no back-reaction": {
+    "R": 0.5528646231909554,
+    "err": 0.11111081315814607,
+    "model": 0.04523436511506142,
+    "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+   },
+   "no back-reaction, quantum light": null,
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": true
+  },
+  {
+   "id": "si_pos_2021_6.2mm",
+   "bin": "II",
+   "chi": 0.0116,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.7510288476332863,
+    "err": 0.01579700707846456,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": {
+    "R": 0.7588986540375641,
+    "how": "own loss along the path 22.8%, fully in that approximation"
+   },
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "c_el_2021_1.5mm",
+   "bin": "III",
+   "chi": 0.0576,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.5973431274966504,
+    "err": 0.010351202612934426,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": {
+    "R": 0.6956529263791202,
+    "how": "own loss along the path 71.0%, fully in that approximation"
+   },
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "si_pos_2019_6.2mm_100microrad",
+   "bin": "II",
+   "chi": 0.0139,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.7115618465088385,
+    "err": 0.008338831654005938,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "si_pos_2019_2.0mm_100microrad",
+   "bin": "II",
+   "chi": 0.0155,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.8570321835613844,
+    "err": 0.007447723666912436,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "si_pos_2019_6.2mm_85microrad",
+   "bin": "II",
+   "chi": 0.0139,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.642443125830367,
+    "err": 0.006371786013348923,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "si_pos_2019_4.2mm_85microrad",
+   "bin": "II",
+   "chi": 0.0143,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.6988773861328925,
+    "err": 0.0067766561567073275,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  },
+  {
+   "id": "si_pos_2019_1.1mm_85microrad",
+   "bin": "II",
+   "chi": 0.0155,
+   "no back-reaction": null,
+   "no back-reaction, quantum light": {
+    "R": 0.774510290310975,
+    "err": 0.012254838568561792,
+    "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+   },
+   "Landau-Lifshitz, energy": null,
+   "no back-reaction beyond 3 sigma": false
+  }
+ ],
+ "FCC-ee 175 GeV over highest absolute test": {
+  "chi": 2.17026222345337,
+  "gamma": 58.74454522890306,
+  "eta_lab": 127.4910206680588,
+  "chi, LEP 2": 1.9022888656920804,
+  "chi, CLIC": 1790961.3831621252
+ },
+ "quantum_correction_at": {
+  "1.9e-06": 1.0335875278322249e-05,
+  "0.00047": 0.0025491924436810143,
+  "0.00074": 0.004006775805060703
+ },
+ "uses_gamma": {
+  "LEP2": 204501.39868193466,
+  "CEPC 240": 234834.142027102,
+  "ILC 250": 244618.8979448979,
+  "ILC 500": 489237.7958897958,
+  "ILC 1000": 978475.5917795916,
+  "CLIC 3000": 2935426.775338775,
+  "plasma, flat, 1 TeV": 978475.5917795916,
+  "plasma, flat, 3 TeV": 2935426.775338775,
+  "plasma, flat, 15 TeV": 14677133.876693875,
+  "plasma, round, 15 TeV": 14677133.876693875,
+  "structure, flat, 1 TeV": 978475.5917795916,
+  "structure, flat, 3 TeV": 2935426.775338775,
+  "structure, round, 15 TeV": 14677133.876693875,
+  "laser plasma, flat, 1 TeV": 978475.5917795916,
+  "laser plasma, flat, 3 TeV": 2935426.775338775,
+  "laser plasma, round, 15 TeV": 14677133.876693875,
+  "FCC-ee 365": 357143.59099955094,
+  "FCC-ee 45.6": 89236.97397029876,
+  "FCC-ee 175": 342466.4571228571,
+  "SURF II, NIST": 587.0853542730017,
+  "Advanced Light Source, Berkeley (calorimeter)": 2978.479697345029,
+  "ALBA, Barcelona": 5829.7575679309075,
+  "LEP 2, CERN": 166732.24061353249,
+  "BESSY II, Berlin": 3363.2162995119356,
+  "Metrology Light Source, Berlin": 1174.1707085460034,
+  "IOTA, Fermilab, single electron": 191.58552061108955,
+  "SPS, CERN": 287.8,
+  "HERA-p, DESY": 234.4735631367427,
+  "millisecond pulsar, radiation balances the surface field": null,
+  "young pulsar, radiation balances the surface field": null,
+  "magnetar, radiation balances the surface field": null,
+  "polar cap, primary particles": 23000000.0,
+  "polar cap, pairs of the cascade": null
+ },
+ "uses_eta": {
+  "LEP2": 0.024871971361193602,
+  "CEPC 240": 0.5369489702473947,
+  "ILC 250": 23.800929532242677,
+  "ILC 500": 147.5657630999046,
+  "ILC 1000": 1285.2501947411047,
+  "CLIC 3000": 47697.06278261433,
+  "plasma, flat, 1 TeV": 71402.78859672803,
+  "plasma, flat, 3 TeV": 1113883.5021089574,
+  "plasma, flat, 15 TeV": 61906217.71336321,
+  "plasma, round, 15 TeV": 470544376.85243773,
+  "structure, flat, 1 TeV": 4760.185906448535,
+  "structure, flat, 3 TeV": 85683.34631607364,
+  "structure, round, 15 TeV": 36772436.12731493,
+  "laser plasma, flat, 1 TeV": 9520.37181289707,
+  "laser plasma, flat, 3 TeV": 528380.6356157875,
+  "laser plasma, round, 15 TeV": 1604135048.614092,
+  "FCC-ee 365": 1.2779569957335366,
+  "FCC-ee 45.6": 0.00011930119574148379,
+  "FCC-ee 175": 0.00674317475053701,
+  "SURF II, NIST": 4.535187031919448e-07,
+  "Advanced Light Source, Berkeley (calorimeter)": 9.84599947758594e-06,
+  "ALBA, Barcelona": 5.28913506726702e-05,
+  "LEP 2, CERN": 0.002877598610593573,
+  "BESSY II, Berlin": 1.6198200734612126e-05,
+  "Metrology Light Source, Berlin": 1.9753622638997055e-06,
+  "IOTA, Fermilab, single electron": 1.5556603540141337e-08,
+  "SPS, CERN": 3.2900667986747525e-14,
+  "HERA-p, DESY": 2.2583564643714893e-14,
+  "polar cap, primary particles": 259.7414229603702
+ }
+}

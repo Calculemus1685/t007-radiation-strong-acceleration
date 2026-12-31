@@ -1,0 +1,249 @@
+{
+  "title": "Where has the radiation of strongly accelerated charges been tested? A map of the measurements, their precision and the use of the formulas",
+  "date": "31 December 2026",
+  "version_of": "T007",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "Claude Opus 5.6",
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t007-radiation-strong-acceleration",
+  "review": "Automated review by OpenAI GPT-6.3 Astra (Codex) of earlier versions, verdicts: reject, then reject. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject",
+    "reject"
+  ],
+  "field": "electrodynamics",
+  "further_fields": [
+    "particles",
+    "astrophysics"
+  ],
+  "keywords": [
+    "synchrotron radiation",
+    "radiation reaction",
+    "strong-field QED",
+    "quantum parameter chi",
+    "Landau-Lifshitz equation",
+    "beamstrahlung",
+    "aligned crystals",
+    "damping ring",
+    "storage ring",
+    "pulsars"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "Published measurements of radiated energy and damping were collected from openly accessible sources, each with its conditions, error, prediction and the origin of its height, and placed on a common scale chi (field in the rest frame over the critical field). Classes, limits, conditions for a verdict and ten variations were written down (METHOD.md) before any ratio was computed, but with knowledge of the main published results. Tests added later are marked. Classical predictions for germanium and tungsten were calculated for the same field distribution, detection threshold, thickness and reference as the published quantum ones (added after the first review). The share of the light that reached the calorimeter, the shape of the diamond and silicon spectra, an error from run to run in silicon and the background of the germanium data were tested after the second review.",
+  "environment": "Python 3.12, numpy, scipy, mpmath, matplotlib, Pillow; curl, pdftotext, pdftocairo, pdftoppm, latexmk; 12 cores, about 3 minutes in total",
+  "recompute": "The commands of README.md from top to bottom. Everything except the reading of figures and the search in the sources runs from the published data/ and results/ without the papers. code/check_numbers.py compares every computed number of the paper with results/; code/make_figures.py and code/make_draft.py rebuild the paper.",
+  "data": [
+    {
+      "url": "https://www.osti.gov/servlets/purl/876323",
+      "what": "heat of the X-rays behind filters at the Advanced Light Source"
+    },
+    {
+      "url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab3.html",
+      "what": "absorption of X-rays in beryllium and aluminium"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/103/1/j31tho.pdf",
+      "what": "light of SURF II against lamps"
+    },
+    {
+      "url": "https://doi.org/10.18429/JACoW-IBIC2018-THOB02",
+      "what": "energy loss per turn at ALBA"
+    },
+    {
+      "url": "https://epaper.kek.jp/p95/ARTICLES/WAC/WAC04.PDF",
+      "what": "damping times, SLAC 1995"
+    },
+    {
+      "url": "https://accelconf.web.cern.ch/e92/PDF/EPAC1992_0342.PDF",
+      "what": "damping times, SLAC 1992, seven tunes"
+    },
+    {
+      "url": "https://accelconf.web.cern.ch/p05/PAPERS/MPPE044.PDF",
+      "what": "damping times, KEK-ATF"
+    },
+    {
+      "url": "https://doi.org/10.1088/1367-2630/ac1554",
+      "what": "NA63 2021: spectra of diamond and silicon, read off the figures"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.09144",
+      "what": "NA63 2019: silicon"
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.6577",
+      "what": "NA63 2012: germanium"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ph/0607235",
+      "what": "tungsten data of 2001, second hand"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.00573",
+      "what": "fields in ten advanced collider designs"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "Highest chi of an absolute test of the radiated energy or of its action on the motion with a stated error (38 entries from 5 places, lowest 1.6e-7), among the open sources surveyed",
+      "value": 1.9e-06,
+      "uncertainty": null,
+      "unit": "chi",
+      "label": "demonstrated",
+      "source_file": "results/comparison.json"
+    },
+    {
+      "statement": "Measured over classical energy loss per turn, all wavelengths (ALBA), the only absolute measurement of the whole loss with a stated error found",
+      "value": 1.04,
+      "uncertainty": 0.1,
+      "unit": "ratio",
+      "label": "holds up",
+      "source_file": "results/comparison.json"
+    },
+    {
+      "statement": "Measured over calculated heat of the X-rays behind filters at the Advanced Light Source; error of the heat measurement only; at most 42% of the radiated power reached the calorimeter",
+      "value": 1.001,
+      "uncertainty": 0.03,
+      "unit": "ratio",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Largest share of the radiated power that reached the calorimeter at the Advanced Light Source (19% at 1.5 GeV, 2.4% behind the thickest filter)",
+      "value": 42.0,
+      "uncertainty": null,
+      "unit": "per cent",
+      "label": "demonstrated",
+      "source_file": "results/heat_share.json"
+    },
+    {
+      "statement": "Common factor between measurement and classical formula from heat and loss per turn together, only if the spectrum has its calculated shape; no measurement of the total power to 3%",
+      "value": 1.004,
+      "uncertainty": 0.029,
+      "unit": "ratio",
+      "label": "indicated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Measured over calculated spectral irradiance at 250 nm of a storage ring compared with calibrated lamps (one wavelength, not the total power)",
+      "value": 0.994,
+      "uncertainty": 0.013,
+      "unit": "ratio",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Collider designs with mean chi above 10, where the survey found no measurement of any kind",
+      "value": 7.0,
+      "uncertainty": null,
+      "unit": "count",
+      "label": "demonstrated",
+      "source_file": "results/ranges_of_use.json"
+    },
+    {
+      "statement": "Comparisons for germanium and tungsten crystals, out of 17, that exclude the classical formula with energy loss (own calculation for the same field distribution, threshold and reference) by more than three standard deviations; the number is the same with a common error of 15% added, and 0 with 30%",
+      "value": 13.0,
+      "uncertainty": null,
+      "unit": "count",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Crystal comparisons out of 23 that miss the quantum calculation by more than three standard deviations with printed and reading errors; 0 with a common error of 15% added",
+      "value": 9.0,
+      "uncertainty": null,
+      "unit": "count",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Tungsten, five energies: common factor between measured radiation and the classical formula with energy loss (for the quantum calculation 1.007 with error 0.031)",
+      "value": 0.489,
+      "uncertainty": 0.016,
+      "unit": "ratio",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Diamond, 80 GeV electrons: chi-squared of the calculation without energy loss for the shape of the spectrum between 2 and 42 GeV, height free, 21 degrees of freedom (photon by photon: 20)",
+      "value": 346.0,
+      "uncertainty": null,
+      "unit": "chi-squared",
+      "label": "holds up",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Silicon: largest independent error of the response from run to run at which the calculation without energy loss is still excluded at three standard deviations (85 microrad beam; 4.1 for 100 microrad)",
+      "value": 3.4,
+      "uncertainty": null,
+      "unit": "per cent",
+      "label": "indicated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Silicon, beam of 85 microrad: common factor between measured radiation and the quantum calculation, the same for crystals of 1.1, 4.2 and 6.2 mm; points to the apparatus, cause not shown",
+      "value": 0.82,
+      "uncertainty": null,
+      "unit": "ratio",
+      "label": "indicated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Measured over quantum calculation, tungsten crystal at chi 3.0, relative to an unaligned sample (second hand)",
+      "value": 1.001,
+      "uncertainty": 0.051,
+      "unit": "ratio",
+      "label": "holds up",
+      "source_file": "results/comparison.json"
+    },
+    {
+      "statement": "Highest chi at which pulsar models use the classical formula (magnetar surface, upper end); quantum theory gives 36% less power there",
+      "value": 0.108,
+      "uncertainty": null,
+      "unit": "chi",
+      "label": "indicated",
+      "source_file": "results/ranges_of_use.json"
+    },
+    {
+      "statement": "Vertical damping rate over calculated rate, nine values from two rings at usual settings; cause not known, not attributed to the radiation formula",
+      "value": 0.927,
+      "uncertainty": 0.013,
+      "unit": "ratio",
+      "label": "indicated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Largest horizontal damping time in the SLAC ring when only the tune is changed (smallest 3.74, calculated 3.84)",
+      "value": 9.31,
+      "uncertainty": 0.84,
+      "unit": "ms",
+      "label": "demonstrated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "FCC-ee at 175 GeV over the highest absolute test, in particle energy (in chi: 2.2)",
+      "value": 59.0,
+      "uncertainty": null,
+      "unit": "ratio",
+      "label": "demonstrated",
+      "source_file": "results/variations.json"
+    },
+    {
+      "statement": "Share of the energy in the authors' table that the plotted silicon curve of 2021 contains; the difference is not explained by published information",
+      "value": 31.0,
+      "uncertainty": null,
+      "unit": "per cent",
+      "label": "not reproducible",
+      "source_file": "results/figure_values.json"
+    }
+  ],
+  "not_included": []
+}

@@ -1,0 +1,4314 @@
+{
+ "rows": [
+  {
+   "id": "slc_loss_1985",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.0629334625616426e-06,
+   "R": 0.995260663507109,
+   "R_error": null,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": 0.995260663507109,
+     "err": null,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.995260663507109,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.995266418455032,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.782352437089244e-06
+    },
+    "4": {
+     "R": 0.995266418455032,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "als_loss_2001",
+   "table": "main",
+   "group": "als_streak",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 6.600007947347076e-07,
+   "R": 1.0217391304347827,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 1.0217391304347827,
+     "err": null,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0217391304347827,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0217427988891679,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 3.590402164244111e-06
+    },
+    "4": {
+     "R": 1.0217427988891679,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "alba_loss_2018",
+   "table": "main",
+   "group": "alba_streak",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.8649201660076494e-06,
+   "R": 1.0404040404040404,
+   "R_error": 0.10404040404040404,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": 1.0404040404040404,
+     "err": 0.10404040404040404,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0404040404040404,
+     "err": 0.10404040404040404,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0404145954574966,
+     "err": 0.10404145954574966,
+     "how": "computed: divided by G",
+     "difference_from_2": 1.0145148467533005e-05
+    },
+    "4": {
+     "R": 1.0404145954574966,
+     "err": 0.10404145954574966,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.00010145045544569926,
+    "2|3": 0.00010145045544569926,
+    "3|4": 0.0
+   },
+   "sigma": 0.3883495145631068,
+   "beyond_limit": false
+  },
+  {
+   "id": "aps_par_loss_2020",
+   "table": "main",
+   "group": "aps_par_streak",
+   "quantity": "energy",
+   "class": "D",
+   "chi": 2.0388675700700859e-07,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "lep_loss_scale",
+   "table": "main",
+   "group": "lep_tune",
+   "quantity": "energy",
+   "class": "C",
+   "chi": 3.5476168672009776e-06,
+   "R": 0.997,
+   "R_error": 0.0005,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": 0.997,
+     "err": 0.0005,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.997,
+     "err": 0.0005,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9970192410764676,
+     "err": 0.0005000096494866939,
+     "how": "computed: divided by G",
+     "difference_from_2": 1.9298973387593676e-05
+    },
+    "4": {
+     "R": 0.9970192410764676,
+     "err": 0.0005000096494866939,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.038481410283402386,
+    "2|3": 0.038481410283402386,
+    "3|4": 0.0
+   },
+   "sigma": -6.000000000000005,
+   "beyond_limit": false
+  },
+  {
+   "id": "lep_energy_dependence",
+   "table": "main",
+   "group": "lep_tune",
+   "quantity": "energy",
+   "class": "C",
+   "chi": 3.5476168672009776e-06,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-6",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": -0.1772151898734177,
+   "beyond_limit": false
+  },
+  {
+   "id": "sps_protons_270_minus_120",
+   "table": "main",
+   "group": "sps_coasting",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 2.3498492853515984e-14,
+   "R": 0.961,
+   "R_error": null,
+   "bin": "I 1e-14",
+   "approximations": {
+    "1": {
+     "R": 0.961,
+     "err": null,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.961,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9610000000001229,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 1.2789769243681803e-13
+    },
+    "4": {
+     "R": 0.9610000000001229,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "hera_p_loss",
+   "table": "main",
+   "group": "hera_p",
+   "quantity": "energy",
+   "class": "D",
+   "chi": 1.979815373668943e-14,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-14",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "slc_damping_1995_eh",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 1.0280855592063796e-06,
+   "R": 1.0602409638554218,
+   "R_error": 0.08941791261431269,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 11.857142857142856
+    },
+    "2": {
+     "R": 1.0602409638554218,
+     "err": 0.08941791261431269,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0602468935500957,
+     "err": 0.08941841270904423,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.592780203844683e-06
+    },
+    "4": {
+     "R": 1.0602468935500957,
+     "err": 0.08941841270904423,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 6.631402296571238e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.7142857142857149,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1995_ev",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 1.0280855592063796e-06,
+   "R": 0.8661800486618004,
+   "R_error": 0.06533231510587788,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 13.258064516129034
+    },
+    "2": {
+     "R": 0.8661800486618004,
+     "err": 0.06533231510587788,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8661848930164295,
+     "err": 0.06533268049515648,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.592780203844683e-06
+    },
+    "4": {
+     "R": 0.8661848930164295,
+     "err": 0.06533268049515648,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 7.414902606769437e-05,
+    "3|4": 0.0
+   },
+   "sigma": 1.7741935483870976,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1995_ph",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 1.0280855592063796e-06,
+   "R": 0.9777777777777777,
+   "R_error": 0.04074074074074074,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 24.0
+    },
+    "2": {
+     "R": 0.9777777777777777,
+     "err": 0.04074074074074074,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9777832462739771,
+     "err": 0.040740968594749044,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.592780203844683e-06
+    },
+    "4": {
+     "R": 0.9777832462739771,
+     "err": 0.040740968594749044,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.0001342259741958405,
+    "3|4": 0.0
+   },
+   "sigma": 0.5333333333333339,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1995_pv",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 1.0280855592063796e-06,
+   "R": 0.8537170263788969,
+   "R_error": 0.028661962516317887,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 29.78571428571428
+    },
+    "2": {
+     "R": 0.8537170263788969,
+     "err": 0.028661962516317887,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8537218010305817,
+     "err": 0.028662122816374452,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.592780203844683e-06
+    },
+    "4": {
+     "R": 0.8537218010305817,
+     "err": 0.028662122816374452,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00016658402154618772,
+    "3|4": 0.0
+   },
+   "sigma": 4.357142857142856,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1995_pl",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 1.0280855592063796e-06,
+   "R": 0.9572192513368983,
+   "R_error": 0.06654465383625496,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 14.384615384615385
+    },
+    "2": {
+     "R": 0.9572192513368983,
+     "err": 0.06654465383625496,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.957224604853778,
+     "err": 0.06654502600587761,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.592780203844683e-06
+    },
+    "4": {
+     "R": 0.957224604853778,
+     "err": 0.06654502600587761,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 8.04495422275225e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.6153846153846159,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_linac_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 1.0105263157894737,
+   "R_error": 0.05318559556786704,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 18.999999999999996
+    },
+    "2": {
+     "R": 1.0105263157894737,
+     "err": 0.05318559556786704,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0105316214577234,
+     "err": 0.0531858748135644,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 1.0105316214577234,
+     "err": 0.0531858748135644,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 9.975709280389903e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.20000000000000018,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_linac_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9238095238095237,
+   "R_error": 0.04399092970521541,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 21.0
+    },
+    "2": {
+     "R": 0.9238095238095237,
+     "err": 0.04399092970521541,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9238143741798532,
+     "err": 0.0439911606752311,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9238143741798532,
+     "err": 0.0439911606752311,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00011025783941683877,
+    "3|4": 0.0
+   },
+   "sigma": 1.6000000000000014,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_ring_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9721518987341772,
+   "R_error": 0.07383432142284889,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 13.166666666666668
+    },
+    "2": {
+     "R": 0.9721518987341772,
+     "err": 0.07383432142284889,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9721570029213541,
+     "err": 0.07383470908263448,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9721570029213541,
+     "err": 0.07383470908263448,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 6.912991518942824e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.36666666666666775,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_ring_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9822784810126581,
+   "R_error": 0.06216952411472519,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 15.8
+    },
+    "2": {
+     "R": 0.9822784810126581,
+     "err": 0.06216952411472519,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9822836383684516,
+     "err": 0.062169850529648824,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9822836383684516,
+     "err": 0.062169850529648824,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 8.295589822865323e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.28000000000000114,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_synchrotron_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9528535980148882,
+   "R_error": 0.04492361876496992,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 21.210526315789476
+    },
+    "2": {
+     "R": 0.9528535980148882,
+     "err": 0.04492361876496992,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9528586008782503,
+     "err": 0.04492385463197706,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9528586008782503,
+     "err": 0.04492385463197706,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00011136318116530555,
+    "3|4": 0.0
+   },
+   "sigma": 1.000000000000002,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_synchrotron_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9129411764705883,
+   "R_error": 0.03436955017301038,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 26.5625
+    },
+    "2": {
+     "R": 0.9129411764705883,
+     "err": 0.03436955017301038,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9129459697777375,
+     "err": 0.03436973062692659,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9129459697777375,
+     "err": 0.03436973062692659,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00013946304093063322,
+    "3|4": 0.0
+   },
+   "sigma": 2.3125000000000004,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.305_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.7983367983367984,
+   "R_error": 0.028215645679263147,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 28.29411764705882
+    },
+    "2": {
+     "R": 0.7983367983367984,
+     "err": 0.028215645679263147,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.7983409899250207,
+     "err": 0.02821579382271383,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.7983409899250207,
+     "err": 0.02821579382271383,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00014855468000041474,
+    "3|4": 0.0
+   },
+   "sigma": 5.705882352941175,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.305_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 1.005181347150259,
+   "R_error": 0.02083277403420226,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 48.25
+    },
+    "2": {
+     "R": 1.005181347150259,
+     "err": 0.02083277403420226,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0051866247552808,
+     "err": 0.02083288341461722,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 1.0051866247552808,
+     "err": 0.02083288341461722,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00025333051199080014,
+    "3|4": 0.0
+   },
+   "sigma": -0.2500000000000002,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.272_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 1.0267379679144384,
+   "R_error": 0.024707598158368836,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 41.55555555555556
+    },
+    "2": {
+     "R": 1.0267379679144384,
+     "err": 0.024707598158368836,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0267433587003605,
+     "err": 0.024707727883163756,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 1.0267433587003605,
+     "err": 0.024707727883163756,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00021818217958327735,
+    "3|4": 0.0
+   },
+   "sigma": -1.1111111111111072,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.272_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.8818181818181817,
+   "R_error": 0.034070247933884294,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 25.88235294117647
+    },
+    "2": {
+     "R": 0.8818181818181817,
+     "err": 0.034070247933884294,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8818228117171326,
+     "err": 0.03407042681634376,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.8818228117171326,
+     "err": 0.03407042681634376,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00013589201496797673,
+    "3|4": 0.0
+   },
+   "sigma": 3.058823529411767,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.229_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.6037735849056604,
+   "R_error": 0.038922510976622755,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 15.51219512195122
+    },
+    "2": {
+     "R": 0.6037735849056604,
+     "err": 0.038922510976622755,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.6037767549590171,
+     "err": 0.03892271533540833,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.6037767549590171,
+     "err": 0.03892271533540833,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 8.144481517765289e-05,
+    "3|4": 0.0
+   },
+   "sigma": 6.146341463414636,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.229_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9556650246305419,
+   "R_error": 0.018830837923754524,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 50.74999999999999
+    },
+    "2": {
+     "R": 0.9556650246305419,
+     "err": 0.018830837923754524,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9556700422550207,
+     "err": 0.018830936793202382,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9556700422550207,
+     "err": 0.018830936793202382,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00026645644525817347,
+    "3|4": 0.0
+   },
+   "sigma": 2.2499999999999964,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.213a_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.6284779050736496,
+   "R_error": 0.04320142719000537,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 14.54761904761905
+    },
+    "2": {
+     "R": 0.6284779050736496,
+     "err": 0.04320142719000537,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.6284812048345906,
+     "err": 0.04320165401481637,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.6284812048345906,
+     "err": 0.04320165401481637,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 7.638043070762656e-05,
+    "3|4": 0.0
+   },
+   "sigma": 5.404761904761906,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.213a_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9724310776942355,
+   "R_error": 0.012185853103937787,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 79.8
+    },
+    "2": {
+     "R": 0.9724310776942355,
+     "err": 0.012185853103937787,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9724361833472139,
+     "err": 0.012185917084551552,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9724361833472139,
+     "err": 0.012185917084551552,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.0004189797897830283,
+    "3|4": 0.0
+   },
+   "sigma": 2.2000000000000064,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.213b_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.5791855203619909,
+   "R_error": 0.06027722610102167,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 9.608695652173914
+    },
+    "2": {
+     "R": 0.5791855203619909,
+     "err": 0.06027722610102167,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.5791885613181521,
+     "err": 0.060277542580622165,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.5791885613181521,
+     "err": 0.060277542580622165,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 5.0449239153174536e-05,
+    "3|4": 0.0
+   },
+   "sigma": 4.043478260869565,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.213b_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 1.0130548302872062,
+   "R_error": 0.02645051776206805,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 38.3
+    },
+    "2": {
+     "R": 1.0130548302872062,
+     "err": 0.02645051776206805,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0130601492311706,
+     "err": 0.026450656637889577,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 1.0130601492311706,
+     "err": 0.026450656637889577,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.0002010892976004176,
+    "3|4": 0.0
+   },
+   "sigma": -0.4999999999999982,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1992_tune8.186_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.4124597207303974,
+   "R_error": 0.03721441089296818,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 11.083333333333334
+    },
+    "2": {
+     "R": 0.4124597207303974,
+     "err": 0.03721441089296818,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.41246188630927483,
+     "err": 0.03721460628354359,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.41246188630927483,
+     "err": 0.03721460628354359,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 5.8191637470097914e-05,
+    "3|4": 0.0
+   },
+   "sigma": 6.511904761904763,
+   "beyond_limit": true
+  },
+  {
+   "id": "slc_damping_1992_tune8.186_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 9.651480677528148e-07,
+   "R": 0.9417475728155339,
+   "R_error": 0.020572155716844183,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 45.77777777777778
+    },
+    "2": {
+     "R": 0.9417475728155339,
+     "err": 0.020572155716844183,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9417525173678115,
+     "err": 0.0205722637289085,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.25040087206996e-06
+    },
+    "4": {
+     "R": 0.9417525173678115,
+     "err": 0.0205722637289085,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00024035042243168803,
+    "3|4": 0.0
+   },
+   "sigma": 2.666666666666669,
+   "beyond_limit": false
+  },
+  {
+   "id": "slc_damping_1985_h",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 6.552129933050634e-07,
+   "R": 0.9552238805970149,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": null
+    },
+    "2": {
+     "R": 0.9552238805970149,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9552272853555162,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 3.5643565559073664e-06
+    },
+    "4": {
+     "R": 0.9552272853555162,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "slc_damping_1985_v",
+   "table": "main",
+   "group": "slc_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 6.552129933050634e-07,
+   "R": 1.5434782608695652,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": null
+    },
+    "2": {
+     "R": 1.5434782608695652,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.5434837623764233,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 3.5643565559073664e-06
+    },
+    "4": {
+     "R": 1.5434837623764233,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "atf_damping_off_horizontal",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 1.0174418604651163,
+   "R_error": 0.02543604651162791,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 40.0
+    },
+    "2": {
+     "R": 1.0174418604651163,
+     "err": 0.02543604651162791,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0174442746292294,
+     "err": 0.025436106865730737,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 1.0174442746292294,
+     "err": 0.025436106865730737,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 9.49109124995515e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.6976744186046528,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_off_vertical_first_set",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 0.9163987138263665,
+   "R_error": 0.01738505598577351,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 52.71186440677967
+    },
+    "2": {
+     "R": 0.9163987138263665,
+     "err": 0.01738505598577351,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9164008882374794,
+     "err": 0.017385097236659576,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 0.9164008882374794,
+     "err": 0.017385097236659576,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.0001250732787595681,
+    "3|4": 0.0
+   },
+   "sigma": 4.406779661016952,
+   "beyond_limit": true
+  },
+  {
+   "id": "atf_damping_off_vertical_second_set",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 0.9223300970873787,
+   "R_error": 0.026863983410312,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 34.33333333333333
+    },
+    "2": {
+     "R": 0.9223300970873787,
+     "err": 0.026863983410312,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9223322855723499,
+     "err": 0.026864047152592718,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 0.9223322855723499,
+     "err": 0.026864047152592718,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 8.14651998938549e-05,
+    "3|4": 0.0
+   },
+   "sigma": 2.666666666666665,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_off_longitudinal",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 0.8367346938775511,
+   "R_error": 0.15368596418159103,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 5.444444444444445
+    },
+    "2": {
+     "R": 0.8367346938775511,
+     "err": 0.15368596418159103,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8367366792635949,
+     "err": 0.15368632884433375,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 0.8367366792635949,
+     "err": 0.15368632884433375,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 1.2918429757022402e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.8888888888888888,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_on_horizontal",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 0.9793103448275862,
+   "R_error": 0.05268014268727705,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 18.589743589743588
+    },
+    "2": {
+     "R": 0.9793103448275862,
+     "err": 0.05268014268727705,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.979312668514061,
+     "err": 0.05268026768558397,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 0.979312668514061,
+     "err": 0.05268026768558397,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 4.410923818118861e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.3846153846153855,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_on_vertical_first_set",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 0.9504504504504505,
+   "R_error": 0.016268971674377082,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 58.421052631578945
+    },
+    "2": {
+     "R": 0.9504504504504505,
+     "err": 0.016268971674377082,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.95045270565879,
+     "err": 0.01626901027704235,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 0.95045270565879,
+     "err": 0.01626901027704235,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 0.00013861988535966767,
+    "3|4": 0.0
+   },
+   "sigma": 2.8947368421052575,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_on_vertical_second_set",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 1.0193236714975846,
+   "R_error": 0.03939415155546221,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 25.874999999999996
+    },
+    "2": {
+     "R": 1.0193236714975846,
+     "err": 0.03939415155546221,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0193260901268184,
+     "err": 0.03939424502905579,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 1.0193260901268184,
+     "err": 0.03939424502905579,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 6.139549652484337e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.5000000000000027,
+   "beyond_limit": false
+  },
+  {
+   "id": "atf_damping_on_longitudinal",
+   "table": "main",
+   "group": "atf_ring",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.361726810716601e-07,
+   "R": 1.0526315789473684,
+   "R_error": 0.2532647407993668,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 4.15625
+    },
+    "2": {
+     "R": 1.0526315789473684,
+     "err": 0.2532647407993668,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0526340766088869,
+     "err": 0.253265341740484,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.372778442616408e-06
+    },
+    "4": {
+     "R": 1.0526340766088869,
+     "err": 0.253265341740484,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 9.86183700198563e-06,
+    "3|4": 0.0
+   },
+   "sigma": -0.21874999999999978,
+   "beyond_limit": false
+  },
+  {
+   "id": "iota_damping_vertical",
+   "table": "main",
+   "group": "iota",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 1.6690839570674256e-08,
+   "R": 0.8717948717948718,
+   "R_error": 0.010218840988071758,
+   "bin": "I 1e-8",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 85.3125
+    },
+    "2": {
+     "R": 0.8717948717948718,
+     "err": 0.010218840988071758,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8717949509522472,
+     "err": 0.010218841915923777,
+     "how": "computed: divided by G",
+     "difference_from_2": 9.079816587487244e-08
+    },
+    "4": {
+     "R": 0.8717949509522472,
+     "err": 0.010218841915923777,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 7.74621782815063e-06,
+    "3|4": 0.0
+   },
+   "sigma": 10.9375,
+   "beyond_limit": true
+  },
+  {
+   "id": "iota_damping_horizontal",
+   "table": "main",
+   "group": "iota",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 1.6690839570674256e-08,
+   "R": 0.917910447761194,
+   "R_error": 0.08220093562040542,
+   "bin": "I 1e-8",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 11.166666666666666
+    },
+    "2": {
+     "R": 0.917910447761194,
+     "err": 0.08220093562040542,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9179105311057791,
+     "err": 0.08220094308409961,
+     "how": "computed: divided by G",
+     "difference_from_2": 9.079816587487244e-08
+    },
+    "4": {
+     "R": 0.9179105311057791,
+     "err": 0.08220094308409961,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 1.0139127605506848e-06,
+    "3|4": 0.0
+   },
+   "sigma": 0.9166666666666666,
+   "beyond_limit": false
+  },
+  {
+   "id": "iota_damping_longitudinal",
+   "table": "main",
+   "group": "iota",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 1.6690839570674256e-08,
+   "R": 0.7109375,
+   "R_error": 0.0333251953125,
+   "bin": "I 1e-8",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": 21.333333333333332
+    },
+    "2": {
+     "R": 0.7109375,
+     "err": 0.0333251953125,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.7109375645518211,
+     "err": 0.03332519833836661,
+     "how": "computed: divided by G",
+     "difference_from_2": 9.079816587487244e-08
+    },
+    "4": {
+     "R": 0.7109375645518211,
+     "err": 0.03332519833836661,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "2|3": 1.9370273645552635e-06,
+    "3|4": 0.0
+   },
+   "sigma": 6.166666666666667,
+   "beyond_limit": true
+  },
+  {
+   "id": "electron_plasma_cooling_1996",
+   "table": "main",
+   "group": "plasma_trap",
+   "quantity": "motion",
+   "class": "A",
+   "chi": 4.032636470722187e-12,
+   "R": 0.7004229300747039,
+   "R_error": null,
+   "bin": "I 1e-12",
+   "approximations": {
+    "1": {
+     "R": null,
+     "how": "predicts no damping at all",
+     "excluded_by_sigma": null
+    },
+    "2": {
+     "R": 0.7004229300747039,
+     "err": null,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.7004229300900693,
+     "err": null,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.1937340832778318e-11
+    },
+    "4": {
+     "R": 0.7004229300900693,
+     "err": null,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "vepp3_damping",
+   "table": "main",
+   "group": "binp_camera",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "vepp2000_damping",
+   "table": "main",
+   "group": "binp_camera",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "surf2_tungsten",
+   "table": "main",
+   "group": "surf2",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.5878886270369958e-07,
+   "R": 0.989,
+   "R_error": 0.0140438,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 0.989,
+     "err": 0.0140438,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.989,
+     "err": 0.0140438,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9890008543093641,
+     "err": 0.01404381213119297,
+     "how": "computed: divided by G",
+     "difference_from_2": 8.638112882763949e-07
+    },
+    "4": {
+     "R": 0.9890008543093641,
+     "err": 0.01404381213119297,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 6.0831728319867734e-05,
+    "2|3": 6.0831728319867734e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.7832637890029771,
+   "beyond_limit": false
+  },
+  {
+   "id": "surf2_argon",
+   "table": "main",
+   "group": "surf2",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.5878886270369958e-07,
+   "R": 1.0148,
+   "R_error": 0.03470616,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 1.0148,
+     "err": 0.03470616,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0148,
+     "err": 0.03470616,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0148008765956953,
+     "err": 0.03470618997957278,
+     "how": "computed: divided by G",
+     "difference_from_2": 8.638112882763949e-07
+    },
+    "4": {
+     "R": 1.0148008765956953,
+     "err": 0.03470618997957278,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 2.5257618190900677e-05,
+    "2|3": 2.5257618190900677e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.42643726646796776,
+   "beyond_limit": false
+  },
+  {
+   "id": "surf2_deuterium",
+   "table": "main",
+   "group": "surf2",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.5878886270369958e-07,
+   "R": 1.0196,
+   "R_error": 0.02936448,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 1.0196,
+     "err": 0.02936448,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0196,
+     "err": 0.02936448,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0196008807419896,
+     "err": 0.029364505365369296,
+     "how": "computed: divided by G",
+     "difference_from_2": 8.638112882763949e-07
+    },
+    "4": {
+     "R": 1.0196008807419896,
+     "err": 0.029364505365369296,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 2.999342160213866e-05,
+    "2|3": 2.999342160213866e-05,
+    "3|4": 0.0
+   },
+   "sigma": 0.6674730831262826,
+   "beyond_limit": false
+  },
+  {
+   "id": "als_heat_1.5GeV",
+   "table": "main",
+   "group": "als_calorimetry",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 6.79502793814487e-07,
+   "R": 0.995,
+   "R_error": 0.03,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 0.995,
+     "err": 0.03,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.995,
+     "err": 0.03,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9950036780104454,
+     "err": 0.030000110894787296,
+     "how": "computed: divided by G",
+     "difference_from_2": 3.6964929099880806e-06
+    },
+    "4": {
+     "R": 0.9950036780104454,
+     "err": 0.030000110894787296,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.00012259989499133268,
+    "2|3": 0.00012259989499133268,
+    "3|4": 0.0
+   },
+   "sigma": -0.16666666666666682,
+   "beyond_limit": false
+  },
+  {
+   "id": "als_heat_1.9GeV",
+   "table": "main",
+   "group": "als_calorimetry",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.0538306676267173e-06,
+   "R": 1.0155714285714286,
+   "R_error": 0.03,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": 1.0155714285714286,
+     "err": 0.03,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0155714285714286,
+     "err": 0.03,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.0155772506731613,
+     "err": 0.030000171984999838,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.7328333280537436e-06
+    },
+    "4": {
+     "R": 1.0155772506731613,
+     "err": 0.030000171984999838,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.0001940689451924837,
+    "2|3": 0.0001940689451924837,
+    "3|4": 0.0
+   },
+   "sigma": 0.519047619047619,
+   "beyond_limit": false
+  },
+  {
+   "id": "als_heat_1.9GeV_filters",
+   "table": "main",
+   "group": "als_calorimetry",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 1.0538306676267173e-06,
+   "R": 0.9924375,
+   "R_error": 0.03,
+   "bin": "I 1e-6",
+   "approximations": {
+    "1": {
+     "R": 0.9924375,
+     "err": 0.03,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.9924375,
+     "err": 0.03,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.9924431894787759,
+     "err": 0.030000171984999838,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.7328333280537436e-06
+    },
+    "4": {
+     "R": 0.9924431894787759,
+     "err": 0.030000171984999838,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.00018964820530788858,
+    "2|3": 0.00018964820530788858,
+    "3|4": 0.0
+   },
+   "sigma": -0.25208333333333427,
+   "beyond_limit": false
+  },
+  {
+   "id": "aps_heat",
+   "table": "main",
+   "group": "aps_calorimetry",
+   "quantity": "energy",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "bessy2_light",
+   "table": "main",
+   "group": "ptb",
+   "quantity": "energy",
+   "class": "D",
+   "chi": 9.900065316440088e-07,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "mls_light",
+   "table": "main",
+   "group": "ptb",
+   "quantity": "energy",
+   "class": "D",
+   "chi": 3.4581322126828073e-07,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-7",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "ge_pairs_10GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0482,
+   "R": 43.57032085639965,
+   "R_error": 61.81645822898835,
+   "bin": "III",
+   "approximations": {
+    "3": {
+     "R": 43.57032085639965,
+     "err": 61.81645822898835,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 6.104916011536938,
+     "err": 8.661498887337773,
+     "model": 7.41781575774323,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 6.204944629992937,
+     "err": 8.803416935976161,
+     "model": 7.539356145982149,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 7.21154272462419,
+     "err": 10.231552599131659,
+     "model": 8.762429353534799,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 7.306312790837722,
+     "err": 10.366009948177936,
+     "model": 8.87758030552048,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.07149907233938328,
+   "separates_by_sigma": {
+    "1|2": 0.10815823916901625,
+    "1|3": 0.6060749178815553,
+    "2|3": 0.5881731042741185
+   },
+   "sigma": 0.6886567441102056,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_pairs_20GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0964,
+   "R": 1.9763918851950388,
+   "R_error": 0.8186569796418756,
+   "bin": "III",
+   "approximations": {
+    "3": {
+     "R": 1.9763918851950388,
+     "err": 0.8186569796418756,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.715707135090537,
+     "err": 0.2964587367062266,
+     "model": 0.16908590213230826,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.7706694951310302,
+     "err": 0.31922513237997685,
+     "model": 0.18207076671604883,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.8519458910266443,
+     "err": 0.3528912738362876,
+     "model": 0.20127232563348801,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.9008650117951901,
+     "err": 0.37315445137466413,
+     "model": 0.2128294741669067,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.13774050557819645,
+   "separates_by_sigma": {
+    "1|2": 0.3860643944381319,
+    "1|3": 1.5399425906757591,
+    "2|3": 1.3735252030225007
+   },
+   "sigma": 1.192675210101018,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_pairs_50GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.241,
+   "R": 1.1905029593593273,
+   "R_error": 0.2651905186791826,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 1.1905029593593273,
+     "err": 0.2651905186791826,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.14664501523197623,
+     "err": 0.032665914305675114,
+     "model": 0.015465616028898748,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.25886972852118084,
+     "err": 0.05766453332784257,
+     "model": 0.027301165446916967,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.219827291440154,
+     "err": 0.048967634207500416,
+     "model": 0.023183634825283288,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.34014495959153435,
+     "err": 0.07576899960730189,
+     "model": 0.03587269114389152,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.3213589228637171,
+   "separates_by_sigma": {
+    "1|2": 1.4945029996357957,
+    "1|3": 3.936256655503475,
+    "2|3": 3.6602955217017383
+   },
+   "sigma": 0.7183626334310634,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_pairs_100GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.482,
+   "R": 1.0420403352708567,
+   "R_error": 0.1085665284188817,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 1.0420403352708567,
+     "err": 0.1085665284188817,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.18552918468975552,
+     "err": 0.01932963515938827,
+     "model": 0.006032179258829132,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.42523952708075247,
+     "err": 0.04430421514311558,
+     "model": 0.013825970612549476,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.3211779315599818,
+     "err": 0.03346240241761936,
+     "model": 0.010442577324907219,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.5616740401541258,
+     "err": 0.058518848626613655,
+     "model": 0.01826191658690323,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.6014202931060574,
+   "separates_by_sigma": {
+    "1|2": 4.05376593041035,
+    "1|3": 7.889274558696658,
+    "2|3": 6.639821814413877
+   },
+   "sigma": 0.38723109123147625,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_pairs_120GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.5783999999999999,
+   "R": 0.8707079180392321,
+   "R_error": 0.057472685907035075,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.8707079180392321,
+     "err": 0.057472685907035075,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.15103060844248947,
+     "err": 0.009969054537726727,
+     "model": 0.011315860196411618,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.3825932858877674,
+     "err": 0.025253777178786806,
+     "model": 0.02866552800017546,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.2777171596097153,
+     "err": 0.018331234567369493,
+     "model": 0.020807759332339148,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.5084589729806244,
+     "err": 0.03356177455757599,
+     "model": 0.03809592448308711,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.7079021740606661,
+   "separates_by_sigma": {
+    "1|2": 6.910966672846694,
+    "1|3": 12.522075456171587,
+    "2|3": 10.317783988531678
+   },
+   "sigma": -2.2496265820933483,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_pairs_150GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.723,
+   "R": 0.904610136781358,
+   "R_error": 0.1300571147870915,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.904610136781358,
+     "err": 0.1300571147870915,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.14670394183408084,
+     "err": 0.021091839044299156,
+     "model": 0.018269601134261706,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.4262869402805692,
+     "err": 0.06128789328137731,
+     "model": 0.0530871377435721,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.294288411046638,
+     "err": 0.04231027279020439,
+     "model": 0.03664885769966891,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.5720212052813068,
+     "err": 0.08224032047730916,
+     "model": 0.0712359813252225,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.863414265249925,
+   "separates_by_sigma": {
+    "1|2": 3.488147428033735,
+    "1|3": 5.827487378818135,
+    "2|3": 4.692720784509484
+   },
+   "sigma": -0.7334459431519669,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_glass_10GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0482,
+   "R": 3.7531535147020074,
+   "R_error": 2.4480982932354287,
+   "bin": "III",
+   "approximations": {
+    "3": {
+     "R": 3.7531535147020074,
+     "err": 2.4480982932354287,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 1.1266380754900625,
+     "err": 0.7348808778796406,
+     "model": 0.0720490866160073,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 1.1364718865419567,
+     "err": 0.7412952534062045,
+     "model": 0.0726779639100178,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 1.287053297961257,
+     "err": 0.8395161481403333,
+     "model": 0.08230772291615703,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 1.2957744180062922,
+     "err": 0.8452047401506836,
+     "model": 0.08286544304579141,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.07149907233938328,
+   "separates_by_sigma": {
+    "1|2": 0.1910805680468931,
+    "1|3": 1.0728798947613818,
+    "2|3": 1.0073534316636978
+   },
+   "sigma": 1.1246090576957248,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_glass_20GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0964,
+   "R": 1.268199550019308,
+   "R_error": 0.2548737563205789,
+   "bin": "III",
+   "approximations": {
+    "3": {
+     "R": 1.268199550019308,
+     "err": 0.2548737563205789,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.5528646231909554,
+     "err": 0.11111081315814607,
+     "model": 0.04523436511506142,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.5881338280843942,
+     "err": 0.11819896796272238,
+     "model": 0.04812002649498423,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.6458706928210336,
+     "err": 0.12980251378749139,
+     "model": 0.052843950418751014,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.6761703045317214,
+     "err": 0.13589191497963063,
+     "model": 0.05532300883825213,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.13774050557819645,
+   "separates_by_sigma": {
+    "1|2": 0.7165197877626993,
+    "1|3": 2.806624491886124,
+    "2|3": 2.441714149712269
+   },
+   "sigma": 1.0522838988646914,
+   "beyond_limit": false
+  },
+  {
+   "id": "ge_glass_50GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.241,
+   "R": 0.7093232088060247,
+   "R_error": 0.0566753682502236,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.7093232088060247,
+     "err": 0.0566753682502236,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.25780532596828554,
+     "err": 0.020598806869319815,
+     "model": 0.04589286635038124,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.3551487142375661,
+     "err": 0.02837660450570686,
+     "model": 0.06322131792971335,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.34143660918718005,
+     "err": 0.02728099873168389,
+     "model": 0.06078037609852259,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.4255121867358634,
+     "err": 0.033998689989020045,
+     "model": 0.0757469763007523,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.3213589228637171,
+   "separates_by_sigma": {
+    "1|2": 3.065550643560785,
+    "1|3": 7.966739286885142,
+    "2|3": 6.491119704676877
+   },
+   "sigma": -5.12880286742254,
+   "beyond_limit": true
+  },
+  {
+   "id": "ge_glass_100GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.482,
+   "R": 0.7521998016783141,
+   "R_error": 0.050811437254590794,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.7521998016783141,
+     "err": 0.050811437254590794,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.19420670833503342,
+     "err": 0.013118751099068066,
+     "model": 0.031872630440800194,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.389273827596686,
+     "err": 0.02629562334588641,
+     "model": 0.06388646897748165,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.3136700609953754,
+     "err": 0.02118855467303918,
+     "model": 0.051478602465172336,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.48640247593709646,
+     "err": 0.032856707528254474,
+     "model": 0.07982693540270809,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.6014202931060574,
+   "separates_by_sigma": {
+    "1|2": 5.638107671985292,
+    "1|3": 10.981643572636125,
+    "2|3": 8.63053210807017
+   },
+   "sigma": -4.87685867022581,
+   "beyond_limit": true
+  },
+  {
+   "id": "ge_glass_120GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.5783999999999999,
+   "R": 0.6423131141413462,
+   "R_error": 0.024859180719021007,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.6423131141413462,
+     "err": 0.024859180719021007,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.14849696177600116,
+     "err": 0.005747216937879335,
+     "model": 0.01955352078780322,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.3362251858023971,
+     "err": 0.01301278531004568,
+     "model": 0.044272866470407936,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.25743470878386776,
+     "err": 0.009963389829836833,
+     "model": 0.03389803312811575,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.42529220034952225,
+     "err": 0.01645990940261624,
+     "model": 0.056000875579993926,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.7079021740606661,
+   "separates_by_sigma": {
+    "1|2": 10.933803541605542,
+    "1|3": 19.86453849573174,
+    "2|3": 15.482344720354707
+   },
+   "sigma": -14.388522691134773,
+   "beyond_limit": true
+  },
+  {
+   "id": "ge_glass_150GeV",
+   "table": "main",
+   "group": "na63_2012",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.723,
+   "R": 0.6795451100170024,
+   "R_error": 0.09211519399621795,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.6795451100170024,
+     "err": 0.09211519399621795,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.13589410662018603,
+     "err": 0.01842101695639891,
+     "model": 0.012072441769458288,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.36127800076475153,
+     "err": 0.04897275050096117,
+     "model": 0.032094899001093996,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.2598581672338636,
+     "err": 0.03522486606613958,
+     "model": 0.023085052547694343,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.46423570539260317,
+     "err": 0.06292909982258688,
+     "model": 0.04124136550174057,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 0.863414265249925,
+   "separates_by_sigma": {
+    "1|2": 3.5192202116799494,
+    "1|3": 5.9018602666041975,
+    "2|3": 4.556109850893547
+   },
+   "sigma": -3.4788494284249647,
+   "beyond_limit": true
+  },
+  {
+   "id": "w_35GeV",
+   "table": "main",
+   "group": "na43_tungsten",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.7000000000000001,
+   "R": 0.9152899111180661,
+   "R_error": 0.07748099248495394,
+   "bin": "IV",
+   "approximations": {
+    "3": {
+     "R": 0.9152899111180661,
+     "err": 0.07748099248495394,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.11307179223299892,
+     "err": 0.009571737411115378,
+     "model": 0.0008541542911801843,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.38176854331508486,
+     "err": 0.032317416893031074,
+     "model": 0.0028839132472424167,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.4502504283500139,
+     "err": 0.03811453576792969,
+     "model": 0.003401231446728971,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.7364674037122692,
+     "err": 0.06234333480496894,
+     "model": 0.005563339722244004,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 1.1427077457058639,
+   "separates_by_sigma": {
+    "1|2": 8.846457901783593,
+    "1|3": 10.353740874458342,
+    "2|3": 6.001981490600529
+   },
+   "sigma": -1.09330154616158,
+   "beyond_limit": false
+  },
+  {
+   "id": "w_70GeV",
+   "table": "main",
+   "group": "na43_tungsten",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 1.4000000000000001,
+   "R": 0.9013310905891655,
+   "R_error": 0.13864070636522766,
+   "bin": "V",
+   "approximations": {
+    "3": {
+     "R": 0.9013310905891655,
+     "err": 0.13864070636522766,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.06275604114204983,
+     "err": 0.009652992073014887,
+     "model": 0.0008245916536056274,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.387671374915527,
+     "err": 0.05963073260985071,
+     "model": 0.005093861471815587,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.4365984327405896,
+     "err": 0.06715658179897062,
+     "model": 0.005736745292780409,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 0.886891618275885,
+     "err": 0.13641965944700166,
+     "model": 0.011653434677750216,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 2.088051903092943,
+   "separates_by_sigma": {
+    "1|2": 5.566727513285527,
+    "1|3": 6.048548593210557,
+    "2|3": 3.352064988938451
+   },
+   "sigma": -0.7116878729029723,
+   "beyond_limit": false
+  },
+  {
+   "id": "w_110GeV",
+   "table": "main",
+   "group": "na43_tungsten",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 2.2,
+   "R": 1.0677403604287992,
+   "R_error": 0.0791536758172903,
+   "bin": "V",
+   "approximations": {
+    "3": {
+     "R": 1.0677403604287992,
+     "err": 0.0791536758172903,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.050075283557747895,
+     "err": 0.003712178454692005,
+     "model": 0.0007584524637239016,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.473659759597976,
+     "err": 0.03511332197263508,
+     "model": 0.007174166297424214,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.516874315220583,
+     "err": 0.03831690128190311,
+     "model": 0.007828704501744149,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 1.2267894347522512,
+     "err": 0.09094429396249447,
+     "model": 0.018581252129811092,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 3.083281892190514,
+   "separates_by_sigma": {
+    "1|2": 12.182588258599662,
+    "1|3": 12.856826500643107,
+    "2|3": 6.959449949990638
+   },
+   "sigma": 0.8558081444652502,
+   "beyond_limit": false
+  },
+  {
+   "id": "w_149GeV",
+   "table": "main",
+   "group": "na43_tungsten",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 2.98,
+   "R": 1.0007457984252848,
+   "R_error": 0.05135225726195064,
+   "bin": "V",
+   "approximations": {
+    "3": {
+     "R": 1.0007457984252848,
+     "err": 0.05135225726195064,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.035976283715050954,
+     "err": 0.0018460865682087125,
+     "model": 0.0005044689554148636,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.4546723230836522,
+     "err": 0.023331049844646068,
+     "model": 0.006375535441591526,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.4847498811202522,
+     "err": 0.024874449277885905,
+     "model": 0.0067972909070624,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 1.285359900939644,
+     "err": 0.06595694172397364,
+     "model": 0.018023656131216842,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 4.001853970750401,
+   "separates_by_sigma": {
+    "1|2": 18.041549076793984,
+    "1|3": 18.78728543107448,
+    "2|3": 10.04816428366351
+   },
+   "sigma": 0.014523186809109289,
+   "beyond_limit": false
+  },
+  {
+   "id": "w_243GeV",
+   "table": "main",
+   "group": "na43_tungsten",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 4.86,
+   "R": 1.0593292096545857,
+   "R_error": 0.06224460681046129,
+   "bin": "V",
+   "approximations": {
+    "3": {
+     "R": 1.0593292096545857,
+     "err": 0.06224460681046129,
+     "how": "quoted curve (read off)"
+    },
+    "1": {
+     "R": 0.025430557418408533,
+     "err": 0.001494261682820809,
+     "model": 0.00032519236582523943,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "1 to E": {
+     "R": 0.502047396749349,
+     "err": 0.029499557386006993,
+     "model": 0.0064199135716601395,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2": {
+     "R": 0.512750316874738,
+     "err": 0.030128445033828815,
+     "model": 0.0065567767893847505,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    },
+    "2 to E": {
+     "R": 1.6417252983868553,
+     "err": 0.09646533368243244,
+     "model": 0.02099350498039453,
+     "how": "computed: own classical over own quantum prediction for the same field distribution and threshold, times the printed curve"
+    }
+   },
+   "chi_power": 6.087289877575408,
+   "separates_by_sigma": {
+    "1|2": 16.174739815120137,
+    "1|3": 16.610252762692564,
+    "2|3": 8.781144596900008
+   },
+   "sigma": 0.9531622528397806,
+   "beyond_limit": false
+  },
+  {
+   "id": "si_pos_2021_6.2mm",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0116,
+   "R": 1.0318643792718527,
+   "R_error": 0.01985065923112277,
+   "bin": "II",
+   "approximations": {
+    "2q": {
+     "R": 1.0318643792718527,
+     "err": 0.01985065923112277,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.7510288476332863,
+     "err": 0.01579700707846456,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "measured_loss_percent": 17.335321571767125,
+    "1 computed": {
+     "R": 0.5513441778598256,
+     "how": "own loss along the path 31.4%, fully in that approximation"
+    },
+    "2 computed": {
+     "R": 0.7588986540375641,
+     "how": "own loss along the path 22.8%, fully in that approximation"
+    },
+    "3 computed": {
+     "R": 0.8074119414592816,
+     "how": "own loss along the path 21.5%, fully in that approximation"
+    }
+   },
+   "chi_power": 0.02493000239935905,
+   "separates_by_sigma": {
+    "1q|2q": 14.147415880186974
+   },
+   "sigma": 1.6052050917228118,
+   "beyond_limit": false
+  },
+  {
+   "id": "c_el_2021_1.5mm",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0576,
+   "R": 0.9836382606828176,
+   "R_error": 0.01704520980568132,
+   "bin": "III",
+   "approximations": {
+    "2q": {
+     "R": 1.4579392831201843,
+     "err": 0.025264248004624474,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.5973431274966504,
+     "err": 0.010351202612934426,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "3": {
+     "R": 0.9836382606828176,
+     "err": 0.01704520980568132,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4": {
+     "R": 0.9513767626506475,
+     "err": 0.016486158755529834,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "measured_loss_percent": 49.3983134514911,
+    "1 computed": {
+     "R": 0.1994728404661407,
+     "how": "own loss along the path 247.6%, fully in that approximation"
+    },
+    "2 computed": {
+     "R": 0.6956529263791202,
+     "how": "own loss along the path 71.0%, fully in that approximation"
+    },
+    "3 computed": {
+     "R": 0.8941183296780897,
+     "how": "own loss along the path 55.2%, fully in that approximation"
+    }
+   },
+   "chi_power": 0.21492116490811078,
+   "separates_by_sigma": {
+    "1q|2q": 34.06379463445762,
+    "1q|3": 22.662973210069353,
+    "1q|4": 21.474598201066463,
+    "2q|3": 18.773605386970104,
+    "3|4": 1.8927017267582709
+   },
+   "sigma": -0.959902488951994,
+   "beyond_limit": false
+  },
+  {
+   "id": "si_pos_2019_6.2mm_100microrad",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0139,
+   "R": 0.8906843072437919,
+   "R_error": 0.010437977431493196,
+   "bin": "II",
+   "approximations": {
+    "4": {
+     "R": 0.8906843072437919,
+     "err": 0.010437977431493196,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.7115618465088385,
+     "err": 0.008338831654005938,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4 (constant field)": {
+     "R": 1.338506003513264,
+     "err": 0.015686024041249306,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": 0.026336987514890206,
+   "separates_by_sigma": {
+    "1q|4": 17.160648402487414
+   },
+   "sigma": -10.472880735149285,
+   "beyond_limit": true
+  },
+  {
+   "id": "si_pos_2019_2.0mm_100microrad",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0155,
+   "R": 0.9315266274932026,
+   "R_error": 0.008095090293004542,
+   "bin": "II",
+   "approximations": {
+    "4": {
+     "R": 0.9315266274932026,
+     "err": 0.008095090293004542,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.8570321835613844,
+     "err": 0.007447723666912436,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4 (constant field)": {
+     "R": 1.2809940470982468,
+     "err": 0.011132008651182962,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": 0.029257942378432978,
+   "separates_by_sigma": {
+    "1q|4": 9.202422855763983
+   },
+   "sigma": -8.45862986432275,
+   "beyond_limit": true
+  },
+  {
+   "id": "si_pos_2019_6.2mm_85microrad",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0139,
+   "R": 0.8142251922720151,
+   "R_error": 0.008075529931353081,
+   "bin": "II",
+   "approximations": {
+    "4": {
+     "R": 0.8142251922720151,
+     "err": 0.008075529931353081,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.642443125830367,
+     "err": 0.006371786013348923,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4 (constant field)": {
+     "R": 1.2326348756875658,
+     "err": 0.01222534002573473,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": 0.026336987514890206,
+   "separates_by_sigma": {
+    "1q|4": 21.271924926524967
+   },
+   "sigma": -23.004658431977077,
+   "beyond_limit": true
+  },
+  {
+   "id": "si_pos_2019_4.2mm_85microrad",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0143,
+   "R": 0.8313731154763355,
+   "R_error": 0.008061399400384034,
+   "bin": "II",
+   "approximations": {
+    "4": {
+     "R": 0.8313731154763355,
+     "err": 0.008061399400384034,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.6988773861328925,
+     "err": 0.0067766561567073275,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4 (constant field)": {
+     "R": 1.2272270167606112,
+     "err": 0.011899791986153875,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": 0.02758106805464088,
+   "separates_by_sigma": {
+    "1q|4": 16.43582246242893
+   },
+   "sigma": -20.917817881053175,
+   "beyond_limit": true
+  },
+  {
+   "id": "si_pos_2019_1.1mm_85microrad",
+   "table": "main",
+   "group": "na63_mimosa",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.0155,
+   "R": 0.8126002100229501,
+   "R_error": 0.012857523675524432,
+   "bin": "II",
+   "approximations": {
+    "4": {
+     "R": 0.8126002100229501,
+     "err": 0.012857523675524432,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.774510290310975,
+     "err": 0.012254838568561792,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "4 (constant field)": {
+     "R": 1.0770666757221552,
+     "err": 0.017042095377781025,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": 0.030130906710418633,
+   "separates_by_sigma": {
+    "1q|4": 2.9624615651677235
+   },
+   "sigma": -14.575107517303966,
+   "beyond_limit": true
+  },
+  {
+   "id": "si_pos_2018_3.8mm",
+   "table": "main",
+   "group": "na63_2018",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 1.4,
+   "R": 0.9433356816464726,
+   "R_error": null,
+   "bin": "V",
+   "approximations": {
+    "4": {
+     "R": 0.9433356816464726,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.5314830586713203,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "3 (classical spectrum)": {
+     "R": 0.6897411443130727,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "2q": {
+     "R": 1.067341024787407,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "si_pos_2018_10mm",
+   "table": "main",
+   "group": "na63_2018",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 1.4,
+   "R": 1.2344715795273442,
+   "R_error": null,
+   "bin": "V",
+   "approximations": {
+    "4": {
+     "R": 1.2344715795273442,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "1q": {
+     "R": 0.7022146741232046,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "3 (classical spectrum)": {
+     "R": 1.0677947730797208,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    },
+    "2q": {
+     "R": 1.4895493592821079,
+     "err": null,
+     "how": "quoted curve summed; quantum spectrum along the path of the approximation, statistical error only"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "cole_2018",
+   "table": "main",
+   "group": "gemini_2018a",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 0.06528734685524626,
+   "R": null,
+   "R_error": null,
+   "bin": "III",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "poder_2018_LL",
+   "table": "main",
+   "group": "gemini_2018b",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 0.1424451204114464,
+   "R": 0.5714285714285715,
+   "R_error": null,
+   "bin": "III",
+   "approximations": {
+    "2": {
+     "R": 0.5714285714285715,
+     "err": null,
+     "how": "quoted"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "poder_2018_LL_with_G",
+   "table": "main",
+   "group": "gemini_2018b",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 0.1424451204114464,
+   "R": 0.8000000000000002,
+   "R_error": null,
+   "bin": "III",
+   "approximations": {
+    "3": {
+     "R": 0.8000000000000002,
+     "err": null,
+     "how": "quoted"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "los_2026",
+   "table": "main",
+   "group": "gemini_2026",
+   "quantity": "motion",
+   "class": "C",
+   "chi": 0.07229089860880904,
+   "R": null,
+   "R_error": null,
+   "bin": "III",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "plasma_mirror_apollon",
+   "table": "main",
+   "group": "plasma_mirror",
+   "quantity": "energy",
+   "class": "C",
+   "chi": 0.1500656412565032,
+   "R": null,
+   "R_error": null,
+   "bin": "III",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "plasma_mirror_eli",
+   "table": "main",
+   "group": "plasma_mirror",
+   "quantity": "energy",
+   "class": "C",
+   "chi": 0.29309695557910775,
+   "R": null,
+   "R_error": null,
+   "bin": "IV",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "e144_ir",
+   "table": "main",
+   "group": "e144",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.13236594053230535,
+   "R": 1.1166666666666667,
+   "R_error": 0.34021561790527294,
+   "bin": "III",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": 0.342919785355505,
+   "beyond_limit": false
+  },
+  {
+   "id": "e144_green",
+   "table": "main",
+   "group": "e144",
+   "quantity": "energy",
+   "class": "B",
+   "chi": 0.18645068848266572,
+   "R": 1.5466666666666669,
+   "R_error": 0.6540846020712203,
+   "bin": "III",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": 0.8357736368286236,
+   "beyond_limit": false
+  },
+  {
+   "id": "plasma_wiggler_2002",
+   "table": "main",
+   "group": "slac_e157",
+   "quantity": "energy",
+   "class": "D",
+   "chi": 2.6187013456606464e-06,
+   "R": 0.2,
+   "R_error": null,
+   "bin": "I 1e-6",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "slc_beamstrahlung",
+   "table": "main",
+   "group": "slc_collisions",
+   "quantity": "motion",
+   "class": "D",
+   "chi": 0.0015559644318476238,
+   "R": null,
+   "R_error": null,
+   "bin": "I 1e-3",
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "rhic_gold_70",
+   "table": "second",
+   "group": "rhic_coasting",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 2.5042882430078772e-17,
+   "R": 1.3207547169811322,
+   "R_error": 0.18867924528301888,
+   "bin": "I 1e-17",
+   "approximations": {
+    "1": {
+     "R": 1.3207547169811322,
+     "err": 0.18867924528301888,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.3207547169811322,
+     "err": 0.18867924528301888,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.3207547169811322,
+     "err": 0.18867924528301888,
+     "how": "computed: divided by G",
+     "difference_from_2": 0.0
+    },
+    "4": {
+     "R": 1.3207547169811322,
+     "err": 0.18867924528301888,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.0,
+    "2|3": 0.0,
+    "3|4": 0.0
+   },
+   "sigma": 1.7000000000000002,
+   "beyond_limit": false
+  },
+  {
+   "id": "rhic_gold_100",
+   "table": "second",
+   "group": "rhic_coasting",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 5.1085347053919916e-17,
+   "R": 0.8391608391608392,
+   "R_error": 0.13986013986013984,
+   "bin": "I 1e-17",
+   "approximations": {
+    "1": {
+     "R": 0.8391608391608392,
+     "err": 0.13986013986013984,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.8391608391608392,
+     "err": 0.13986013986013984,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.8391608391608392,
+     "err": 0.13986013986013984,
+     "how": "computed: divided by G",
+     "difference_from_2": 0.0
+    },
+    "4": {
+     "R": 0.8391608391608392,
+     "err": 0.13986013986013984,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 0.0,
+    "2|3": 0.0,
+    "3|4": 0.0
+   },
+   "sigma": -1.1500000000000004,
+   "beyond_limit": false
+  },
+  {
+   "id": "rhic_deuteron",
+   "table": "second",
+   "group": "rhic_coasting",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 5.154469799091622e-15,
+   "R": 25.0,
+   "R_error": 50.0,
+   "bin": "I 1e-15",
+   "approximations": {
+    "1": {
+     "R": 25.0,
+     "err": 50.0,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 25.0,
+     "err": 50.0,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 25.000000000000693,
+     "err": 50.000000000001386,
+     "how": "computed: divided by G",
+     "difference_from_2": 2.7755575615628914e-14
+    },
+    "4": {
+     "R": 25.000000000000693,
+     "err": 50.000000000001386,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 1.385558334732157e-14,
+    "2|3": 1.385558334732157e-14,
+    "3|4": 0.0
+   },
+   "sigma": 0.48,
+   "beyond_limit": false
+  },
+  {
+   "id": "project8_2015",
+   "table": "second",
+   "group": "project8",
+   "quantity": "energy",
+   "class": "A",
+   "chi": 7.507343780829456e-11,
+   "R": 0.9252873563218391,
+   "R_error": 0.022988505747126436,
+   "bin": "I 1e-11",
+   "approximations": {
+    "1": {
+     "R": 0.9252873563218391,
+     "err": 0.022988505747126436,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 0.9252873563218391,
+     "err": 0.022988505747126436,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 0.925287356699726,
+     "err": 0.02298850575651493,
+     "how": "computed: divided by G",
+     "difference_from_2": 4.083995364112525e-10
+    },
+    "4": {
+     "R": 0.925287356699726,
+     "err": 0.02298850575651493,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 1.643807722601442e-08,
+    "2|3": 1.643807722601442e-08,
+    "3|4": 0.0
+   },
+   "sigma": -3.2499999999999973,
+   "beyond_limit": true
+  },
+  {
+   "id": "hanneke_2011",
+   "table": "second",
+   "group": "harvard_trap",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "plasma_cavity_2016",
+   "table": "second",
+   "group": "berkeley_trap",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "kara_2024",
+   "table": "second",
+   "group": "kara",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": 0.2333333333333333,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "srrc_1995",
+   "table": "second",
+   "group": "srrc",
+   "quantity": "motion",
+   "class": "D",
+   "chi": null,
+   "R": 0.8509090909090908,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "esrf_polarisation",
+   "table": "second",
+   "group": "esrf_pol",
+   "quantity": "spin",
+   "class": "A",
+   "chi": null,
+   "R": 0.9811320754716981,
+   "R_error": 0.037023851904592384,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": 0.5000000000000012,
+   "beyond_limit": false
+  },
+  {
+   "id": "hera_polarisation",
+   "table": "second",
+   "group": "hera_pol",
+   "quantity": "spin",
+   "class": "A",
+   "chi": null,
+   "R": 1.007,
+   "R_error": 0.01,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": 0.6999999999999895,
+   "beyond_limit": false
+  },
+  {
+   "id": "duke_polarisation",
+   "table": "second",
+   "group": "duke_pol",
+   "quantity": "spin",
+   "class": "A",
+   "chi": 9.313281832337078e-07,
+   "R": 1.0333333333333334,
+   "R_error": 0.155,
+   "bin": "I 1e-7",
+   "approximations": {
+    "1": {
+     "R": 1.0333333333333334,
+     "err": 0.155,
+     "how": "authors' prediction or formula; loss per turn is too small to change it"
+    },
+    "2": {
+     "R": 1.0333333333333334,
+     "err": 0.155,
+     "how": "as printed"
+    },
+    "3": {
+     "R": 1.033338568635052,
+     "err": 0.1550007852952578,
+     "how": "computed: divided by G",
+     "difference_from_2": 5.06642101805177e-06
+    },
+    "4": {
+     "R": 1.033338568635052,
+     "err": 0.1550007852952578,
+     "how": "same mean as (3)"
+    }
+   },
+   "chi_power": null,
+   "separates_by_sigma": {
+    "1|2": 0.0,
+    "1|3": 3.377596899663614e-05,
+    "2|3": 3.377596899663614e-05,
+    "3|4": 0.0
+   },
+   "sigma": -0.2222222222222222,
+   "beyond_limit": false
+  },
+  {
+   "id": "tevatron_light",
+   "table": "second",
+   "group": "tevatron_light",
+   "quantity": "energy",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "lhc_shrinking",
+   "table": "second",
+   "group": "lhc_shrinking",
+   "quantity": "energy",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  },
+  {
+   "id": "e320",
+   "table": "second",
+   "group": "e320",
+   "quantity": "energy",
+   "class": "D",
+   "chi": null,
+   "R": null,
+   "R_error": null,
+   "bin": null,
+   "approximations": {},
+   "chi_power": null,
+   "separates_by_sigma": {},
+   "sigma": null
+  }
+ ],
+ "gaps": {
+  "I 1e-14": {
+   "grade": "entries without a usable error",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 1,
+    "B": 0,
+    "C": 0,
+    "D": 1
+   }
+  },
+  "I 1e-12": {
+   "grade": "entries without a usable error",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 1,
+    "B": 0,
+    "C": 0,
+    "D": 0
+   }
+  },
+  "I 1e-8": {
+   "grade": "relative or fitted only",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 0,
+    "C": 3,
+    "D": 0
+   }
+  },
+  "I 1e-7": {
+   "grade": "tested",
+   "groups_absolute": [
+    "als_calorimetry",
+    "atf_ring",
+    "slc_ring",
+    "surf2"
+   ],
+   "best_error": 0.012185853103937787,
+   "motion_absolute": [
+    "atf_ring",
+    "slc_ring"
+   ],
+   "entries": {
+    "A": 33,
+    "B": 0,
+    "C": 0,
+    "D": 3
+   }
+  },
+  "I 1e-6": {
+   "grade": "tested",
+   "groups_absolute": [
+    "alba_streak",
+    "als_calorimetry",
+    "slc_ring"
+   ],
+   "best_error": 0.028661962516317887,
+   "motion_absolute": [
+    "slc_ring"
+   ],
+   "entries": {
+    "A": 9,
+    "B": 0,
+    "C": 2,
+    "D": 1
+   }
+  },
+  "I 1e-3": {
+   "grade": "entries without a usable error",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 1
+   }
+  },
+  "II": {
+   "grade": "relative or fitted only",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 6,
+    "C": 0,
+    "D": 0
+   }
+  },
+  "III": {
+   "grade": "relative or fitted only",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 7,
+    "C": 5,
+    "D": 0
+   }
+  },
+  "IV": {
+   "grade": "relative or fitted only",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 9,
+    "C": 1,
+    "D": 0
+   }
+  },
+  "V": {
+   "grade": "relative or fitted only",
+   "groups_absolute": [],
+   "best_error": null,
+   "motion_absolute": [],
+   "entries": {
+    "A": 0,
+    "B": 6,
+    "C": 0,
+    "D": 0
+   }
+  }
+ },
+ "uses": [
+  {
+   "use": "colliding beams",
+   "bin": "I 1e-5",
+   "names": [
+    "LEP2"
+   ],
+   "regular": false,
+   "grade": "empty",
+   "O1": "one use only"
+  },
+  {
+   "use": "colliding beams",
+   "bin": "I 1e-4",
+   "names": [
+    "CEPC 240",
+    "FCC-ee 365"
+   ],
+   "regular": true,
+   "grade": "empty",
+   "O1": "met"
+  },
+  {
+   "use": "colliding beams",
+   "bin": "III",
+   "names": [
+    "ILC 250",
+    "ILC 500"
+   ],
+   "regular": true,
+   "grade": "relative or fitted only",
+   "O1": "met"
+  },
+  {
+   "use": "colliding beams",
+   "bin": "IV",
+   "names": [
+    "ILC 1000"
+   ],
+   "regular": false,
+   "grade": "relative or fitted only",
+   "O1": "one use only"
+  },
+  {
+   "use": "colliding beams",
+   "bin": "V",
+   "names": [
+    "CLIC 3000",
+    "structure, flat, 1 TeV",
+    "structure, flat, 3 TeV",
+    "laser plasma, flat, 1 TeV"
+   ],
+   "regular": true,
+   "grade": "relative or fitted only",
+   "O1": "met"
+  },
+  {
+   "use": "colliding beams",
+   "bin": "VI",
+   "names": [
+    "plasma, flat, 1 TeV",
+    "plasma, flat, 3 TeV",
+    "plasma, flat, 15 TeV",
+    "plasma, round, 15 TeV",
+    "structure, round, 15 TeV",
+    "laser plasma, flat, 3 TeV",
+    "laser plasma, round, 15 TeV"
+   ],
+   "regular": true,
+   "grade": "empty",
+   "O1": "met"
+  },
+  {
+   "use": "proton rings",
+   "bin": "I 1e-14",
+   "names": [
+    "SPS, CERN",
+    "HERA-p, DESY"
+   ],
+   "regular": true,
+   "grade": "entries without a usable error",
+   "O1": "met"
+  },
+  {
+   "use": "pulsars",
+   "bin": "II",
+   "names": [
+    "millisecond pulsar, radiation balances the surface field",
+    "polar cap, primary particles"
+   ],
+   "regular": true,
+   "grade": "relative or fitted only",
+   "O1": "met"
+  },
+  {
+   "use": "pulsars",
+   "bin": "III",
+   "names": [
+    "young pulsar, radiation balances the surface field",
+    "magnetar, radiation balances the surface field",
+    "polar cap, pairs of the cascade"
+   ],
+   "regular": true,
+   "grade": "relative or fitted only",
+   "O1": "met"
+  },
+  {
+   "use": "storage rings",
+   "bin": "I 1e-8",
+   "names": [
+    "IOTA, Fermilab, single electron"
+   ],
+   "regular": false,
+   "grade": "relative or fitted only",
+   "O1": "one use only"
+  },
+  {
+   "use": "storage rings",
+   "bin": "I 1e-7",
+   "names": [
+    "FCC-ee 45.6",
+    "SURF II, NIST",
+    "Advanced Light Source, Berkeley (calorimeter)",
+    "BESSY II, Berlin",
+    "Metrology Light Source, Berlin"
+   ],
+   "regular": true,
+   "grade": "tested",
+   "O1": "not met"
+  },
+  {
+   "use": "storage rings",
+   "bin": "I 1e-6",
+   "names": [
+    "FCC-ee 175",
+    "ALBA, Barcelona",
+    "LEP 2, CERN"
+   ],
+   "regular": true,
+   "grade": "tested",
+   "O1": "not met"
+  }
+ ],
+ "scattering": {
+  "chi": null,
+  "why": "sum over photon emission between incoming and outgoing momenta, order by order in alpha (radcor_review2023, section 2.1): no outer field, no path, no formation in a constant field",
+  "own_test": [
+   {
+    "what": "electron-proton scattering, radiative tail to 200 MeV below the elastic line",
+    "result": "electromagnetic processes 'understood to a few parts per thousand'; the overall height was set to 1 by the mean ratio",
+    "source": "mami_isr2017, p. 4 and 5"
+   },
+   {
+    "what": "second hard photon at small angle, measured over the generator Phokhara (muons)",
+    "value": 0.763,
+    "error": 0.019,
+    "source": "babar_isr2023, summary"
+   },
+   {
+    "what": "the same, large angle",
+    "value": 0.96,
+    "error": 0.03,
+    "source": "babar_isr2023, summary"
+   },
+   {
+    "what": "sum of additional photons, measured over the generator AfkQed (muons)",
+    "value": 1.061,
+    "error": 0.015,
+    "source": "babar_isr2023, summary"
+   }
+  ]
+ },
+ "damping_sums": {
+  "SLC 1995 positrons, x+y+z": {
+   "R": 0.9365427160841838,
+   "err": 0.03538427817051363,
+   "sigma": -1.7933751145076713
+  },
+  "SLC 1995 positrons, x+y": {
+   "R": 0.916097856178334,
+   "err": 0.024954296063472832,
+   "sigma": -3.3622324431935744
+  },
+  "SLC 1995 electrons, x+y": {
+   "R": 0.9637587009342992,
+   "err": 0.05546706632360953,
+   "sigma": -0.6533840974076314
+  },
+  "ATF off, x+y+z": {
+   "R": 0.9297866302295,
+   "err": 0.05432766499639042,
+   "sigma": -1.2924054397545892
+  },
+  "ATF off, x+y": {
+   "R": 0.9790015329395051,
+   "err": 0.017090892896729378,
+   "sigma": -1.2286348751570089
+  },
+  "ATF on, x+y+z": {
+   "R": 0.9997572486153398,
+   "err": 0.09766684591425052,
+   "sigma": -0.0024855044963094674
+  },
+  "ATF on, x+y": {
+   "R": 0.9677009822169538,
+   "err": 0.03216159188088085,
+   "sigma": -1.0042729819678817
+  },
+  "SLC 1992 linac, x+y": {
+   "R": 0.967392574701001,
+   "err": 0.034544523777553154,
+   "sigma": -0.9439245858177697
+  },
+  "SLC 1992 ring, x+y": {
+   "R": 0.9771889552043023,
+   "err": 0.04830436532078459,
+   "sigma": -0.4722356798233825
+  },
+  "SLC 1992 synchrotron, x+y": {
+   "R": 0.9330007872985524,
+   "err": 0.02832029120616787,
+   "sigma": -2.365767082467565
+  }
+ },
+ "means_absolute": {
+  "energy": {
+   "n": 7,
+   "R": 0.998695461274236,
+   "err": 0.009765551973019414,
+   "chi2": 1.7345756266483074,
+   "chi2_against_1": 1.752420783116704
+  },
+  "motion, vertical": {
+   "n": 15,
+   "R": 0.9510287251585349,
+   "err": 0.005902554156788529,
+   "chi2": 42.92440202652745,
+   "chi2_against_1": 111.75837846663396
+  },
+  "motion, horizontal and longitudinal": {
+   "n": 16,
+   "R": 0.8631163575561505,
+   "err": 0.010519281294531896,
+   "chi2": 362.75350204361433,
+   "chi2_against_1": 532.0823559934687
+  },
+  "motion, vertical, usual settings": {
+   "n": 9,
+   "R": 0.9273150812986557,
+   "err": 0.009057138648531816,
+   "chi2": 16.338013213475126,
+   "chi2_against_1": 80.7410855662
+  },
+  "motion, horizontal and longitudinal, usual settings": {
+   "n": 10,
+   "R": 0.9932014612026023,
+   "err": 0.015911725123638126,
+   "chi2": 4.061159511290138,
+   "chi2_against_1": 4.243715727288288
+  },
+  "motion, vertical, SLC 1992 all tunes": {
+   "n": 7,
+   "R": 0.965824549019967,
+   "err": 0.007590000058221543,
+   "chi2": 17.159235759826036,
+   "chi2_against_1": 37.43349288287265
+  }
+ },
+ "beyond_limit_absolute": [
+  [
+   "slc_damping_1995_pv",
+   0.8537170263788969,
+   4.357142857142856
+  ],
+  [
+   "slc_damping_1992_tune8.305_h",
+   0.7983367983367984,
+   5.705882352941175
+  ],
+  [
+   "slc_damping_1992_tune8.272_v",
+   0.8818181818181817,
+   3.058823529411767
+  ],
+  [
+   "slc_damping_1992_tune8.229_h",
+   0.6037735849056604,
+   6.146341463414636
+  ],
+  [
+   "slc_damping_1992_tune8.213a_h",
+   0.6284779050736496,
+   5.404761904761906
+  ],
+  [
+   "slc_damping_1992_tune8.213b_h",
+   0.5791855203619909,
+   4.043478260869565
+  ],
+  [
+   "slc_damping_1992_tune8.186_h",
+   0.4124597207303974,
+   6.511904761904763
+  ],
+  [
+   "atf_damping_off_vertical_first_set",
+   0.9163987138263665,
+   4.406779661016952
+  ]
+ ],
+ "tension_absolute": [
+  [
+   "slc_damping_1992_synchrotron_v",
+   0.9129411764705883,
+   2.3125000000000004
+  ],
+  [
+   "slc_damping_1992_tune8.229_v",
+   0.9556650246305419,
+   2.2499999999999964
+  ],
+  [
+   "slc_damping_1992_tune8.213a_v",
+   0.9724310776942355,
+   2.2000000000000064
+  ],
+  [
+   "slc_damping_1992_tune8.186_v",
+   0.9417475728155339,
+   2.666666666666669
+  ],
+  [
+   "atf_damping_off_vertical_second_set",
+   0.9223300970873787,
+   2.666666666666665
+  ],
+  [
+   "atf_damping_on_vertical_first_set",
+   0.9504504504504505,
+   2.8947368421052575
+  ]
+ ],
+ "n_absolute_with_error": 38,
+ "reach": {
+  "A": {
+   "chi": [
+    1.5878886270369958e-07,
+    1.8649201660076494e-06
+   ],
+   "gamma": [
+    587.0853542730017,
+    5829.7575679309075
+   ],
+   "eta_lab": [
+    4.5351952046505963e-07,
+    5.2891370036905074e-05
+   ]
+  },
+  "B": {
+   "chi": [
+    0.0116,
+    4.86
+   ],
+   "gamma": [
+    19569.511809100055,
+    475539.13696113136
+   ],
+   "eta_lab": [
+    4.588820826113661,
+    11243.37263933662
+   ]
+  },
+  "C": {
+   "chi": [
+    1.6690839570674256e-08,
+    3.5476168672009776e-06
+   ],
+   "gamma": [
+    191.58552061108955,
+    166732.24061353249
+   ],
+   "eta_lab": [
+    1.5556820925049175e-08,
+    0.002877599621837901
+   ]
+  }
+ }
+}

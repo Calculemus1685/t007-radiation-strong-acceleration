@@ -1,0 +1,1946 @@
+{
+ "Ec_electron": {
+  "printed": "1.3233e18",
+  "value": 1.3232854777399647e+18,
+  "source": "CO[\"critical_field_V_per_m\"][\"electron\"]",
+  "ok": true
+ },
+ "Bc_electron": {
+  "printed": "4.4140e9",
+  "value": 4414005230.711857,
+  "source": "CO[\"critical_field_T\"][\"electron\"]",
+  "ok": true
+ },
+ "a_chi1_electron": {
+  "printed": "2.327e29",
+  "value": 2.327420975045088e+29,
+  "source": "CO[\"proper_acceleration_at_chi_1_m_per_s2\"][\"electron\"]",
+  "ok": true
+ },
+ "a_chi1_proton": {
+  "printed": "4.274e32",
+  "value": 4.273500245506375e+32,
+  "source": "CO[\"proper_acceleration_at_chi_1_m_per_s2\"][\"proton\"]",
+  "ok": true
+ },
+ "eta_rest_chi1": {
+  "printed": "0.00486",
+  "value": 0.004864901709533334,
+  "source": "CO[\"eta_rest_at_chi_1\"]",
+  "ok": true
+ },
+ "G_0.001": {
+  "printed": "0.994",
+  "value": 0.9940936015848661,
+  "source": "Gx(1e-3)",
+  "ok": true
+ },
+ "G_0.01": {
+  "printed": "0.945",
+  "value": 0.9448309820470056,
+  "source": "Gx(1e-2)",
+  "ok": true
+ },
+ "G_0.1": {
+  "printed": "0.655",
+  "value": 0.6549563225684071,
+  "source": "Gx(0.1)",
+  "ok": true
+ },
+ "G_1": {
+  "printed": "0.182",
+  "value": 0.18207534042183707,
+  "source": "Gx(1)",
+  "ok": true
+ },
+ "G_10": {
+  "printed": "0.0187",
+  "value": 0.018656762023251772,
+  "source": "Gx(10)",
+  "ok": true
+ },
+ "chi_G99": {
+  "printed": "0.0017",
+  "value": 0.0017025435638660233,
+  "source": "CO[\"chi_where_G_equals\"][\"0.99\"]",
+  "ok": true
+ },
+ "chi_G90": {
+  "printed": "0.0193",
+  "value": 0.01933204833917389,
+  "source": "CO[\"chi_where_G_equals\"][\"0.9\"]",
+  "ok": true
+ },
+ "chi_G50": {
+  "printed": "0.20",
+  "value": 0.20078790732519916,
+  "source": "CO[\"chi_where_G_equals\"][\"0.5\"]",
+  "ok": true
+ },
+ "entries": {
+  "printed": "106",
+  "value": 106.0,
+  "source": "len(E)",
+  "ok": true
+ },
+ "entries_main": {
+  "printed": "92",
+  "value": 92.0,
+  "source": "len(MAIN)",
+  "ok": true
+ },
+ "entries_second": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "len(E) - len(MAIN)",
+  "ok": true
+ },
+ "closed": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "len(M[\"closed\"])",
+  "ok": true
+ },
+ "class_A": {
+  "printed": "44",
+  "value": 44.0,
+  "source": "len(A)",
+  "ok": true
+ },
+ "class_B": {
+  "printed": "28",
+  "value": 28.0,
+  "source": "sum(e[\"class\"] == \"B\" for e in MAIN)",
+  "ok": true
+ },
+ "class_C": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "sum(e[\"class\"] == \"C\" for e in MAIN)",
+  "ok": true
+ },
+ "class_D": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "sum(e[\"class\"] == \"D\" for e in MAIN)",
+  "ok": true
+ },
+ "class_A_error": {
+  "printed": "38",
+  "value": 38.0,
+  "source": "len(AE)",
+  "ok": true
+ },
+ "class_A_groups": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "len({e[\"group\"] for e in AE})",
+  "ok": true
+ },
+ "A_chi_min": {
+  "printed": "1.6e-7",
+  "value": 1.5878886270369958e-07,
+  "source": "CMP[\"reach\"][\"A\"][\"chi\"][0]",
+  "ok": true
+ },
+ "A_chi_max": {
+  "printed": "1.9e-6",
+  "value": 1.8649201660076494e-06,
+  "source": "CMP[\"reach\"][\"A\"][\"chi\"][1]",
+  "ok": true
+ },
+ "A_gamma_max": {
+  "printed": "5830",
+  "value": 5829.7575679309075,
+  "source": "CMP[\"reach\"][\"A\"][\"gamma\"][1]",
+  "ok": true
+ },
+ "A_eta_max": {
+  "printed": "5.3e-5",
+  "value": 5.2891370036905074e-05,
+  "source": "CMP[\"reach\"][\"A\"][\"eta_lab\"][1]",
+  "ok": true
+ },
+ "B_chi_min": {
+  "printed": "0.0116",
+  "value": 0.0116,
+  "source": "CMP[\"reach\"][\"B\"][\"chi\"][0]",
+  "ok": true
+ },
+ "B_chi_max": {
+  "printed": "4.86",
+  "value": 4.86,
+  "source": "CMP[\"reach\"][\"B\"][\"chi\"][1]",
+  "ok": true
+ },
+ "energy_n": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "MA[\"energy\"][\"n\"]",
+  "ok": true
+ },
+ "energy_R": {
+  "printed": "0.999",
+  "value": 0.998695461274236,
+  "source": "MA[\"energy\"][\"R\"]",
+  "ok": true
+ },
+ "energy_err": {
+  "printed": "0.010",
+  "value": 0.009765551973019414,
+  "source": "MA[\"energy\"][\"err\"]",
+  "ok": true
+ },
+ "energy3_R": {
+  "printed": "0.996",
+  "value": 0.9958504465556078,
+  "source": "DA[\"energy\"][\"three places, NIST tables\"][\"R\"]",
+  "ok": true
+ },
+ "energy3_err": {
+  "printed": "0.012",
+  "value": 0.01216305040431917,
+  "source": "DA[\"energy\"][\"three places, NIST tables\"][\"err\"]",
+  "ok": true
+ },
+ "energy3_biggs_R": {
+  "printed": "0.991",
+  "value": 0.9905742207270252,
+  "source": "DA[\"energy\"][\"three places, Biggs tables\"][\"R\"]",
+  "ok": true
+ },
+ "heat_biggs_15": {
+  "printed": "0.961",
+  "value": 0.961,
+  "source": "DA[\"energy\"][\"heat, Biggs tables\"][\"als_heat_1.5GeV\"]",
+  "ok": true
+ },
+ "surf_tungsten": {
+  "printed": "0.989",
+  "value": 0.989,
+  "source": "V[\"surf2_tungsten\"][\"R\"]",
+  "ok": true
+ },
+ "hl_n": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "MA[\"motion, horizontal and longitudinal, usual settings\"][\"n\"]",
+  "ok": true
+ },
+ "hl_R": {
+  "printed": "0.993",
+  "value": 0.9932014612026023,
+  "source": "MA[\"motion, horizontal and longitudinal, usual settings\"][\"R\"]",
+  "ok": true
+ },
+ "hl_err": {
+  "printed": "0.016",
+  "value": 0.015911725123638126,
+  "source": "MA[\"motion, horizontal and longitudinal, usual settings\"][\"err\"]",
+  "ok": true
+ },
+ "vert_n": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "DA[\"vertical\"][\"usual settings\"][\"n\"]",
+  "ok": true
+ },
+ "vert_R": {
+  "printed": "0.927",
+  "value": 0.9273150812986557,
+  "source": "DA[\"vertical\"][\"usual settings\"][\"R\"]",
+  "ok": true
+ },
+ "vert_err": {
+  "printed": "0.009",
+  "value": 0.009057138648531816,
+  "source": "DA[\"vertical\"][\"usual settings\"][\"err\"]",
+  "ok": true
+ },
+ "vert_err_scaled": {
+  "printed": "0.013",
+  "value": 0.012943318676796423,
+  "source": "DA[\"vertical\"][\"usual settings\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "vert_all_n": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "DA[\"vertical\"][\"all\"][\"n\"]",
+  "ok": true
+ },
+ "vert_all_R": {
+  "printed": "0.951",
+  "value": 0.9510287251585349,
+  "source": "DA[\"vertical\"][\"all\"][\"R\"]",
+  "ok": true
+ },
+ "vert_all_err_scaled": {
+  "printed": "0.010",
+  "value": 0.010335419043524405,
+  "source": "DA[\"vertical\"][\"all\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "vert_scan_R": {
+  "printed": "0.966",
+  "value": 0.965824549019967,
+  "source": "DA[\"vertical\"][\"SLC 1992, seven tunes\"][\"R\"]",
+  "ok": true
+ },
+ "vert_scan_err_scaled": {
+  "printed": "0.013",
+  "value": 0.012835568970254875,
+  "source": "DA[\"vertical\"][\"SLC 1992, seven tunes\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "vert_SLC_usual": {
+  "printed": "0.894",
+  "value": 0.8935853310659666,
+  "source": "DA[\"vertical\"][\"SLC, usual settings\"][\"R\"]",
+  "ok": true
+ },
+ "vert_SLC_usual_err": {
+  "printed": "0.020",
+  "value": 0.020035666714909788,
+  "source": "DA[\"vertical\"][\"SLC, usual settings\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "vert_ATF": {
+  "printed": "0.939",
+  "value": 0.9386864814807613,
+  "source": "DA[\"vertical\"][\"ATF\"][\"R\"]",
+  "ok": true
+ },
+ "vert_ATF_err": {
+  "printed": "0.016",
+  "value": 0.015683029089545938,
+  "source": "DA[\"vertical\"][\"ATF\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "common_2s_SLC_pct": {
+  "printed": "4.9",
+  "value": 4.929089672925457,
+  "source": "100*DA[\"vertical\"][\"SLC, usual settings\"][\"common_error_for_2_sigma\"]",
+  "ok": true
+ },
+ "common_2s_ATF_pct": {
+  "printed": "2.6",
+  "value": 2.6341592337569746,
+  "source": "100*DA[\"vertical\"][\"ATF\"][\"common_error_for_2_sigma\"]",
+  "ok": true
+ },
+ "slc_pv_R": {
+  "printed": "0.854",
+  "value": 0.8537170263788969,
+  "source": "V[\"slc_damping_1995_pv\"][\"R\"]",
+  "ok": true
+ },
+ "slc_pv_sigma": {
+  "printed": "4.4",
+  "value": 4.357142857142856,
+  "source": "ROW[\"slc_damping_1995_pv\"][\"sigma\"]",
+  "ok": true
+ },
+ "atf_v_R": {
+  "printed": "0.916",
+  "value": 0.9163987138263665,
+  "source": "V[\"atf_damping_off_vertical_first_set\"][\"R\"]",
+  "ok": true
+ },
+ "atf_v_sigma": {
+  "printed": "4.4",
+  "value": 4.406779661016952,
+  "source": "ROW[\"atf_damping_off_vertical_first_set\"][\"sigma\"]",
+  "ok": true
+ },
+ "beyond_limit": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "len(CMP[\"beyond_limit_absolute\"])",
+  "ok": true
+ },
+ "beyond_usual": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "len(DA[\"usual settings only\"])",
+  "ok": true
+ },
+ "beyond_1.5": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "len(DA[\"limit\"][\"errors x 1.5, common error 0%\"])",
+  "ok": true
+ },
+ "beyond_1.5_usual": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "sum(\"_tune\" not in i for i in DA[\"limit\"][\"errors x 1.5, common error 0%\"])",
+  "ok": true
+ },
+ "beyond_5pct_usual": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "sum(\"_tune\" not in i for i in DA[\"limit\"][\"errors x 1, common error 5%\"])",
+  "ok": true
+ },
+ "beyond_3pct_usual": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "sum(\"_tune\" not in i for i in DA[\"limit\"][\"errors x 1, common error 3%\"])",
+  "ok": true
+ },
+ "scan_h_min": {
+  "printed": "3.74",
+  "value": 3.74,
+  "source": "DA[\"tune scan\"][\"horizontal_ms\"][0]",
+  "ok": true
+ },
+ "scan_h_max": {
+  "printed": "9.31",
+  "value": 9.31,
+  "source": "DA[\"tune scan\"][\"horizontal_ms\"][1]",
+  "ok": true
+ },
+ "scan_h_pred": {
+  "printed": "3.84",
+  "value": 3.84,
+  "source": "DA[\"tune scan\"][\"horizontal_predicted_ms\"]",
+  "ok": true
+ },
+ "scan_v_min": {
+  "printed": "3.83",
+  "value": 3.83,
+  "source": "DA[\"tune scan\"][\"vertical_ms\"][0]",
+  "ok": true
+ },
+ "scan_v_max": {
+  "printed": "4.40",
+  "value": 4.4,
+  "source": "DA[\"tune scan\"][\"vertical_ms\"][1]",
+  "ok": true
+ },
+ "scan_v_pred": {
+  "printed": "3.88",
+  "value": 3.88,
+  "source": "DA[\"tune scan\"][\"vertical_predicted_ms\"]",
+  "ok": true
+ },
+ "scan_h_beyond": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "DA[\"tune scan\"][\"horizontal_beyond_limit\"]",
+  "ok": true
+ },
+ "scan_v_beyond": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "DA[\"tune scan\"][\"vertical_beyond_limit\"]",
+  "ok": true
+ },
+ "sumxy_R": {
+  "printed": "0.958",
+  "value": 0.9580888830931352,
+  "source": "DA[\"sum of rates\"][\"x+y\"][\"R\"]",
+  "ok": true
+ },
+ "sumxy_err": {
+  "printed": "0.011",
+  "value": 0.010639159407044393,
+  "source": "DA[\"sum of rates\"][\"x+y\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "sumxy_sigma": {
+  "printed": "-3.9",
+  "value": -3.9393259658384867,
+  "source": "DA[\"sum of rates\"][\"x+y\"][\"sigma_scaled\"]",
+  "ok": true
+ },
+ "sumxy_energy_pct": {
+  "printed": "1.4",
+  "value": 1.4170218971105375,
+  "source": "DA[\"sum of rates\"][\"x+y\"][\"energy_error_that_does_it_percent\"]",
+  "ok": true
+ },
+ "sumxyz_R": {
+  "printed": "0.940",
+  "value": 0.9400345573160431,
+  "source": "DA[\"sum of rates\"][\"x+y+z\"][\"R\"]",
+  "ok": true
+ },
+ "sumxyz_err": {
+  "printed": "0.028",
+  "value": 0.028371355753225334,
+  "source": "DA[\"sum of rates\"][\"x+y+z\"][\"err_scaled\"]",
+  "ok": true
+ },
+ "slc_loss_measured": {
+  "printed": "84.0",
+  "value": 84.0,
+  "source": "V[\"slc_loss_1985\"][\"value\"]",
+  "ok": true
+ },
+ "slc_loss_predicted": {
+  "printed": "84.4",
+  "value": 84.4,
+  "source": "V[\"slc_loss_1985\"][\"prediction\"]",
+  "ok": true
+ },
+ "slc_loss_needed": {
+  "printed": "72",
+  "value": 72.0537170263789,
+  "source": "DA[\"SLC loss per turn\"][\"loss_needed_for_measured_vertical_keV\"]",
+  "ok": true
+ },
+ "slc_tau_from_loss": {
+  "printed": "3.92",
+  "value": 3.9162091160405437,
+  "source": "DA[\"SLC loss per turn\"][\"tau_1.153_from_84.0\"]",
+  "ok": true
+ },
+ "wiggler_R": {
+  "printed": "1.05",
+  "value": 1.047543915689393,
+  "source": "DA[\"damping added by the wigglers, ATF\"][\"vertical_first_set\"][\"R\"]",
+  "ok": true
+ },
+ "wiggler_err": {
+  "printed": "0.08",
+  "value": 0.07989518121908633,
+  "source": "DA[\"damping added by the wigglers, ATF\"][\"vertical_first_set\"][\"err\"]",
+  "ok": true
+ },
+ "expected_chance": {
+  "printed": "0.0003",
+  "value": 0.0003428288966868461,
+  "source": "DA[\"chance\"][\"expected_among_usual\"]",
+  "ok": true
+ },
+ "lep_factor": {
+  "printed": "0.9970",
+  "value": 0.997,
+  "source": "V[\"lep_loss_scale\"][\"R\"]",
+  "ok": true
+ },
+ "lep_err": {
+  "printed": "0.0005",
+  "value": 0.0005,
+  "source": "V[\"lep_loss_scale\"][\"R_error\"]",
+  "ok": true
+ },
+ "diamond_1": {
+  "printed": "0.597",
+  "value": 0.5973431274966504,
+  "source": "AP(\"c_el_2021_1.5mm\", \"1q\")[\"R\"]",
+  "ok": true
+ },
+ "diamond_2": {
+  "printed": "1.458",
+  "value": 1.4579392831201843,
+  "source": "AP(\"c_el_2021_1.5mm\", \"2q\")[\"R\"]",
+  "ok": true
+ },
+ "diamond_3": {
+  "printed": "0.984",
+  "value": 0.9836382606828176,
+  "source": "AP(\"c_el_2021_1.5mm\", \"3\")[\"R\"]",
+  "ok": true
+ },
+ "diamond_4": {
+  "printed": "0.951",
+  "value": 0.9513767626506475,
+  "source": "AP(\"c_el_2021_1.5mm\", \"4\")[\"R\"]",
+  "ok": true
+ },
+ "diamond_loss": {
+  "printed": "49",
+  "value": 49.3983134514911,
+  "source": "ROW[\"c_el_2021_1.5mm\"][\"approximations\"][\"measured_loss_percent\"]",
+  "ok": true
+ },
+ "diamond_own_1": {
+  "printed": "248",
+  "value": 247.64430754610007,
+  "source": "CRY(\"C\", 1.5, 80, \"below psi1\", \"none\")",
+  "ok": true
+ },
+ "diamond_own_2": {
+  "printed": "71",
+  "value": 71.00999877713411,
+  "source": "CRY(\"C\", 1.5, 80, \"below psi1\", \"LL\")",
+  "ok": true
+ },
+ "diamond_own_3": {
+  "printed": "55",
+  "value": 55.24807154918301,
+  "source": "CRY(\"C\", 1.5, 80, \"below psi1\", \"LLG\")",
+  "ok": true
+ },
+ "diamond_E2": {
+  "printed": "0.70",
+  "value": 0.6956529263791202,
+  "source": "AP(\"c_el_2021_1.5mm\", \"2 computed\")[\"R\"]",
+  "ok": true
+ },
+ "silicon_E2": {
+  "printed": "0.76",
+  "value": 0.7588986540375641,
+  "source": "AP(\"si_pos_2021_6.2mm\", \"2 computed\")[\"R\"]",
+  "ok": true
+ },
+ "silicon_loss": {
+  "printed": "17",
+  "value": 17.335321571767125,
+  "source": "ROW[\"si_pos_2021_6.2mm\"][\"approximations\"][\"measured_loss_percent\"]",
+  "ok": true
+ },
+ "w149_R": {
+  "printed": "1.001",
+  "value": 1.0007457984252848,
+  "source": "AP(\"w_149GeV\", \"3\")[\"R\"]",
+  "ok": true
+ },
+ "w149_err": {
+  "printed": "0.051",
+  "value": 0.05135225726195064,
+  "source": "AP(\"w_149GeV\", \"3\")[\"err\"]",
+  "ok": true
+ },
+ "ge100_R": {
+  "printed": "1.04",
+  "value": 1.0420403352708567,
+  "source": "AP(\"ge_pairs_100GeV\", \"3\")[\"R\"]",
+  "ok": true
+ },
+ "ge100_err": {
+  "printed": "0.11",
+  "value": 0.1085665284188817,
+  "source": "AP(\"ge_pairs_100GeV\", \"3\")[\"err\"]",
+  "ok": true
+ },
+ "glass120_R": {
+  "printed": "0.642",
+  "value": 0.6423131141413462,
+  "source": "AP(\"ge_glass_120GeV\", \"3\")[\"R\"]",
+  "ok": true
+ },
+ "si2019_min": {
+  "printed": "0.813",
+  "value": 0.8126002100229501,
+  "source": "min(AP(i, \"4\")[\"R\"] for i in ROW if i.startswith(\"si_pos_2019\"))",
+  "ok": true
+ },
+ "si2019_max": {
+  "printed": "0.932",
+  "value": 0.9315266274932026,
+  "source": "max(AP(i, \"4\")[\"R\"] for i in ROW if i.startswith(\"si_pos_2019\"))",
+  "ok": true
+ },
+ "need_glass120_pct": {
+  "printed": "17.7",
+  "value": 17.710730705646917,
+  "source": "100*R3[\"ge_glass_120GeV\"][\"common_error_needed_for_2_sigma\"]",
+  "ok": true
+ },
+ "need_si2019_pct": {
+  "printed": "9.2",
+  "value": 9.237805336990847,
+  "source": "100*max(R3[i][\"common_error_needed_for_2_sigma\"] for i in R3 if i.startswith(\"si_pos_2019\"))",
+  "ok": true
+ },
+ "reading_2019_pct": {
+  "printed": "1.3",
+  "value": 1.2510476104207635,
+  "source": "100*max(abs(x - 1) for f in (\"na63_2019\", \"na63_2019_thin\") for x in READ(f, (\"stochastic_beyond_LCFA\", \"no_reaction\", \"stochastic_LCFA\")))",
+  "ok": true
+ },
+ "reading_dia_pct": {
+  "printed": "1.9",
+  "value": 1.8506611313371613,
+  "source": "100*max(abs(x - 1) for x in READ(\"na63_2021_electrons\", (\"no_reaction\", \"LL_with_G\", \"stochastic\")))",
+  "ok": true
+ },
+ "reading_LL_pct": {
+  "printed": "6.5",
+  "value": 6.5096332062453355,
+  "source": "100*max(abs(x - 1) for f in (\"na63_2021_electrons\", \"na63_2021_positrons\") for x in READ(f, (\"LL\",)))",
+  "ok": true
+ },
+ "slope_dia": {
+  "printed": "1.78",
+  "value": 1.7763729218502315,
+  "source": "VA[\"power_change_per_change_of_chi\"][\"0.058\"]",
+  "ok": true
+ },
+ "slope_w": {
+  "printed": "1.01",
+  "value": 1.0068128255271684,
+  "source": "VA[\"power_change_per_change_of_chi\"][\"2.98\"]",
+  "ok": true
+ },
+ "poder_2": {
+  "printed": "0.57",
+  "value": 0.5714285714285715,
+  "source": "V[\"poder_2018_LL\"][\"R\"]",
+  "ok": true
+ },
+ "poder_3": {
+  "printed": "0.80",
+  "value": 0.8000000000000002,
+  "source": "V[\"poder_2018_LL_with_G\"][\"R\"]",
+  "ok": true
+ },
+ "laser_LL_pct": {
+  "printed": "39.2",
+  "value": 39.227914165175946,
+  "source": "100*PP[\"laser\"][\"gamma_4000_LL\"][\"loss\"]",
+  "ok": true
+ },
+ "laser_G_pct": {
+  "printed": "27.7",
+  "value": 27.668040468838583,
+  "source": "100*PP[\"laser\"][\"gamma_4000_LL_with_G\"][\"loss\"]",
+  "ok": true
+ },
+ "fcc175_chi": {
+  "printed": "4.0e-6",
+  "value": 4.047365786042789e-06,
+  "source": "chi(\"FCC-ee 175\")",
+  "ok": true
+ },
+ "fcc45_chi": {
+  "printed": "2.7e-7",
+  "value": 2.748058945588877e-07,
+  "source": "chi(\"FCC-ee 45.6\")",
+  "ok": true
+ },
+ "fcc_over_top": {
+  "printed": "2.2",
+  "value": 2.17026222345337,
+  "source": "VA[\"FCC-ee 175 GeV over highest absolute test\"][\"chi\"]",
+  "ok": true
+ },
+ "fcc_gamma_over_top": {
+  "printed": "59",
+  "value": 58.74454522890306,
+  "source": "VA[\"FCC-ee 175 GeV over highest absolute test\"][\"gamma\"]",
+  "ok": true
+ },
+ "fcc_eta_over_top": {
+  "printed": "127",
+  "value": 127.4910206680588,
+  "source": "VA[\"FCC-ee 175 GeV over highest absolute test\"][\"eta_lab\"]",
+  "ok": true
+ },
+ "clic_over_top": {
+  "printed": "1.8e6",
+  "value": 1790961.3831621252,
+  "source": "VA[\"FCC-ee 175 GeV over highest absolute test\"][\"chi, CLIC\"]",
+  "ok": true
+ },
+ "cepc_chi": {
+  "printed": "4.7e-4",
+  "value": 0.00047,
+  "source": "chi(\"CEPC 240\")",
+  "ok": true
+ },
+ "cepc_quantum_pct": {
+  "printed": "0.25",
+  "value": 0.2549192443681014,
+  "source": "100*VA[\"quantum_correction_at\"][\"0.00047\"]",
+  "ok": true
+ },
+ "fcc_quantum_pct": {
+  "printed": "0.40",
+  "value": 0.4006775805060703,
+  "source": "100*VA[\"quantum_correction_at\"][\"0.00074\"]",
+  "ok": true
+ },
+ "ilc500_chi": {
+  "printed": "0.062",
+  "value": 0.062,
+  "source": "chi(\"ILC 500\")",
+  "ok": true
+ },
+ "clic_chi": {
+  "printed": "3.34",
+  "value": 3.34,
+  "source": "chi(\"CLIC 3000\")",
+  "ok": true
+ },
+ "clic_chi_max": {
+  "printed": "10.9",
+  "value": 10.9,
+  "source": "USE[\"CLIC 3000\"][\"chi_max_printed\"]",
+  "ok": true
+ },
+ "plasma_chi_max": {
+  "printed": "22466",
+  "value": 22466.0,
+  "source": "max(chi(n) for n in USE)",
+  "ok": true
+ },
+ "designs_VI": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "sum(r[\"use\"] == \"colliding beams\" and chi(r[\"name\"]) >= 10 for r in RU[\"ranges\"])",
+  "ok": true
+ },
+ "designs_V": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "sum(r[\"use\"] == \"colliding beams\" and 1 <= chi(r[\"name\"]) < 10 for r in RU[\"ranges\"])",
+  "ok": true
+ },
+ "pulsar_ms": {
+  "printed": "0.015",
+  "value": 0.015304944065322689,
+  "source": "chi(\"millisecond pulsar, radiation balances the surface field\")",
+  "ok": true
+ },
+ "pulsar_magnetar": {
+  "printed": "0.108",
+  "value": 0.10822229734270482,
+  "source": "chi(\"magnetar, radiation balances the surface field\")",
+  "ok": true
+ },
+ "pulsar_G_ms": {
+  "printed": "0.92",
+  "value": 0.9186570552723464,
+  "source": "USE[\"millisecond pulsar, radiation balances the surface field\"][\"G_there\"]",
+  "ok": true
+ },
+ "pulsar_G_magnetar": {
+  "printed": "0.64",
+  "value": 0.6382761161917268,
+  "source": "USE[\"magnetar, radiation balances the surface field\"][\"G_there\"]",
+  "ok": true
+ },
+ "sps_chi": {
+  "printed": "2.3e-14",
+  "value": 2.3498492853515984e-14,
+  "source": "chi(\"SPS, CERN\")",
+  "ok": true
+ },
+ "sps_R": {
+  "printed": "0.961",
+  "value": 0.961,
+  "source": "V[\"sps_protons_270_minus_120\"][\"R\"]",
+  "ok": true
+ },
+ "sps_spread_pct": {
+  "printed": "7.1",
+  "value": 7.099999999999993,
+  "source": "100*VA[\"sps_error_from_two_pressures\"]",
+  "ok": true
+ },
+ "babar_small": {
+  "printed": "0.763",
+  "value": 0.763,
+  "source": "SCAT[1][\"value\"]",
+  "ok": true
+ },
+ "babar_large": {
+  "printed": "0.96",
+  "value": 0.96,
+  "source": "SCAT[2][\"value\"]",
+  "ok": true
+ },
+ "fixed_cases": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "sum(c[\"kind\"] == \"fixed\" for c in CASE.values())",
+  "ok": true
+ },
+ "added_cases": {
+  "printed": "33",
+  "value": 33.0,
+  "source": "sum(c[\"kind\"] != \"fixed\" for c in CASE.values())",
+  "ok": true
+ },
+ "O1_VI": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "STAB[\"colliding beams: VI\"][\"fixed\"]",
+  "ok": true
+ },
+ "O1_V_tested": {
+  "printed": "3",
+  "value": 3.0,
+  "source": "STAB[\"colliding beams: V\"][\"tested in\"]",
+  "ok": true
+ },
+ "O1_III_tested": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "STAB[\"colliding beams: III\"][\"tested in\"]",
+  "ok": true
+ },
+ "O1_pulsar_tested": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "STAB[\"pulsars: III\"][\"tested in\"]",
+  "ok": true
+ },
+ "O1_1e4_tested": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "STAB[\"colliding beams: I 1e-4\"][\"tested in\"]",
+  "ok": true
+ },
+ "O1_base": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "len(VA[\"base\"][\"O1_met\"])",
+  "ok": true
+ },
+ "a_max_absolute": {
+  "printed": "4.3e23",
+  "value": 4.340454311150771e+23,
+  "source": "max(e[\"a_m_per_s2\"] for e in AE)",
+  "ok": true
+ },
+ "q_at_A_max": {
+  "printed": "1.0e-5",
+  "value": 1.0335875278322249e-05,
+  "source": "VA[\"quantum_correction_at\"][\"1.9e-06\"]",
+  "ok": true
+ },
+ "A_gamma_min": {
+  "printed": "587",
+  "value": 587.0853542730017,
+  "source": "CMP[\"reach\"][\"A\"][\"gamma\"][0]",
+  "ok": true
+ },
+ "A_best_pct": {
+  "printed": "1.2",
+  "value": 1.2185853103937787,
+  "source": "100*min(e[\"R_error\"] for e in AE)",
+  "ok": true
+ },
+ "motion_n": {
+  "printed": "31",
+  "value": 31.0,
+  "source": "sum(e[\"quantity\"] == \"motion\" for e in AE)",
+  "ok": true
+ },
+ "tune_n": {
+  "printed": "12",
+  "value": 12.0,
+  "source": "sum(\"_tune\" in e[\"id\"] for e in AE)",
+  "ok": true
+ },
+ "usual_n": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "sum(\"_tune\" not in e[\"id\"] for e in AE)",
+  "ok": true
+ },
+ "softedge_loss": {
+  "printed": "84.5",
+  "value": 84.53898518072357,
+  "source": "FV[\"SLC ring, loss per turn at 1.21 GeV from the soft-edge model, keV\"]",
+  "ok": true
+ },
+ "softedge_less_pct": {
+  "printed": "13",
+  "value": 12.547051442910917,
+  "source": "100*(1 - FV[\"SLC ring, loss per turn, soft over hard edge\"])",
+  "ok": true
+ },
+ "area_data": {
+  "printed": "28.5",
+  "value": 28.522244034375,
+  "source": "DIA[\"data\"]",
+  "ok": true
+ },
+ "share_dia_pct": {
+  "printed": "58",
+  "value": 58.028827471624844,
+  "source": "100*FV[\"share of the energy of the table that the plotted curve holds\"][\"diamond\"]",
+  "ok": true
+ },
+ "share_si_pct": {
+  "printed": "31",
+  "value": 31.204235697571875,
+  "source": "100*FV[\"share of the energy of the table that the plotted curve holds\"][\"silicon\"]",
+  "ok": true
+ },
+ "dia_E3": {
+  "printed": "0.89",
+  "value": 0.8941183296780897,
+  "source": "AP(\"c_el_2021_1.5mm\", \"3 computed\")[\"R\"]",
+  "ok": true
+ },
+ "dia_stat_pct": {
+  "printed": "1.7",
+  "value": 1.7045209805681318,
+  "source": "100*AP(\"c_el_2021_1.5mm\", \"3\")[\"err\"]",
+  "ok": true
+ },
+ "si21_LL": {
+  "printed": "1.032",
+  "value": 1.0318643792718527,
+  "source": "AP(\"si_pos_2021_6.2mm\", \"2q\")[\"R\"]",
+  "ok": true
+ },
+ "si21_LL_err": {
+  "printed": "0.020",
+  "value": 0.01985065923112277,
+  "source": "AP(\"si_pos_2021_6.2mm\", \"2q\")[\"err\"]",
+  "ok": true
+ },
+ "si21_none": {
+  "printed": "0.751",
+  "value": 0.7510288476332863,
+  "source": "AP(\"si_pos_2021_6.2mm\", \"1q\")[\"R\"]",
+  "ok": true
+ },
+ "w_min": {
+  "printed": "0.90",
+  "value": 0.9013310905891655,
+  "source": "min(AP(i, \"3\")[\"R\"] for i in ROW if i.startswith(\"w_\"))",
+  "ok": true
+ },
+ "w_max": {
+  "printed": "1.07",
+  "value": 1.0677403604287992,
+  "source": "max(AP(i, \"3\")[\"R\"] for i in ROW if i.startswith(\"w_\"))",
+  "ok": true
+ },
+ "ge50_min": {
+  "printed": "0.87",
+  "value": 0.8707079180392321,
+  "source": "min(AP(f\"ge_pairs_{n}GeV\", \"3\")[\"R\"] for n in (50, 100, 120, 150))",
+  "ok": true
+ },
+ "ge50_max": {
+  "printed": "1.19",
+  "value": 1.1905029593593273,
+  "source": "max(AP(f\"ge_pairs_{n}GeV\", \"3\")[\"R\"] for n in (50, 100, 120, 150))",
+  "ok": true
+ },
+ "glass_min": {
+  "printed": "0.64",
+  "value": 0.6423131141413462,
+  "source": "min(AP(f\"ge_glass_{n}GeV\", \"3\")[\"R\"] for n in (50, 100, 120, 150))",
+  "ok": true
+ },
+ "glass_max": {
+  "printed": "0.75",
+  "value": 0.7521998016783141,
+  "source": "max(AP(f\"ge_glass_{n}GeV\", \"3\")[\"R\"] for n in (50, 100, 120, 150))",
+  "ok": true
+ },
+ "stoch_vs_G_sigma": {
+  "printed": "1.9",
+  "value": 1.8927017267582709,
+  "source": "ROW[\"c_el_2021_1.5mm\"][\"separates_by_sigma\"][\"3|4\"]",
+  "ok": true
+ },
+ "crystal_cases": {
+  "printed": "20",
+  "value": 20.0,
+  "source": "len(PUB)",
+  "ok": true
+ },
+ "crystal_within_5": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "sum(abs(q - 1) < .05 for q in PUB)",
+  "ok": true
+ },
+ "crystal_within_15": {
+  "printed": "19",
+  "value": 19.0,
+  "source": "sum(abs(q - 1) < .15 for q in PUB)",
+  "ok": true
+ },
+ "lep2_over_top": {
+  "printed": "1.9",
+  "value": 1.9022888656920804,
+  "source": "VA[\"FCC-ee 175 GeV over highest absolute test\"][\"chi, LEP 2\"]",
+  "ok": true
+ },
+ "fcc365_chi": {
+  "printed": "7.4e-4",
+  "value": 0.0007355284251319888,
+  "source": "chi(\"FCC-ee 365\")",
+  "ok": true
+ },
+ "ilc1000_chi": {
+  "printed": "0.27",
+  "value": 0.27,
+  "source": "chi(\"ILC 1000\")",
+  "ok": true
+ },
+ "young_chi": {
+  "printed": "0.034",
+  "value": 0.03422289532189352,
+  "source": "chi(\"young pulsar, radiation balances the surface field\")",
+  "ok": true
+ },
+ "polar_chi": {
+  "printed": "0.0023",
+  "value": 0.0023213437781050075,
+  "source": "chi(\"polar cap, primary particles\")",
+  "ok": true
+ },
+ "polar_quantum_pct": {
+  "printed": "1.4",
+  "value": 1.3568288993887068,
+  "source": "100*(1 - USE[\"polar cap, primary particles\"][\"G_there\"])",
+  "ok": true
+ },
+ "hera_chi": {
+  "printed": "2.0e-14",
+  "value": 1.979815373668943e-14,
+  "source": "chi(\"HERA-p, DESY\")",
+  "ok": true
+ },
+ "alba_R": {
+  "printed": "1.04",
+  "value": 1.0404040404040404,
+  "source": "V[\"alba_loss_2018\"][\"R\"]",
+  "ok": true
+ },
+ "alba_err": {
+  "printed": "0.10",
+  "value": 0.10404040404040404,
+  "source": "V[\"alba_loss_2018\"][\"R_error\"]",
+  "ok": true
+ },
+ "e144_R": {
+  "printed": "1.12",
+  "value": 1.1166666666666667,
+  "source": "V[\"e144_ir\"][\"R\"]",
+  "ok": true
+ },
+ "e144_err": {
+  "printed": "0.34",
+  "value": 0.34021561790527294,
+  "source": "V[\"e144_ir\"][\"R_error\"]",
+  "ok": true
+ },
+ "not_drawn": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "FV[\"crystal entries not drawn\"]",
+  "ok": true
+ },
+ "adv_designs": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "sum(r[\"name\"].startswith((\"plasma\", \"structure\", \"laser\")) for r in RU[\"ranges\"])",
+  "ok": true
+ },
+ "expected_4.4": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "sum(ROW[i][\"sigma\"] > 4.3 and \"_tune\" not in i for i in ROW if ROW[i].get(\"sigma\") and V[i][\"class\"] == \"A\" and V[i][\"table\"] == \"main\")",
+  "ok": true
+ },
+ "surf_R": {
+  "printed": "0.994",
+  "value": 0.99407920034488,
+  "source": "DA[\"energy\"][\"SURF II\"][\"R\"]",
+  "ok": true
+ },
+ "surf_err": {
+  "printed": "0.013",
+  "value": 0.013415857335371323,
+  "source": "DA[\"energy\"][\"SURF II\"][\"err\"]",
+  "ok": true
+ },
+ "heat_R": {
+  "printed": "1.001",
+  "value": 1.0010029761904762,
+  "source": "DA[\"energy\"][\"heat, NIST tables\"]",
+  "ok": true
+ },
+ "total_R": {
+  "printed": "1.004",
+  "value": 1.0040275182254044,
+  "source": "DA[\"energy\"][\"total power, two places\"][\"R\"]",
+  "ok": true
+ },
+ "total_err": {
+  "printed": "0.029",
+  "value": 0.028825567512616904,
+  "source": "DA[\"energy\"][\"total power, two places\"][\"err\"]",
+  "ok": true
+ },
+ "total_biggs_R": {
+  "printed": "0.974",
+  "value": 0.9743932576498503,
+  "source": "DA[\"energy\"][\"total power, two places, Biggs tables\"][\"R\"]",
+  "ok": true
+ },
+ "weight_surf_pct": {
+  "printed": "82",
+  "value": 82.1955205694073,
+  "source": "100*DA[\"energy\"][\"weights of the three places\"][\"SURF II\"]",
+  "ok": true
+ },
+ "weight_heat_pct": {
+  "printed": "16",
+  "value": 16.4377550153343,
+  "source": "100*DA[\"energy\"][\"weights of the three places\"][\"heat\"]",
+  "ok": true
+ },
+ "weight_alba_pct": {
+  "printed": "1",
+  "value": 1.3667244152583877,
+  "source": "100*DA[\"energy\"][\"weights of the three places\"][\"ALBA\"]",
+  "ok": true
+ },
+ "heat_chi": {
+  "printed": "1.1e-6",
+  "value": 1.0538306676267173e-06,
+  "source": "max(e[\"chi\"] for e in AE if e[\"group\"] == \"als_calorimetry\")",
+  "ok": true
+ },
+ "surf_chi": {
+  "printed": "1.6e-7",
+  "value": 1.5878886270369958e-07,
+  "source": "V[\"surf2_tungsten\"][\"chi\"]",
+  "ok": true
+ },
+ "cl_of": {
+  "printed": "17",
+  "value": 17.0,
+  "source": "S2[\"0%\"][\"classical\"][\"of\"]",
+  "ok": true
+ },
+ "cl_noloss": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "N3(\"0%\", \"classical, no loss\")",
+  "ok": true
+ },
+ "cl_loss": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "N3(\"0%\", \"classical\")",
+  "ok": true
+ },
+ "cl_noloss_15": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "N3(\"15%\", \"classical, no loss\")",
+  "ok": true
+ },
+ "cl_loss_15": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "N3(\"15%\", \"classical\")",
+  "ok": true
+ },
+ "cl_loss_30": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "N3(\"30%\", \"classical\")",
+  "ok": true
+ },
+ "cl_noloss_30": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "N3(\"30%\", \"classical, no loss\")",
+  "ok": true
+ },
+ "cl_mild": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "N3(\"0%\", \"classical, to E\")",
+  "ok": true
+ },
+ "cl_mild_15": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "N3(\"15%\", \"classical, to E\")",
+  "ok": true
+ },
+ "cl_mild_noloss_15": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "N3(\"15%\", \"classical, no loss, to E\")",
+  "ok": true
+ },
+ "cl_and_q": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "len(set(S2[\"0%\"][\"classical\"][\"beyond_3\"]) & set(S2[\"0%\"][\"quantum\"][\"beyond_3\"]))",
+  "ok": true
+ },
+ "nl_of": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "S2[\"0%\"][\"quantum light, no loss\"][\"of\"]",
+  "ok": true
+ },
+ "nl_beyond": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "N3(\"0%\", \"quantum light, no loss\")",
+  "ok": true
+ },
+ "nl_15": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "N3(\"15%\", \"quantum light, no loss\")",
+  "ok": true
+ },
+ "q_of": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "S2[\"0%\"][\"quantum\"][\"of\"]",
+  "ok": true
+ },
+ "q_beyond": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "N3(\"0%\", \"quantum\")",
+  "ok": true
+ },
+ "q_10": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "N3(\"10%\", \"quantum\")",
+  "ok": true
+ },
+ "q_15": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "N3(\"15%\", \"quantum\")",
+  "ok": true
+ },
+ "q_15_scaled": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "len(S2[\"15%\"][\"quantum\"][\"beyond_3, scaled\"])",
+  "ok": true
+ },
+ "q_printed": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "len(S2[\"0%\"][\"quantum, printed error only\"])",
+  "ok": true
+ },
+ "dia_sigma_printed": {
+  "printed": "2.9",
+  "value": 2.949336960196573,
+  "source": "-R3[\"c_el_2021_1.5mm\"][\"sigma, printed error only\"][\"quantum\"]",
+  "ok": true
+ },
+ "dia_sigma": {
+  "printed": "2.0",
+  "value": 2.01585928018015,
+  "source": "-R3[\"c_el_2021_1.5mm\"][\"sigma\"][\"quantum\"]",
+  "ok": true
+ },
+ "cl_loss_min": {
+  "printed": "0.22",
+  "value": 0.219827291440154,
+  "source": "min(R3[i][\"classical\"][\"R\"] for i in S2[\"0%\"][\"classical\"][\"beyond_3\"])",
+  "ok": true
+ },
+ "cl_loss_max": {
+  "printed": "0.52",
+  "value": 0.516874315220583,
+  "source": "max(R3[i][\"classical\"][\"R\"] for i in S2[\"0%\"][\"classical\"][\"beyond_3\"])",
+  "ok": true
+ },
+ "cl_chi_from": {
+  "printed": "0.32",
+  "value": 0.3213589228637171,
+  "source": "min(R3[i][\"chi_power\"] for i in S2[\"0%\"][\"classical\"][\"beyond_3\"])",
+  "ok": true
+ },
+ "chiP_max": {
+  "printed": "6.1",
+  "value": 6.087289877575408,
+  "source": "max(r[\"chi_power\"] for r in R3.values())",
+  "ok": true
+ },
+ "chiP_dia": {
+  "printed": "0.21",
+  "value": 0.21492116490811078,
+  "source": "R3[\"c_el_2021_1.5mm\"][\"chi_power\"]",
+  "ok": true
+ },
+ "chiP_si": {
+  "printed": "0.026",
+  "value": 0.026336987514890206,
+  "source": "min(r[\"chi_power\"] for r in R3.values())",
+  "ok": true
+ },
+ "w_loss_min": {
+  "printed": "0.44",
+  "value": 0.4365984327405896,
+  "source": "TU[\"R_with_loss\"][0]",
+  "ok": true
+ },
+ "w_loss_max": {
+  "printed": "0.52",
+  "value": 0.516874315220583,
+  "source": "TU[\"R_with_loss\"][1]",
+  "ok": true
+ },
+ "w_noloss_min": {
+  "printed": "0.025",
+  "value": 0.025430557418408533,
+  "source": "TU[\"R_no_loss\"][0]",
+  "ok": true
+ },
+ "w_noloss_max": {
+  "printed": "0.11",
+  "value": 0.11307179223299892,
+  "source": "TU[\"R_no_loss\"][1]",
+  "ok": true
+ },
+ "w_mild_min": {
+  "printed": "0.74",
+  "value": 0.7364674037122692,
+  "source": "TU[\"R_with_loss_to_E\"][0]",
+  "ok": true
+ },
+ "w_mild_max": {
+  "printed": "1.64",
+  "value": 1.6417252983868553,
+  "source": "TU[\"R_with_loss_to_E\"][1]",
+  "ok": true
+ },
+ "w_mild_chi2": {
+  "printed": "75",
+  "value": 75.09834056753523,
+  "source": "JO[\"tungsten\"][\"classical, to E\"][\"chi2_if_free\"]",
+  "ok": true
+ },
+ "w_limit": {
+  "printed": "17.6",
+  "value": 17.595,
+  "source": "next(r[\"largest_possible\"] for r in MT if r[\"id\"] == \"w_35GeV\")",
+  "ok": true
+ },
+ "w_own_pct": {
+  "printed": "1.5",
+  "value": 1.5146244011763565,
+  "source": "100*(TU[\"own_over_printed\"][\"w_\"][1] - 1)",
+  "ok": true
+ },
+ "ge_own_min": {
+  "printed": "0.89",
+  "value": 0.8945370491834731,
+  "source": "TU[\"own_over_printed\"][\"ge_\"][0]",
+  "ok": true
+ },
+ "ge_own_max": {
+  "printed": "1.24",
+  "value": 1.2362501277997164,
+  "source": "TU[\"own_over_printed\"][\"ge_\"][1]",
+  "ok": true
+ },
+ "w_height_cl": {
+  "printed": "0.489",
+  "value": 0.4886913905541942,
+  "source": "JO[\"tungsten\"][\"classical\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "w_height_cl_err": {
+  "printed": "0.016",
+  "value": 0.015635903049425717,
+  "source": "JO[\"tungsten\"][\"classical\"][\"height_error\"]",
+  "ok": true
+ },
+ "w_height_q": {
+  "printed": "1.007",
+  "value": 1.0070036828671924,
+  "source": "JO[\"tungsten\"][\"quantum\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "w_height_q_err": {
+  "printed": "0.031",
+  "value": 0.03147101306728335,
+  "source": "JO[\"tungsten\"][\"quantum\"][\"height_error\"]",
+  "ok": true
+ },
+ "w_p15_cl": {
+  "printed": "0.014",
+  "value": 0.014135951469203534,
+  "source": "JO[\"tungsten\"][\"classical\"][\"15%\"][\"p\"]",
+  "ok": true
+ },
+ "w_p30_cl": {
+  "printed": "0.34",
+  "value": 0.34223162387431866,
+  "source": "JO[\"tungsten\"][\"classical\"][\"30%\"][\"p\"]",
+  "ok": true
+ },
+ "ge_height_cl": {
+  "printed": "0.29",
+  "value": 0.28651300579114086,
+  "source": "JO[\"germanium, pair spectrometer\"][\"classical\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "ge_p15_cl": {
+  "printed": "1.4e-4",
+  "value": 0.00013969522113246345,
+  "source": "JO[\"germanium, pair spectrometer\"][\"classical\"][\"15%\"][\"p\"]",
+  "ok": true
+ },
+ "old_factor_min": {
+  "printed": "1.7",
+  "value": 1.7004810943771034,
+  "source": "TU[\"old_rescaling_over_matched\"][0]",
+  "ok": true
+ },
+ "old_factor_max": {
+  "printed": "2.0",
+  "value": 1.9615759920203388,
+  "source": "TU[\"old_rescaling_over_matched\"][1]",
+  "ok": true
+ },
+ "si85_height": {
+  "printed": "0.820",
+  "value": 0.8203713190217227,
+  "source": "JO[\"silicon, 85 microrad beam\"][\"quantum\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "si85_chi2": {
+  "printed": "1.3",
+  "value": 1.314066656922242,
+  "source": "JO[\"silicon, 85 microrad beam\"][\"quantum\"][\"chi2_if_free\"]",
+  "ok": true
+ },
+ "si85_nl_chi2": {
+  "printed": "57",
+  "value": 57.41429698911601,
+  "source": "JO[\"silicon, 85 microrad beam\"][\"quantum light, no loss\"][\"chi2_if_free\"]",
+  "ok": true
+ },
+ "si100_height": {
+  "printed": "0.913",
+  "value": 0.9129633223038094,
+  "source": "JO[\"silicon, 100 microrad beam\"][\"quantum\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "si100_chi2": {
+  "printed": "4.4",
+  "value": 4.420440658376156,
+  "source": "JO[\"silicon, 100 microrad beam\"][\"quantum\"][\"chi2_if_free\"]",
+  "ok": true
+ },
+ "si100_nl_chi2": {
+  "printed": "77",
+  "value": 76.51844863837007,
+  "source": "JO[\"silicon, 100 microrad beam\"][\"quantum light, no loss\"][\"chi2_if_free\"]",
+  "ok": true
+ },
+ "si_thin_loss_pct": {
+  "printed": "5",
+  "value": 4.687411994503354,
+  "source": "100*SI[\"si_pos_2019_1.1mm_85microrad\"][\"loss_changes_prediction_by\"]",
+  "ok": true
+ },
+ "si_thick_loss_pct": {
+  "printed": "21",
+  "value": 21.097611333089205,
+  "source": "100*SI[\"si_pos_2019_6.2mm_85microrad\"][\"loss_changes_prediction_by\"]",
+  "ok": true
+ },
+ "si85_low": {
+  "printed": "0.813",
+  "value": 0.8126002100229501,
+  "source": "min(SI[i][\"quantum\"] for i in SI if \"85micro\" in i)",
+  "ok": true
+ },
+ "si85_high": {
+  "printed": "0.831",
+  "value": 0.8313731154763355,
+  "source": "max(SI[i][\"quantum\"] for i in SI if \"85micro\" in i)",
+  "ok": true
+ },
+ "si100_low": {
+  "printed": "0.891",
+  "value": 0.8906843072437919,
+  "source": "min(SI[i][\"quantum\"] for i in SI if \"100micro\" in i)",
+  "ok": true
+ },
+ "si100_high": {
+  "printed": "0.932",
+  "value": 0.9315266274932026,
+  "source": "max(SI[i][\"quantum\"] for i in SI if \"100micro\" in i)",
+  "ok": true
+ },
+ "pulsar_ms_pct": {
+  "printed": "8",
+  "value": 8.134294472765358,
+  "source": "100*(1 - USE[\"millisecond pulsar, radiation balances the surface field\"][\"G_there\"])",
+  "ok": true
+ },
+ "pulsar_young_pct": {
+  "printed": "16",
+  "value": 16.14126689390638,
+  "source": "100*(1 - USE[\"young pulsar, radiation balances the surface field\"][\"G_there\"])",
+  "ok": true
+ },
+ "pulsar_magnetar_pct": {
+  "printed": "36",
+  "value": 36.17238838082733,
+  "source": "100*(1 - USE[\"magnetar, radiation balances the surface field\"][\"G_there\"])",
+  "ok": true
+ },
+ "ge20_loss_R": {
+  "printed": "0.65",
+  "value": 0.6458706928210336,
+  "source": "R3[\"ge_glass_20GeV\"][\"classical\"][\"R\"]",
+  "ok": true
+ },
+ "fixed_min": {
+  "printed": "0.35",
+  "value": 0.35465746709934637,
+  "source": "TU[\"fixed_distance_over_printed\"][0]",
+  "ok": true
+ },
+ "fixed_max": {
+  "printed": "0.46",
+  "value": 0.45704735614112496,
+  "source": "TU[\"fixed_distance_over_printed\"][1]",
+  "ok": true
+ },
+ "gaps_above_I": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "sum(not x.split(\": \")[1].startswith(\"I \") for x in VA[\"base\"][\"O1_met\"])",
+  "ok": true
+ },
+ "queries": {
+  "printed": "73",
+  "value": 73.0,
+  "source": "sum(len(v) for v in SEARCH[\"web\"].values())",
+  "ok": true
+ },
+ "queries_arxiv": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "len(SEARCH[\"arXiv\"])",
+  "ok": true
+ },
+ "queries_inspire": {
+  "printed": "37",
+  "value": 37.0,
+  "source": "len(SEARCH[\"INSPIRE\"])",
+  "ok": true
+ },
+ "sources_listed": {
+  "printed": "149",
+  "value": 149.0,
+  "source": "sum(1 for _ in open(ROOT / \"code\" / \"sources.csv\")) - 1",
+  "ok": true
+ },
+ "surf_err_pct": {
+  "printed": "1.3",
+  "value": 1.3415857335371322,
+  "source": "100*DA[\"energy\"][\"SURF II\"][\"err\"]",
+  "ok": true
+ },
+ "w_factor_cl": {
+  "printed": "2.0",
+  "value": 2.046281189578484,
+  "source": "1/JO[\"tungsten\"][\"classical\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "ge_factor_cl": {
+  "printed": "3.5",
+  "value": 3.490242955075377,
+  "source": "1/JO[\"germanium, pair spectrometer\"][\"classical\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "ge_height_q": {
+  "printed": "0.92",
+  "value": 0.9199029333795183,
+  "source": "JO[\"germanium, pair spectrometer\"][\"quantum\"][\"height_if_free\"]",
+  "ok": true
+ },
+ "ge_height_q_err": {
+  "printed": "0.05",
+  "value": 0.046503180144455904,
+  "source": "JO[\"germanium, pair spectrometer\"][\"quantum\"][\"height_error\"]",
+  "ok": true
+ },
+ "ge_noloss_min": {
+  "printed": "9",
+  "value": 9.310985467766708,
+  "source": "min(100*(1 - r[\"quantum\"]/r[\"quantum, no loss\"]) for r in MT if r[\"id\"].startswith(\"ge_\"))",
+  "ok": true
+ },
+ "ge_noloss_max": {
+  "printed": "24",
+  "value": 23.563520414601758,
+  "source": "max(100*(1 - r[\"quantum\"]/r[\"quantum, no loss\"]) for r in MT if r[\"id\"].startswith(\"ge_\"))",
+  "ok": true
+ },
+ "glass_left": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "sum(abs(R3[r[\"id\"]][\"quantum\"][\"R\"] - r[\"quantum\"]/r[\"quantum, no loss\"]) > 3*R3[r[\"id\"]][\"quantum\"][\"err\"] for r in MT if r[\"id\"].startswith(\"ge_glass\"))",
+  "ok": true
+ },
+ "heat_share_max": {
+  "printed": "42",
+  "value": 42.34434620902061,
+  "source": "100*max(r[\"share_printed\"] for r in HS[\"runs\"])",
+  "ok": true
+ },
+ "heat_share_15": {
+  "printed": "19",
+  "value": 18.673060832804726,
+  "source": "100*max(r[\"share_printed\"] for r in HS[\"runs\"] if r[\"E_GeV\"] == 1.522)",
+  "ok": true
+ },
+ "heat_share_min": {
+  "printed": "2.4",
+  "value": 2.394984598642565,
+  "source": "100*HS[\"share_printed_thickest_filter\"]",
+  "ok": true
+ },
+ "heat_own_pct": {
+  "printed": "0.15",
+  "value": 0.14917511141505635,
+  "source": "100*max(abs(r[\"own_over_printed\"] - 1) for r in HS[\"runs\"])",
+  "ok": true
+ },
+ "heat_lo": {
+  "printed": "2.9",
+  "value": 2.874864686324435,
+  "source": "HS[\"runs\"][0][\"photons_5_to_95_percent_of_heat_keV\"][0]",
+  "ok": true
+ },
+ "heat_hi": {
+  "printed": "13.6",
+  "value": 13.625940632297564,
+  "source": "HS[\"runs\"][0][\"photons_5_to_95_percent_of_heat_keV\"][1]",
+  "ok": true
+ },
+ "heat_biggs": {
+  "printed": "0.969",
+  "value": 0.9689047619047618,
+  "source": "sum(DA[\"energy\"][\"heat, Biggs tables\"].values())/3",
+  "ok": true
+ },
+ "heat_field_min": {
+  "printed": "1.9",
+  "value": 1.9009420876522576,
+  "source": "min(r[\"percent_change_of_heat_for_1_percent_more\"][\"field\"] for r in HS[\"runs\"])",
+  "ok": true
+ },
+ "heat_field_max": {
+  "printed": "4.3",
+  "value": 4.331827132195509,
+  "source": "max(r[\"percent_change_of_heat_for_1_percent_more\"][\"field\"] for r in HS[\"runs\"])",
+  "ok": true
+ },
+ "w2_heat_pct": {
+  "printed": "92",
+  "value": 92.3237047138261,
+  "source": "100*DA[\"energy\"][\"weights of the two places\"][\"heat\"]",
+  "ok": true
+ },
+ "chi_no_alba": {
+  "printed": "1.1e-6",
+  "value": 1.0538306676267173e-06,
+  "source": "DA[\"energy\"][\"highest absolute chi without ALBA\"]",
+  "ok": true
+ },
+ "read_si_pct": {
+  "printed": "1.1",
+  "value": 1.1051579290133895,
+  "source": "100*CB[\"reading_error\"][\"si_pos_2019\"]",
+  "ok": true
+ },
+ "read_dia_pct": {
+  "printed": "1.9",
+  "value": 1.8506611313371613,
+  "source": "100*CB[\"reading_error\"][\"c_el\"]",
+  "ok": true
+ },
+ "read_w_pct": {
+  "printed": "0.5",
+  "value": 0.46455653259729335,
+  "source": "100*CB[\"reading_error\"][\"w_\"]",
+  "ok": true
+ },
+ "ge_path_pct": {
+  "printed": "7",
+  "value": 7.2967639255548615,
+  "source": "100*max(1 - r[\"chi_mean_power_weighted_along_path\"]/r[\"chi_mean_power_weighted\"] for r in MT if r[\"id\"].startswith(\"ge_\"))",
+  "ok": true
+ },
+ "w_path_min": {
+  "printed": "16",
+  "value": 16.47496364553215,
+  "source": "100*min(1 - r[\"chi_mean_power_weighted_along_path\"]/r[\"chi_mean_power_weighted\"] for r in MT if r[\"id\"].startswith(\"w_\"))",
+  "ok": true
+ },
+ "w_path_max": {
+  "printed": "20",
+  "value": 20.30368365492613,
+  "source": "100*max(1 - r[\"chi_mean_power_weighted_along_path\"]/r[\"chi_mean_power_weighted\"] for r in MT if r[\"id\"].startswith(\"w_\"))",
+  "ok": true
+ },
+ "w243_path": {
+  "printed": "4.9",
+  "value": 4.851345797674157,
+  "source": "next(r[\"chi_mean_power_weighted_along_path\"] for r in MT if r[\"id\"] == \"w_243GeV\")",
+  "ok": true
+ },
+ "sh_no": {
+  "printed": "346",
+  "value": 345.9568150820386,
+  "source": "SH[\"diamond\"][\"no_reaction\"][\"2 to 42 GeV\"][\"chi2, 0% per point added\"]",
+  "ok": true
+ },
+ "sh_ph": {
+  "printed": "20",
+  "value": 20.382097091762517,
+  "source": "SH[\"diamond\"][\"stochastic\"][\"2 to 42 GeV\"][\"chi2, 0% per point added\"]",
+  "ok": true
+ },
+ "sh_G": {
+  "printed": "75",
+  "value": 74.95825375561223,
+  "source": "SH[\"diamond\"][\"LL_with_G\"][\"2 to 42 GeV\"][\"chi2, 0% per point added\"]",
+  "ok": true
+ },
+ "sh_dof": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "SH[\"diamond\"][\"stochastic\"][\"2 to 42 GeV\"][\"dof\"]",
+  "ok": true
+ },
+ "sh_no5": {
+  "printed": "203",
+  "value": 202.84406792862967,
+  "source": "SH[\"diamond\"][\"no_reaction\"][\"2 to 42 GeV\"][\"chi2, 5% per point added\"]",
+  "ok": true
+ },
+ "sh_ph5": {
+  "printed": "14",
+  "value": 13.740671510228296,
+  "source": "SH[\"diamond\"][\"stochastic\"][\"2 to 42 GeV\"][\"chi2, 5% per point added\"]",
+  "ok": true
+ },
+ "sh_G5": {
+  "printed": "43",
+  "value": 42.66175800895324,
+  "source": "SH[\"diamond\"][\"LL_with_G\"][\"2 to 42 GeV\"][\"chi2, 5% per point added\"]",
+  "ok": true
+ },
+ "sh_no_all": {
+  "printed": "517",
+  "value": 517.2152406753235,
+  "source": "SH[\"diamond\"][\"no_reaction\"][\"all points\"][\"chi2, 0% per point added\"]",
+  "ok": true
+ },
+ "sh_ph_all": {
+  "printed": "174",
+  "value": 173.7007653248912,
+  "source": "SH[\"diamond\"][\"stochastic\"][\"all points\"][\"chi2, 0% per point added\"]",
+  "ok": true
+ },
+ "sh_dof_all": {
+  "printed": "35",
+  "value": 35.0,
+  "source": "SH[\"diamond\"][\"stochastic\"][\"all points\"][\"dof\"]",
+  "ok": true
+ },
+ "run85_5": {
+  "printed": "6.1",
+  "value": 6.137942518487725,
+  "source": "RUN[\"85microrad\"][\"quantum light, no loss\"][\"5%\"][\"chi2\"]",
+  "ok": true
+ },
+ "run100_5": {
+  "printed": "6.3",
+  "value": 6.263397115144171,
+  "source": "RUN[\"100microrad\"][\"quantum light, no loss\"][\"5%\"][\"chi2\"]",
+  "ok": true
+ },
+ "run85_lim": {
+  "printed": "3.4",
+  "value": 3.3999999999999946,
+  "source": "100*RUN[\"85microrad\"][\"error per run at which the calculation without loss is off by 3 sigma only\"]",
+  "ok": true
+ },
+ "run100_lim": {
+  "printed": "4.1",
+  "value": 4.090000000000014,
+  "source": "100*RUN[\"100microrad\"][\"error per run at which the calculation without loss is off by 3 sigma only\"]",
+  "ok": true
+ },
+ "si_shape_min": {
+  "printed": "197",
+  "value": 197.47835746611588,
+  "source": "min(q[\"with loss\"][\"2 to 42 GeV\"][\"chi2, 0% per point added\"] for n, q in SH.items() if n.startswith(\"silicon\"))",
+  "ok": true
+ },
+ "si_shape_dof": {
+  "printed": "43",
+  "value": 43.0,
+  "source": "SH[\"silicon 6.2 mm, 85 microrad\"][\"with loss\"][\"2 to 42 GeV\"][\"dof\"]",
+  "ok": true
+ },
+ "si_shape_better": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "sum(all(q[\"with loss\"][w][\"chi2, 0% per point added\"] < q[\"without loss\"][w][\"chi2, 0% per point added\"] for w in (\"2 to 42 GeV\", \"all points\")) for n, q in SH.items() if n.startswith(\"silicon\"))",
+  "ok": true
+ },
+ "bg_pct": {
+  "printed": "89",
+  "value": 88.88888888888889,
+  "source": "100*BG[\"b\"]",
+  "ok": true
+ },
+ "bg_b": {
+  "printed": "0.889",
+  "value": 0.8888888888888888,
+  "source": "BG[\"b\"]",
+  "ok": true
+ },
+ "bg_q_up": {
+  "printed": "1.00",
+  "value": 1.0017841389625406,
+  "source": "BG[\"pair spectrometer\"][\"quantum\"][\"b +0.01\"][\"common height\"]",
+  "ok": true
+ },
+ "bg_q_down": {
+  "printed": "0.85",
+  "value": 0.851543394773509,
+  "source": "BG[\"pair spectrometer\"][\"quantum\"][\"b -0.01\"][\"common height\"]",
+  "ok": true
+ },
+ "bg_cl_pct": {
+  "printed": "97",
+  "value": 97.07999999999481,
+  "source": "100*BG[\"pair spectrometer\"][\"classical\"][\"b that makes the common height 1\"]",
+  "ok": true
+ },
+ "bg_cl_beyond_min": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "min(q[\"beyond 3\"] for k, q in BG[\"pair spectrometer\"][\"classical\"].items() if k.startswith(\"b \") and \"that\" not in k)",
+  "ok": true
+ },
+ "bg_cl_beyond_max": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "max(q[\"beyond 3\"] for k, q in BG[\"pair spectrometer\"][\"classical\"].items() if k.startswith(\"b \") and \"that\" not in k)",
+  "ok": true
+ },
+ "ge50_chi": {
+  "printed": "0.24",
+  "value": 0.241,
+  "source": "R3[\"ge_pairs_50GeV\"][\"chi\"]",
+  "ok": true
+ }
+}

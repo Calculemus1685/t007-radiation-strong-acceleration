@@ -1,0 +1,1342 @@
+{
+ "na43_kirsebom2001": {
+  "url": "https://core.ac.uk/download/44132743.pdf",
+  "what": "core.ac.uk hit on NA43 radiation in strong crystalline fields",
+  "http": "403",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 5152,
+  "error": "HTTP 403"
+ },
+ "suppression_epac08": {
+  "url": "https://proceedings.jacow.org/e08/papers/wepp001.pdf",
+  "what": "EPAC 2008 WEPP001, energy loss of protons and shielding",
+  "http": "200",
+  "date": "2026-12-30T02:54:36",
+  "bytes": 349509,
+  "file": "literature/pdf/suppression_epac08/paper.pdf",
+  "sha256": "c19534e9a72f26d29e147363fc06cba8e1b044cf52f5bb729d27b3f48a17e217"
+ },
+ "lep_qs_epac2000": {
+  "url": "https://accelconf.web.cern.ch/e00/PAPERS/MOP7B05.pdf",
+  "what": "Mueller and Wenninger, LEP beam energy from the synchrotron tune, EPAC 2000",
+  "http": "200",
+  "date": "2026-12-30T02:54:36",
+  "bytes": 138533,
+  "file": "literature/pdf/lep_qs_epac2000/paper.pdf",
+  "sha256": "0935a5cbc562a39b3791527e5ee77327233cf1dad8ecce4077deaa3432890799"
+ },
+ "na63_spsc2022": {
+  "url": "https://indico.cern.ch/event/1159600/contributions/4870208/attachments/2452229/4214917/SPSCpres_2022_June_CFNielsen.pdf",
+  "what": "NA63 status talk June 2022",
+  "http": "200",
+  "date": "2026-12-30T02:54:36",
+  "bytes": 3044799,
+  "file": "literature/pdf/na63_spsc2022/paper.pdf",
+  "sha256": "0849fea7afde67ac6cb6bb9f963412d2cec8c3bdd0f5e44ddbc2e7b9774590c0"
+ },
+ "na43_18304168": {
+  "url": "https://core.ac.uk/download/18304168.pdf",
+  "what": "core.ac.uk hit on NA43",
+  "http": "403",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 5154,
+  "error": "HTTP 403"
+ },
+ "sps_ions_pac97": {
+  "url": "https://epaper.kek.jp/pac97/papers/pdf/4V036.PDF",
+  "what": "Energy loss of proton and lead beams in the CERN-SPS, PAC 1997",
+  "http": "200",
+  "date": "2026-12-30T02:54:37",
+  "bytes": 75590,
+  "file": "literature/pdf/sps_ions_pac97/paper.pdf",
+  "sha256": "38d46e49aaa98ebe8b23058e6a2915783a095ed7c80c050cc9175857ef847ec5"
+ },
+ "lep_qs_core": {
+  "url": "https://core.ac.uk/download/25299944.pdf",
+  "what": "LEP energy from synchrotron tune (core.ac.uk)",
+  "http": "403",
+  "date": "2026-12-30T02:58:33",
+  "bytes": 5156,
+  "error": "HTTP 403"
+ },
+ "e144_bamber1999": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/8000/slac-pub-8063.pdf",
+  "what": "Bamber et al., Studies of nonlinear QED in collisions of 46.6 GeV electrons with intense laser pulses",
+  "http": "200",
+  "date": "2026-12-30T02:54:38",
+  "bytes": 1098389,
+  "file": "literature/pdf/e144_bamber1999/paper.pdf",
+  "sha256": "118bb47642ef5bd791dd4b409652280eefc5648244d1c8658b1c1a4e335f518f"
+ },
+ "penning_hanneke_thesis": {
+  "url": "https://dhanneke.people.amherst.edu/reprints/2007/Hanneke-Harvard-PhD_Thesis-twoside.pdf",
+  "what": "Hanneke thesis 2007",
+  "http": "200",
+  "date": "2026-12-30T02:54:38",
+  "bytes": 5427619,
+  "file": "literature/pdf/penning_hanneke_thesis/paper.pdf",
+  "sha256": "23eeafad43ddc5eb2620324d75199af76a4cba8c0aa6595f16775ed4819d442e"
+ },
+ "mls_klein2008": {
+  "url": "https://journals.aps.org/prab/pdf/10.1103/PhysRevSTAB.11.110701",
+  "what": "Klein et al., MLS as a primary radiation source standard",
+  "http": "403",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 95710,
+  "error": "HTTP 403"
+ },
+ "review_fedotov2022": {
+  "url": "https://arxiv.org/pdf/2203.00019",
+  "what": "Fedotov et al., Advances in QED with intense background fields (review)",
+  "http": "200",
+  "date": "2026-12-30T02:54:39",
+  "bytes": 13455041,
+  "file": "literature/pdf/review_fedotov2022/paper.pdf",
+  "sha256": "db842a43275b182d041e86bef77419df642852dac0c73176d5773235d86ae552"
+ },
+ "mls_klein_e08": {
+  "url": "https://accelconf.web.cern.ch/e08/papers/wepc032.pdf",
+  "what": "Klein et al., EPAC 2008, MLS",
+  "http": "200",
+  "date": "2026-12-30T02:54:41",
+  "bytes": 266748,
+  "file": "literature/pdf/mls_klein_e08/paper.pdf",
+  "sha256": "f4277034f06e581dc191892b9a800c73856c4850281455a1c227557976708184"
+ },
+ "mls_ibic2016": {
+  "url": "https://accelconf.web.cern.ch/ibic2016/papers/wecl02.pdf",
+  "what": "PTB, IBIC 2016, electron counting at the MLS",
+  "http": "200",
+  "date": "2026-12-30T02:54:43",
+  "bytes": 1536335,
+  "file": "literature/pdf/mls_ibic2016/paper.pdf",
+  "sha256": "253db384c224d236ea476dd80065da105b6c0d00c58c471f1c32e38b8ad2e30b"
+ },
+ "esrf_pol": {
+  "url": "https://accelconf.web.cern.ch/IPAC10/papers/mopea080.pdf",
+  "what": "ESRF, polarisation build-up, IPAC 2010",
+  "http": "200",
+  "date": "2026-12-30T02:54:44",
+  "bytes": 1024830,
+  "file": "literature/pdf/esrf_pol/paper.pdf",
+  "sha256": "0478460039a0b4775e4fbd50453d2015b6158084bfe4dd26c05df71c07d8c244"
+ },
+ "review_gonoskov2021": {
+  "url": "https://arxiv.org/pdf/2107.02161",
+  "what": "Gonoskov et al., Charged particle motion and radiation in strong electromagnetic fields (review)",
+  "http": "200",
+  "date": "2026-12-30T02:54:46",
+  "bytes": 10509886,
+  "file": "literature/pdf/review_gonoskov2021/paper.pdf",
+  "sha256": "5f2727798cf850bc65accdf86171ac10193952b4e88a5ec38c3a4b11e21c642b"
+ },
+ "e320_2024": {
+  "url": "https://indico.slac.stanford.edu/event/9280/contributions/10855/attachments/4822/12981/2024_NOV_E320_FACET.pdf",
+  "what": "E-320 progress talk November 2024",
+  "http": "200",
+  "date": "2026-12-30T02:54:47",
+  "bytes": 7150157,
+  "file": "literature/pdf/e320_2024/paper.pdf",
+  "sha256": "95272dd65ceafc92e81785a31842848f5a8a6a13349296a528d57bd8f45e8ff6"
+ },
+ "slc_zfactory": {
+  "url": "https://arxiv.org/pdf/hep-ex/0012055",
+  "what": "Experimental issues at a high-luminosity Z factory (SLC beamstrahlung energy loss)",
+  "http": "200",
+  "date": "2026-12-30T02:54:48",
+  "bytes": 98675,
+  "file": "literature/pdf/slc_zfactory/paper.pdf",
+  "sha256": "da6258748f4cb69e7c632b7dec623e695b811be4387fe08ddb7990caa846578c"
+ },
+ "slc_disruption": {
+  "url": "https://www.osti.gov/servlets/purl/9995",
+  "what": "Disruption enhancement at the SLC",
+  "http": "200",
+  "date": "2026-12-30T02:54:49",
+  "bytes": 44468,
+  "file": "literature/pdf/slc_disruption/paper.pdf",
+  "sha256": "e6f377ac03a62249e91ae6d96a569bbc61edb3318f43397e694d434b039faa6d"
+ },
+ "review_blackburn2020": {
+  "url": "https://arxiv.org/pdf/1910.13377",
+  "what": "Blackburn, Radiation reaction in electron-beam interactions with high-intensity lasers (review 2020)",
+  "http": "200",
+  "date": "2026-12-30T02:54:50",
+  "bytes": 3822819,
+  "file": "literature/pdf/review_blackburn2020/paper.pdf",
+  "sha256": "a0cb83bd02b010ce75a2aa555d63f6c77e77bc7b6c776f229f7175fdcd9a9a73"
+ },
+ "review_dipiazza2012": {
+  "url": "https://arxiv.org/pdf/1111.3886",
+  "what": "Di Piazza et al., Extremely high-intensity laser interactions with fundamental quantum systems (review)",
+  "http": "200",
+  "date": "2026-12-30T02:54:53",
+  "bytes": 3407017,
+  "file": "literature/pdf/review_dipiazza2012/paper.pdf",
+  "sha256": "25dc3c70023a77dee36fc9100a7be306eff49b15ce46b83edb10bc920f39afd3"
+ },
+ "na63_2020": {
+  "url": "https://arxiv.org/pdf/2008.10411",
+  "what": "Nielsen et al. (NA63), Radiation reaction near the classical limit in aligned crystals",
+  "http": "200",
+  "date": "2026-12-30T02:54:55",
+  "bytes": 2611318,
+  "file": "literature/pdf/na63_2020/paper.pdf",
+  "sha256": "338e234251b47526214aa2095a448ad6217af5d37ec211d94683fdd2d14997f5"
+ },
+ "na63_2019": {
+  "url": "https://arxiv.org/pdf/1906.09144",
+  "what": "Wistisen et al., Quantum radiation reaction in aligned crystals beyond the LCFA",
+  "http": "200",
+  "date": "2026-12-30T02:54:56",
+  "bytes": 787579,
+  "file": "literature/pdf/na63_2019/paper.pdf",
+  "sha256": "6c1038c6463652f45fe3910283b43994d2804c74fcb680fe573fa296af3e8ffa"
+ },
+ "na63_2018": {
+  "url": "https://arxiv.org/pdf/1704.01080",
+  "what": "Wistisen et al., Experimental evidence of quantum radiation reaction in aligned crystals",
+  "http": "200",
+  "date": "2026-12-30T02:54:58",
+  "bytes": 627834,
+  "file": "literature/pdf/na63_2018/paper.pdf",
+  "sha256": "0d25d14ed2d14dd1c4fdcc23e97cf065daf74bc4e2fb258aa68b5cde30735982"
+ },
+ "na63_2012": {
+  "url": "https://arxiv.org/pdf/1206.6577",
+  "what": "Andersen et al. (NA63), Synchrotron radiation at the onset of the quantum regime",
+  "http": "200",
+  "date": "2026-12-30T02:54:59",
+  "bytes": 336174,
+  "file": "literature/pdf/na63_2012/paper.pdf",
+  "sha256": "8d5952b59e0383a275db61e04cb3534c2c158b748e5ad890294aac0b6590f2e2"
+ },
+ "na63_proposal2015": {
+  "url": "https://arxiv.org/pdf/1503.05717",
+  "what": "Di Piazza et al., Investigation of classical radiation reaction with aligned crystals",
+  "http": "200",
+  "date": "2026-12-30T02:55:00",
+  "bytes": 792000,
+  "file": "literature/pdf/na63_proposal2015/paper.pdf",
+  "sha256": "c726e614a55d3b7850aafc4970aed891bbc714943509b26a936efd384264f8fb"
+ },
+ "na43_1998": {
+  "url": "https://arxiv.org/pdf/physics/9811006",
+  "what": "arXiv physics/9811006, hit on NA43",
+  "http": "200",
+  "date": "2026-12-30T02:55:02",
+  "bytes": 137803,
+  "file": "literature/pdf/na43_1998/paper.pdf",
+  "sha256": "b998e3259e535f99d92b9af210a4f3caedfa9426c5787e364e41b2f5ca01119a"
+ },
+ "rindler2023": {
+  "url": "https://arxiv.org/pdf/2303.14642",
+  "what": "Lynch et al., reinterpretation of NA63 data as Rindler horizon",
+  "http": "200",
+  "date": "2026-12-30T02:55:03",
+  "bytes": 585745,
+  "file": "literature/pdf/rindler2023/paper.pdf",
+  "sha256": "608cb73116ccf19138419b4bcf9c18c7a2b3a8356f009ced39586735dcb0f01e"
+ },
+ "cole2018": {
+  "url": "https://arxiv.org/pdf/1707.06821",
+  "what": "Cole et al., radiation reaction, Gemini",
+  "http": "200",
+  "date": "2026-12-30T02:55:05",
+  "bytes": 1543247,
+  "file": "literature/pdf/cole2018/paper.pdf",
+  "sha256": "00eb14ce31ac0b7cc69ee15dd05f33374f7f2f59fd43ef848e85d3b2d503f26c"
+ },
+ "poder2018": {
+  "url": "https://arxiv.org/pdf/1709.01861",
+  "what": "Poder et al., signatures of the quantum nature of radiation reaction, Gemini",
+  "http": "200",
+  "date": "2026-12-30T02:55:07",
+  "bytes": 728050,
+  "file": "literature/pdf/poder2018/paper.pdf",
+  "sha256": "ab76218e3d2f772b928b59d9c6cf27f40219d3b81d31889a0771af3e0bb2d701"
+ },
+ "los2026": {
+  "url": "https://arxiv.org/pdf/2407.12071",
+  "what": "Los et al., Observation of quantum effects on radiation reaction in strong fields",
+  "http": "200",
+  "date": "2026-12-30T02:55:12",
+  "bytes": 11186492,
+  "file": "literature/pdf/los2026/paper.pdf",
+  "sha256": "340e438b32aba73eeaaccb88b7dd934ec71a0d11c7f89818c089f8d2541b841a"
+ },
+ "los_framework": {
+  "url": "https://arxiv.org/pdf/2406.19420",
+  "what": "Los et al., Bayesian framework to investigate radiation reaction",
+  "http": "200",
+  "date": "2026-12-30T02:55:17",
+  "bytes": 13428514,
+  "file": "literature/pdf/los_framework/paper.pdf",
+  "sha256": "763e0d9c3b6700bd3e01c4844b9b897cc02d3a0c66288671d74d0ce847fce4b8"
+ },
+ "laser2026_singleshot": {
+  "url": "https://arxiv.org/pdf/2607.12439",
+  "what": "Radiation reaction measurements via single-shot energy-loss determination (2026)",
+  "http": "200",
+  "date": "2026-12-30T02:55:19",
+  "bytes": 2084564,
+  "file": "literature/pdf/laser2026_singleshot/paper.pdf",
+  "sha256": "34c501b66f8847b71ae06fc0b01c986d79d8ce9e1363948d27b517cac307d708"
+ },
+ "laser2026_precision": {
+  "url": "https://arxiv.org/pdf/2601.10728",
+  "what": "Towards precision quantitative measurement of radiation reaction (2026)",
+  "http": "200",
+  "date": "2026-12-30T02:55:22",
+  "bytes": 4922263,
+  "file": "literature/pdf/laser2026_precision/paper.pdf",
+  "sha256": "764d1e806df832a9122bc7a27b393c77e271d7bc11675c1b70701a90ac728fa2"
+ },
+ "newroute2026": {
+  "url": "https://arxiv.org/pdf/2612.43972",
+  "what": "A new route to verifying strong-field QED (December 2026)",
+  "http": "200",
+  "date": "2026-12-30T02:55:24",
+  "bytes": 512911,
+  "file": "literature/pdf/newroute2026/paper.pdf",
+  "sha256": "a99fbb2bfd6b874a189a45ea2fb56b046251344baf5e60a67b064130c3f87f99"
+ },
+ "theory_unc2025": {
+  "url": "https://arxiv.org/pdf/2508.03975",
+  "what": "Theory uncertainties in predictions of strong-field QED (2025)",
+  "http": "200",
+  "date": "2026-12-30T02:55:25",
+  "bytes": 343371,
+  "file": "literature/pdf/theory_unc2025/paper.pdf",
+  "sha256": "5f4a8f045c3f4777a26daa028f836724dd0d155102223e110a489920cd5bb072"
+ },
+ "altschul2009": {
+  "url": "https://arxiv.org/pdf/0905.4346",
+  "what": "Altschul, bounding isotropic Lorentz violation using synchrotron losses at LEP",
+  "http": "200",
+  "date": "2026-12-30T02:55:26",
+  "bytes": 117865,
+  "file": "literature/pdf/altschul2009/paper.pdf",
+  "sha256": "9b927f3b6e6252d5e9607ad6505698c60532e3ff0e5a7e4afe250457a89d73d6"
+ },
+ "lep2_energy": {
+  "url": "https://arxiv.org/pdf/hep-ex/0410026",
+  "what": "LEP energy working group, calibration of centre-of-mass energies at LEP 2",
+  "http": "200",
+  "date": "2026-12-30T02:55:28",
+  "bytes": 1824979,
+  "file": "literature/pdf/lep2_energy/paper.pdf",
+  "sha256": "01e778d063bb77e1a0f770e5e063fa99ad8738de35da02c7d139ed090b397856"
+ },
+ "lep1_energy": {
+  "url": "https://arxiv.org/pdf/hep-ex/9901002",
+  "what": "LEP energy calibration 1999",
+  "http": "200",
+  "date": "2026-12-30T02:55:30",
+  "bytes": 306813,
+  "file": "literature/pdf/lep1_energy/paper.pdf",
+  "sha256": "badb63c853e17b046ae28c25d68af0ecf2ab13393f6d278e3cdb5d3b8c5bfd1b"
+ },
+ "tevatron_sr": {
+  "url": "https://arxiv.org/pdf/1109.3505",
+  "what": "Synchrotron radiation diagnostics at the Tevatron",
+  "http": "200",
+  "date": "2026-12-30T02:55:33",
+  "bytes": 3722794,
+  "file": "literature/pdf/tevatron_sr/paper.pdf",
+  "sha256": "fe51fad695aa9713fcb88c4c79b2ccdd9b06712f7607fe34059a0feef4c22efb"
+ },
+ "lhc_ions_2010": {
+  "url": "https://arxiv.org/pdf/1009.1562",
+  "what": "Bruce et al., time evolution of the luminosity of colliding heavy-ion beams",
+  "http": "200",
+  "date": "2026-12-30T02:55:34",
+  "bytes": 743361,
+  "file": "literature/pdf/lhc_ions_2010/paper.pdf",
+  "sha256": "ebf075314110bcbc2270d5086f1a908cf013090e6d7410238da2b178d43f65f2"
+ },
+ "penning_hanneke2011": {
+  "url": "https://arxiv.org/pdf/1009.4831",
+  "what": "Hanneke et al., cavity control of a single-electron quantum cyclotron",
+  "http": "200",
+  "date": "2026-12-30T02:55:36",
+  "bytes": 1231721,
+  "file": "literature/pdf/penning_hanneke2011/paper.pdf",
+  "sha256": "16336fd11bc1b74585c3dcf4bdbe277030605b827ac733e82629305151ea4b90"
+ },
+ "project8_2015": {
+  "url": "https://arxiv.org/pdf/1408.5362",
+  "what": "Project 8, single electron detection via relativistic cyclotron radiation",
+  "http": "200",
+  "date": "2026-12-30T02:55:37",
+  "bytes": 616992,
+  "file": "literature/pdf/project8_2015/paper.pdf",
+  "sha256": "d9a6fd1c2ca50603ad9c5927ae9abb6d1522a2a19576e1e1813ff47193e1ce94"
+ },
+ "project8_power2019": {
+  "url": "https://arxiv.org/pdf/1901.02844",
+  "what": "Project 8, electron radiated power in CRES experiments",
+  "http": "200",
+  "date": "2026-12-30T02:55:39",
+  "bytes": 769244,
+  "file": "literature/pdf/project8_power2019/paper.pdf",
+  "sha256": "4fd01f96eb403a2fd8dce72a7c2d794e1033ddb84e37a309d9b67cb74b3afdd1"
+ },
+ "iota_track2020": {
+  "url": "https://arxiv.org/pdf/2012.04148",
+  "what": "Tracking of a single electron in IOTA",
+  "http": "200",
+  "date": "2026-12-30T02:55:41",
+  "bytes": 2945511,
+  "file": "literature/pdf/iota_track2020/paper.pdf",
+  "sha256": "d8000b0a895f967b0b7094d92c8cdaeaf5a3a60168bcc0d50adfcfd5c2beab6c"
+ },
+ "fccee_beamstr": {
+  "url": "https://arxiv.org/pdf/2307.15597",
+  "what": "Beamstrahlung at FCC-ee",
+  "http": "200",
+  "date": "2026-12-30T02:55:43",
+  "bytes": 3259190,
+  "file": "literature/pdf/fccee_beamstr/paper.pdf",
+  "sha256": "37560d1f666938dde5f3fd48787ac84c50a6d5406219d3d6ad46e526cea76b74"
+ },
+ "cepc_beamstr": {
+  "url": "https://arxiv.org/pdf/1505.01270",
+  "what": "Beamstrahlung at CEPC",
+  "http": "200",
+  "date": "2026-12-30T02:55:44",
+  "bytes": 644280,
+  "file": "literature/pdf/cepc_beamstr/paper.pdf",
+  "sha256": "2074ca7160bf22396a2cfc13316f8d8747d0ed17529659b66de1807b1abf1f77"
+ },
+ "ilc_clic_beambeam": {
+  "url": "https://arxiv.org/pdf/1203.0045",
+  "what": "Beam-beam processes at ILC and CLIC",
+  "http": "200",
+  "date": "2026-12-30T02:55:46",
+  "bytes": 134760,
+  "file": "literature/pdf/ilc_clic_beambeam/paper.pdf",
+  "sha256": "b3781ed815d93463f323e4dc66e9fb781c22be7bfef4e6ed295abab5c0c9f2ee"
+ },
+ "review_2511_10315": {
+  "url": "https://arxiv.org/pdf/2511.10315",
+  "what": "review named in the brief, arXiv:2511.10315",
+  "http": "200",
+  "date": "2026-12-30T02:55:48",
+  "bytes": 1961075,
+  "file": "literature/pdf/review_2511_10315/paper.pdf",
+  "sha256": "0d34043523e3d01435eeebc4f8cf4b19c80a11746dcd08e7f9bb0ae470763842"
+ },
+ "pulsar_petri2019": {
+  "url": "https://arxiv.org/pdf/1901.11439",
+  "what": "Petri, pulsar gamma-ray emission in the radiation reaction regime",
+  "http": "200",
+  "date": "2026-12-30T02:55:53",
+  "bytes": 12907956,
+  "file": "literature/pdf/pulsar_petri2019/paper.pdf",
+  "sha256": "eb33566a2d27b2bc4f5f9a7e974e82e3371cd5a9119a94ed5743969c5491aa7b"
+ },
+ "belkacem1985_energy": {
+  "url": "https://cds.cern.ch/record/158316/files/198503030.pdf",
+  "what": "Belkacem et al., total energy radiated by 150 GeV electrons in a Ge crystal, CERN-EP/85-18",
+  "http": "200",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 7136,
+  "error": "not a PDF: b'<!doctype html><html lang=\"en\"><head><title>Making sure you&'"
+ },
+ "single_electron1995": {
+  "url": "https://arxiv.org/pdf/acc-phys/9503001",
+  "what": "Aleshaev et al., quantum fluctuations of synchrotron radiation on a single electron, VEPP-3",
+  "http": "200",
+  "date": "2026-12-30T02:56:22",
+  "bytes": 64326,
+  "file": "literature/pdf/single_electron1995/paper.pdf",
+  "sha256": "2cb1808c345ccd1c345add4c379b0c424e56ce899cffeb0a1469f25cc5064fe2"
+ },
+ "damping_ipac2025": {
+  "url": "https://doi.org/10.18429/JACoW-IPAC2025-THPM038",
+  "what": "Maior et al., radiation damping time via optical methods, IPAC 2025",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 8939,
+  "error": "not a PDF: b'<!doctype html>\\n<html lang=\"en-us\">\\n\\n<head>\\n    <meta charse'"
+ },
+ "na63_verif2021": {
+  "url": "https://iopscience.iop.org/article/10.1088/1367-2630/ac1554/pdf",
+  "what": "Nielsen et al. (NA63), Experimental verification of the Landau-Lifshitz equation, NJP 2021 (open access)",
+  "http": "200",
+  "date": "2026-12-30T02:56:22",
+  "bytes": 1787793,
+  "file": "literature/pdf/na63_verif2021/paper.pdf",
+  "sha256": "91e4141db7fe6c2b929d35eae7a350ec8af89c7d49f5922f1cc119b29a956807"
+ },
+ "trident2022": {
+  "url": "https://arxiv.org/pdf/2211.02390",
+  "what": "Nielsen et al. (NA63), trident production in strong fields",
+  "http": "200",
+  "date": "2026-12-30T02:56:23",
+  "bytes": 424578,
+  "file": "literature/pdf/trident2022/paper.pdf",
+  "sha256": "2648f99b574356d165facd166fa170302635efdcef07cafaf8aabb46fbb70c14"
+ },
+ "beamstr_bonvicini1989": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/4750/slac-pub-4856.pdf",
+  "what": "Bonvicini et al., First observation of beamstrahlung, SLAC-PUB-4856",
+  "http": "200",
+  "date": "2026-12-30T02:56:23",
+  "bytes": 735634,
+  "file": "literature/pdf/beamstr_bonvicini1989/paper.pdf",
+  "sha256": "250a8b051397f51be6d737b71747ad3fb4097dc6458f5bbd4036622aabdcfc12"
+ },
+ "arran2019": {
+  "url": "https://arxiv.org/pdf/1901.09015",
+  "what": "Arran et al., optimal parameters for radiation reaction experiments",
+  "http": "200",
+  "date": "2026-12-30T02:56:25",
+  "bytes": 2943879,
+  "file": "literature/pdf/arran2019/paper.pdf",
+  "sha256": "9cf3f3a7de7244807f786dc61a76031ae01545194e0094810f3c6236c3b5716f"
+ },
+ "eu_strategy2025": {
+  "url": "https://arxiv.org/pdf/2504.02608",
+  "what": "Sarri et al., input to the European strategy: strong-field QED",
+  "http": "200",
+  "date": "2026-12-30T02:56:26",
+  "bytes": 719109,
+  "file": "literature/pdf/eu_strategy2025/paper.pdf",
+  "sha256": "908f6cecd024aaa1ccd56246d66185a178be8138a5e78f472a5650c5ec1fc10a"
+ },
+ "alegro2026": {
+  "url": "https://arxiv.org/pdf/2607.09457",
+  "what": "ALEGRO workshop report 2026",
+  "http": "200",
+  "date": "2026-12-30T02:56:38",
+  "bytes": 33457785,
+  "file": "literature/pdf/alegro2026/paper.pdf",
+  "sha256": "445405410000143372f9ce19d14eeaab7b587684192b9971d18dc51c6b932e59"
+ },
+ "nonlin_escholar": {
+  "url": "https://escholarship.org/content/qt3xd8s1fd/qt3xd8s1fd.pdf",
+  "what": "hit on CoReLS nonlinear Compton scattering (eScholarship)",
+  "http": "403",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 919,
+  "error": "HTTP 403"
+ },
+ "surf_refined2018": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6045915/pdf/",
+  "what": "Shirley et al. 2018, refined analysis of synchrotron radiation for SURF III",
+  "http": "200",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 1817,
+  "error": "not a PDF: b'\\n\\n\\n\\n<html>\\n  <head>\\n    <meta name=\"viewport\" content=\"width'"
+ },
+ "damping_vepp2025": {
+  "url": "https://meow.elettra.eu/81/pdf/THPM038.pdf",
+  "what": "Maior et al., radiation damping time via optical methods, IPAC 2025",
+  "http": "200",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 850324,
+  "file": "literature/pdf/damping_vepp2025/paper.pdf",
+  "sha256": "9c485a1c6019543efd9eab410f341439a2149321d4d5ef2c9b0f485c40da9aab"
+ },
+ "beamstr_bonvicini_insp": {
+  "url": "https://inspirehep.net/files/a00c7a7e051758912741cd22d1d69bd3",
+  "what": "Bonvicini et al. 1989, copy at INSPIRE (the SLAC copy contains another paper from page 3)",
+  "http": "200",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 735634,
+  "file": "literature/pdf/beamstr_bonvicini_insp/paper.pdf",
+  "sha256": "250a8b051397f51be6d737b71747ad3fb4097dc6458f5bbd4036622aabdcfc12"
+ },
+ "damping_kara2024": {
+  "url": "https://publikationen.bibliothek.kit.edu/1000173442/154118603",
+  "what": "KARA, damping time from turn-by-turn data, IPAC 2024",
+  "http": "200",
+  "date": "2026-12-30T02:58:31",
+  "bytes": 463541,
+  "file": "literature/pdf/damping_kara2024/paper.pdf",
+  "sha256": "894312f0fb7045078d064a7d26000e773efb7a343edc053ba4e3ce6481ccc7b1"
+ },
+ "beamstr_gero1989": {
+  "url": "https://accelconf.web.cern.ch/p89/PDF/PAC1989_1542.PDF",
+  "what": "Gero et al., beamstrahlung as an optics tuning tool at the SLC IP, PAC 1989",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 228304,
+  "file": "literature/pdf/beamstr_gero1989/paper.pdf",
+  "sha256": "6e8c1fe8547a4ec00b44442b5cff06a0c2a35ea9888a3b1af5d20c35b5ed35d5"
+ },
+ "e320_aac2026": {
+  "url": "https://indico.global/event/14577/contributions/157582/",
+  "what": "E-320 results, abstract AAC July 2026",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 109635,
+  "file": "literature/pdf/e320_aac2026/page.html",
+  "sha256": "7b06a78c56fe5131294eef01102e44da44d2a2224583a446b2620899ad1dd8bf"
+ },
+ "iota_thesis": {
+  "url": "https://knowledge.uchicago.edu/record/3591/files/Lobach_uchicago_0330D_16080.pdf",
+  "what": "Lobach thesis, IOTA undulator radiation",
+  "http": "404",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 14901,
+  "error": "HTTP 404"
+ },
+ "iota_ipac22": {
+  "url": "https://jacow.org/IPAC2022/papers/WEOYSP1.pdf",
+  "what": "Lobach et al., single-electron undulator radiation in IOTA, IPAC 2022",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 1349900,
+  "file": "literature/pdf/iota_ipac22/paper.pdf",
+  "sha256": "5a30ed2475623e7a8fb2f8139260390b2edbc2abfa6cb15fbf046be3d9d109c7"
+ },
+ "beamstr_trust2009": {
+  "url": "https://iopscience.iop.org/article/10.1088/1742-6596/198/1/012007/pdf",
+  "what": "Esberg and Uggerhoj 2009, Does experiment show that beamstrahlung theory can be trusted? (open access)",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 680050,
+  "file": "literature/pdf/beamstr_trust2009/paper.pdf",
+  "sha256": "545a14e65f21bcdca40d49ecc000d2b08719c691fe7fd9745af152dce25e115c"
+ },
+ "damping_slc_osti": {
+  "url": "https://www.osti.gov/servlets/purl/64153",
+  "what": "SLC damping ring, longitudinal damping time",
+  "http": "200",
+  "date": "2026-12-30T02:58:32",
+  "bytes": 125870,
+  "file": "literature/pdf/damping_slc_osti/paper.pdf",
+  "sha256": "4bded21f620258c9343bcbe10e40022357ff28a25ac1c6717d087f4f00645f1e"
+ },
+ "plasma_mirror2024": {
+  "url": "https://arxiv.org/pdf/2412.19337",
+  "what": "Compton photons at the GeV scale, Apollon and ELI-NP",
+  "http": "200",
+  "date": "2026-12-30T02:58:33",
+  "bytes": 3462803,
+  "file": "literature/pdf/plasma_mirror2024/paper.pdf",
+  "sha256": "3156d0b164d4a327263a91be0c3add84637b7381aca2a2fda581faa8a1ce2cac"
+ },
+ "beamstr_monitor98": {
+  "url": "https://epaper.kek.jp/e98/PAPERS/MOP19H.PDF",
+  "what": "SLC beamstrahlung monitor, EPAC 1998",
+  "http": "200",
+  "date": "2026-12-30T02:58:33",
+  "bytes": 142521,
+  "file": "literature/pdf/beamstr_monitor98/paper.pdf",
+  "sha256": "ea1b8c607daf44855626ce70df522903cbd1218d3e7afbe1e14c0de262bf6b73"
+ },
+ "baier_2006": {
+  "url": "https://arxiv.org/pdf/hep-ph/0607235",
+  "what": "Baier and Katkov, radiation in oriented tungsten and germanium, comparison with data",
+  "http": "200",
+  "date": "2026-12-30T02:58:34",
+  "bytes": 328019,
+  "file": "literature/pdf/baier_2006/paper.pdf",
+  "sha256": "40d5506eaccbc768a6dd529f0ad8dacb294a3b85cbd21df277cbd384eea355bd"
+ },
+ "facet_ipac2023": {
+  "url": "https://epaper.kek.jp/ipac2023/pdf/TUPA104.pdf",
+  "what": "FACET-II first results, IPAC 2023",
+  "http": "200",
+  "date": "2026-12-30T02:58:50",
+  "bytes": 1040205,
+  "file": "literature/pdf/facet_ipac2023/paper.pdf",
+  "sha256": "ad0136842ae8b932059ce8352f8d159ae6116e948f3f41b2e8ffb110147dd8b3"
+ },
+ "surf_shaw2006": {
+  "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=104163",
+  "what": "NIST pub 104163, SURF III",
+  "http": "504",
+  "date": "2026-12-30T03:01:56",
+  "bytes": 16,
+  "error": "HTTP 504"
+ },
+ "lhc_emit_ipac17": {
+  "url": "https://accelconf.web.cern.ch/ipac2017/papers/tupva029.pdf",
+  "what": "LHC emittance or luminosity model, IPAC 2017",
+  "http": "200",
+  "date": "2026-12-30T03:00:38",
+  "bytes": 1158989,
+  "file": "literature/pdf/lhc_emit_ipac17/paper.pdf",
+  "sha256": "1ff242d951c4c2a12c33262d4277135cdc149f0b20fdda94fe324b1433d1a610"
+ },
+ "fermilab_fn1115": {
+  "url": "https://lss.fnal.gov/archive/test-fn/1000/fermilab-fn-1115-ad.pdf",
+  "what": "Lobach and Nagaitsev, FN-1115, IOTA undulator radiation",
+  "http": "403",
+  "date": "2026-12-30T03:00:38",
+  "bytes": 5264,
+  "error": "HTTP 403"
+ },
+ "betatron_wang2002": {
+  "url": "https://www.seas.ucla.edu/plasma/journals_files/files/journals/2002_Wang_prl.pdf",
+  "what": "Wang et al. 2002, X-ray emission from betatron motion in a plasma wiggler (author copy)",
+  "http": "000",
+  "date": "2026-12-30T03:00:39",
+  "bytes": 0,
+  "error": "curl: (60) SSL certificate problem: certificate has expired\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the we"
+ },
+ "hera_energyloss2002": {
+  "url": "https://epaper.kek.jp/e02/PAPERS/MOPLE036.pdf",
+  "what": "Kriens, Hurdelbrink, Burkhardt, An energy loss measurement at HERA-p, EPAC 2002",
+  "http": "200",
+  "date": "2026-12-30T03:00:39",
+  "bytes": 85618,
+  "file": "literature/pdf/hera_energyloss2002/paper.pdf",
+  "sha256": "c7a7324874f9dbf06c61f630691a4abffc28350554342dadc15ffef534f309e3"
+ },
+ "plasma_cooling_beck1996": {
+  "url": "https://nnp.ucsd.edu/pdf_files/PP3_1250_96.pdf",
+  "what": "Beck, Fajans, Malmberg 1996, temperature and anisotropic-temperature relaxation measurements in cold pure-electron plasmas",
+  "http": "200",
+  "date": "2026-12-30T03:00:39",
+  "bytes": 210834,
+  "file": "literature/pdf/plasma_cooling_beck1996/paper.pdf",
+  "sha256": "a0fbae95dabe6331b99744b9feb88e8a15895d48770b22f2e5e3f0bfa8c1b1fc"
+ },
+ "plasma_cooling2016": {
+  "url": "https://arxiv.org/pdf/1609.08761",
+  "what": "Povilus et al., electron plasmas cooled by cyclotron-cavity resonance",
+  "http": "200",
+  "date": "2026-12-30T03:00:39",
+  "bytes": 2722754,
+  "file": "literature/pdf/plasma_cooling2016/paper.pdf",
+  "sha256": "ef209abeb51d194fea21ca570fe1af837359e6f71896210378db30a7ea7be7cd"
+ },
+ "rr_plasma2025": {
+  "url": "https://arxiv.org/pdf/2506.22577",
+  "what": "Probing the transition from classical to quantum radiation reaction in relativistic plasma",
+  "http": "200",
+  "date": "2026-12-30T03:00:41",
+  "bytes": 1949348,
+  "file": "literature/pdf/rr_plasma2025/paper.pdf",
+  "sha256": "5099ace74ee5c74df89f5391062806d8809d0bc1a3d4ecbe6d9e74a1804c1543"
+ },
+ "lhc_emit_ipac16": {
+  "url": "https://epaper.kek.jp/ipac2016/papers/mopmr025.pdf",
+  "what": "LHC emittance evolution at 6.5 TeV, IPAC 2016",
+  "http": "200",
+  "date": "2026-12-30T03:00:50",
+  "bytes": 303652,
+  "file": "literature/pdf/lhc_emit_ipac16/paper.pdf",
+  "sha256": "60fd85a1ef88aa2a83f1469838a22eaba1f3138447079d5e1adf25bb72e22602"
+ },
+ "surf_arp2000": {
+  "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=841422",
+  "what": "Arp et al., SURF III, an improved storage ring for radiometry",
+  "http": "000",
+  "date": "2026-12-30T03:01:39",
+  "bytes": 0,
+  "error": "curl: (28) Operation timed out after 60003 milliseconds with 0 bytes received"
+ },
+ "betatron_wang_osti": {
+  "url": "https://www.osti.gov/servlets/purl/799096",
+  "what": "Wang et al. 2002, X-ray emission from betatron motion in a plasma wiggler (OSTI)",
+  "http": "200",
+  "date": "2026-12-30T03:01:57",
+  "bytes": 195452,
+  "file": "literature/pdf/betatron_wang_osti/paper.pdf",
+  "sha256": "82c0cc74764587919a6c9c88a95a020ba211585f34ce99c759b6da1f863308b8"
+ },
+ "surf_nist_page": {
+  "url": "https://www.nist.gov/publications/absolute-radiant-flux-measurement-angular-distribution-synchrotron-radiation-0",
+  "what": "NIST record and abstract of Shaw, Arp and Lykke 2006",
+  "http": "200",
+  "date": "2026-12-30T03:01:57",
+  "bytes": 81234,
+  "file": "literature/pdf/surf_nist_page/page.html",
+  "sha256": "d5477017ffd7b4c1f1dc3da657bd7edcb0eab422d3f8deb7cadbc06f68513818"
+ },
+ "clic_values": {
+  "url": "https://arxiv.org/pdf/1202.5940",
+  "what": "lead: CLIC conceptual design, physics and detectors",
+  "http": "200",
+  "date": "2026-12-30T03:02:02",
+  "bytes": 20739963,
+  "file": "literature/pdf/clic_values/paper.pdf",
+  "sha256": "ccede65a794b138b918559d120cee5b1d3cfd4c763088a33bba831213039736b"
+ },
+ "surf_refined2018_xml": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6045915/fullTextXML",
+  "what": "Shirley et al. 2018, refined analysis of synchrotron radiation for SURF III (Europe PMC)",
+  "http": "500",
+  "date": "2026-12-30T03:02:19",
+  "bytes": 150,
+  "error": "HTTP 500"
+ },
+ "mls_insp": {
+  "url": "https://inspirehep.net/files/6acaafbc9ad41418b82ca9f70109f976",
+  "what": "INSPIRE file found with the MLS search",
+  "http": "200",
+  "date": "2026-12-30T03:03:11",
+  "bytes": 1618417,
+  "file": "literature/pdf/mls_insp/paper.pdf",
+  "sha256": "f18b89ccee6786c9c52bc1d5e93128f1034e7b59e6150658677177a7a54fafda"
+ },
+ "barklow2023": {
+  "url": "https://arxiv.org/pdf/2305.00573",
+  "what": "Barklow et al., beamstrahlung for ultra-high energy linear colliders",
+  "http": "200",
+  "date": "2026-12-30T03:03:11",
+  "bytes": 2079355,
+  "file": "literature/pdf/barklow2023/paper.pdf",
+  "sha256": "247033e83baef1f6cdac735be82022d179914188e5337291bf94536ee552fd11"
+ },
+ "bessy2_talk2004": {
+  "url": "https://accelconf.web.cern.ch/e04/TALKS/THOBLH03.PDF",
+  "what": "PTB talk EPAC 2004, BESSY II as primary source standard",
+  "http": "200",
+  "date": "2026-12-30T03:03:11",
+  "bytes": 1232220,
+  "file": "literature/pdf/bessy2_talk2004/paper.pdf",
+  "sha256": "53af90632d40a29c802affab7ca296fdb971e5d3711d5b5401f205f45bf96b3f"
+ },
+ "nist_jres1998": {
+  "url": "https://nvlpubs.nist.gov/nistpubs/jres/103/1/j31tho.pdf",
+  "what": "J. Res. NIST 103 (1998), SURF II spectral irradiance against lamps",
+  "http": "200",
+  "date": "2026-12-30T03:03:13",
+  "bytes": 182067,
+  "file": "literature/pdf/nist_jres1998/paper.pdf",
+  "sha256": "a78f8af7e0b31fbba194a9750f12db6914835638ef5186283d9a0f2c8557e641"
+ },
+ "he_beamstr2025": {
+  "url": "https://arxiv.org/pdf/2511.20912",
+  "what": "He et al., analytical approximations for beamstrahlung at very high energy",
+  "http": "200",
+  "date": "2026-12-30T03:03:13",
+  "bytes": 1611721,
+  "file": "literature/pdf/he_beamstr2025/paper.pdf",
+  "sha256": "72552e37f1cf510e314d15ad41c69ec338bdd8303653bbdf7441844e98978e46"
+ },
+ "e146_pub6400": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/6250/slac-pub-6400.pdf",
+  "what": "SLAC E-146, bremsstrahlung and the LPM effect",
+  "http": "200",
+  "date": "2026-12-30T03:03:14",
+  "bytes": 952393,
+  "file": "literature/pdf/e146_pub6400/paper.pdf",
+  "sha256": "22ae9d7a3631ff8ada086112946c4abecd4d3b60ff06bab02432a13bf717cebb"
+ },
+ "pulsar_cerutti2016": {
+  "url": "https://arxiv.org/pdf/1511.01785",
+  "what": "Cerutti et al., modelling high-energy pulsar light curves from first principles",
+  "http": "200",
+  "date": "2026-12-30T03:03:16",
+  "bytes": 5707603,
+  "file": "literature/pdf/pulsar_cerutti2016/paper.pdf",
+  "sha256": "1be4d97939c0b84a92bfc8d51c0ba025c19aa28539848e072ce91e0e54feab2c"
+ },
+ "pulsar_timokhin2018": {
+  "url": "https://arxiv.org/pdf/1803.08924",
+  "what": "Timokhin and Harding, maximum pair multiplicity of pulsar cascades",
+  "http": "200",
+  "date": "2026-12-30T03:03:18",
+  "bytes": 2573337,
+  "file": "literature/pdf/pulsar_timokhin2018/paper.pdf",
+  "sha256": "aa3f52f37035cbbe2349b40b1c0be469fd84b7dd0a286b059f5924a5f22c12e9"
+ },
+ "esrf_pol2015": {
+  "url": "https://accelconf.web.cern.ch/IPAC2015/papers/mopwa013.pdf",
+  "what": "ESRF, spin depolarisation and beam energy, build-up time",
+  "http": "200",
+  "date": "2026-12-30T03:05:11",
+  "bytes": 290394,
+  "file": "literature/pdf/esrf_pol2015/paper.pdf",
+  "sha256": "7cccd1f61ddcf533a962c2d07ba8aaa5cf20a43f6b046944d0eb3af05cb74a6a"
+ },
+ "hera_pol2012": {
+  "url": "https://arxiv.org/pdf/1201.2894",
+  "what": "HERA polarimeters, polarisation rise time scale",
+  "http": "200",
+  "date": "2026-12-30T03:05:14",
+  "bytes": 7476974,
+  "file": "literature/pdf/hera_pol2012/paper.pdf",
+  "sha256": "64834b14dd215e8ba216c7d56a1c412aeb9c25fb7d3000e71d186f4e48790eb1"
+ },
+ "pulsar_timokhin2015": {
+  "url": "https://arxiv.org/pdf/1504.02194",
+  "what": "Timokhin and Harding 2015, polar cap cascade pair multiplicity of young pulsars",
+  "http": "200",
+  "date": "2026-12-30T03:05:17",
+  "bytes": 3436589,
+  "file": "literature/pdf/pulsar_timokhin2015/paper.pdf",
+  "sha256": "85018075dff7f4f7257522b7a18bbcc6fc3064e24a4f90c23aa690176e002d78"
+ },
+ "damping_slc_pub3690": {
+  "url": "https://s3.cern.ch/inspire-prod-files-a/a3517dac03781281f88dcb5ae9c5b736",
+  "what": "SLAC-PUB-3690, SLC damping rings 1985, radiation loss per turn",
+  "http": "200",
+  "date": "2026-12-30T05:44:30",
+  "bytes": 410558,
+  "file": "literature/pdf/damping_slc_pub3690/paper.pdf",
+  "sha256": "a62720850a744b2e7d5d7da39ec50d1b6090bcb413656266418d3f8ec4d2ed0e"
+ },
+ "loss_als_pac2001": {
+  "url": "https://jacow.org/p01/papers/WPAH111.pdf",
+  "what": "ALS, energy loss per turn from a streak camera with the RF off, PAC 2001",
+  "http": "200",
+  "date": "2026-12-30T05:44:30",
+  "bytes": 117676,
+  "file": "literature/pdf/loss_als_pac2001/paper.pdf",
+  "sha256": "c9652db5edbb0178930b73c47c4a3f53bb84b0dc3e80186b278fc3f49c836772"
+ },
+ "damping_slc_epac92": {
+  "url": "https://accelconf.web.cern.ch/e92/PDF/EPAC1992_0342.PDF",
+  "what": "Decker et al., Measured emittance versus store time in the SLC damping ring, EPAC 1992",
+  "http": "200",
+  "date": "2026-12-30T05:44:30",
+  "bytes": 342382,
+  "file": "literature/pdf/damping_slc_epac92/paper.pdf",
+  "sha256": "67e7a3d9f05851ee53db6c23f27b70e6494ab607507a10ef924ba9513e632ae8"
+ },
+ "loss_alba_ibic2018": {
+  "url": "https://proceedings.jacow.org/ibic2018/papers/thob02.pdf",
+  "what": "ALBA, energy loss per turn from the spiralling bunch, IBIC 2018",
+  "http": "200",
+  "date": "2026-12-30T05:44:30",
+  "bytes": 1600211,
+  "file": "literature/pdf/loss_alba_ibic2018/paper.pdf",
+  "sha256": "c94e2eb18e3a6fa70b38038c7cf37136040dc5f2ff564d4c19ca103cb70e9ac8"
+ },
+ "damping_slc_pac95": {
+  "url": "https://epaper.kek.jp/p95/ARTICLES/WAC/WAC04.PDF",
+  "what": "Simopoulos and Holtzapple, Damping rate measurements in the SLC damping rings, PAC 1995",
+  "http": "200",
+  "date": "2026-12-30T05:44:31",
+  "bytes": 122764,
+  "file": "literature/pdf/damping_slc_pac95/paper.pdf",
+  "sha256": "43d23b12228657e89f8c8378c51436009457925534b75c2ee1b7783074762dc2"
+ },
+ "bessy2_epac2004": {
+  "url": "https://accelconf.web.cern.ch/e04/PAPERS/THOBLH03.PDF",
+  "what": "Klein, Thornagel, Ulm, BESSY II operated as a primary source standard, EPAC 2004",
+  "http": "200",
+  "date": "2026-12-30T05:44:31",
+  "bytes": 376881,
+  "file": "literature/pdf/bessy2_epac2004/paper.pdf",
+  "sha256": "9cae787f7e8228bae07511b24a77afd9dc3b7187b091f691571b29620d194ef0"
+ },
+ "calorimetry_osti876323": {
+  "url": "https://www.osti.gov/servlets/purl/876323",
+  "what": "Sandia, calorimetry of synchrotron radiation at ALS and APS beamlines",
+  "http": "200",
+  "date": "2026-12-30T05:44:55",
+  "bytes": 12336178,
+  "file": "literature/pdf/calorimetry_osti876323/paper.pdf",
+  "sha256": "6eba22cff0f7568c7007ca202a926a0ca9e92726c8fa3453151b3860de8041a7"
+ },
+ "loss_aps_ibic2020": {
+  "url": "https://epaper.kek.jp/ibic2020/papers/tupp23.pdf",
+  "what": "APS particle accumulator ring, energy loss per turn at 375 MeV, IBIC 2020",
+  "http": "200",
+  "date": "2026-12-30T05:45:04",
+  "bytes": 2081309,
+  "file": "literature/pdf/loss_aps_ibic2020/paper.pdf",
+  "sha256": "900528e701c7e0170f7edb7bd90cd5406c3c2212defbf461fe381404dfce2c63"
+ },
+ "loss_diamond_insp": {
+  "url": "https://inspirehep.net/files/482a5850b533cca8c812d84012a91c70",
+  "what": "Diamond storage ring, loss factor and impedance, RF phase shifts",
+  "http": "200",
+  "date": "2026-12-30T05:45:20",
+  "bytes": 638118,
+  "file": "literature/pdf/loss_diamond_insp/paper.pdf",
+  "sha256": "2e744a8885f6dafe357e21a1d4e05c460c0097ae542d54ee1be40a1fd18cadbb"
+ },
+ "damping_atf2005": {
+  "url": "https://accelconf.web.cern.ch/p05/PAPERS/MPPE044.PDF",
+  "what": "Korostelev, Zimmermann et al., KEK-ATF emittance and damping times, PAC 2005",
+  "http": "200",
+  "date": "2026-12-30T05:45:20",
+  "bytes": 469592,
+  "file": "literature/pdf/damping_atf2005/paper.pdf",
+  "sha256": "f0865de97a94cf9f58bcf0e7679d39371acba27f23aeda4e0b2e028bacd00cdd"
+ },
+ "atf_ring_apac98": {
+  "url": "https://accelconf.web.cern.ch/a98/APAC98/5D039.PDF",
+  "what": "KEK-ATF damping ring parameters (energy, circumference), APAC 1998",
+  "http": "200",
+  "date": "2026-12-30T05:52:01",
+  "bytes": 64523,
+  "file": "literature/pdf/atf_ring_apac98/paper.pdf",
+  "sha256": "5b49fb3fc3336be282573d678087f138c35d83413857960713014cd61cd750d4"
+ },
+ "surf_facility_page": {
+  "url": "https://physics.nist.gov/MajResFac/SURF/SURF.html",
+  "what": "NIST, SURF facility page",
+  "http": "200",
+  "date": "2026-12-30T05:52:01",
+  "bytes": 15327,
+  "file": "literature/pdf/surf_facility_page/page.html",
+  "sha256": "e9ed2afb1b162d77e6508912646c2241628cbf099938a5e0a8f479dd2198a81c"
+ },
+ "surf_upgrade_page": {
+  "url": "https://www.nist.gov/pml/sensor-science/optical-radiation/upgrade-surf-ii-surf-iii",
+  "what": "NIST, upgrade of SURF II to SURF III",
+  "http": "200",
+  "date": "2026-12-30T05:52:01",
+  "bytes": 91639,
+  "file": "literature/pdf/surf_upgrade_page/page.html",
+  "sha256": "4cfdfc3b3428e2bfc463a46dd30afead637e76bec6a88c5ebc569d76317b344b"
+ },
+ "surf_history_archive": {
+  "url": "https://webarchive.library.unt.edu/web/20090305001448/http://physics.nist.gov/MajResFac/SURF/SURF.html",
+  "what": "NIST, SURF history and parameters, archived page",
+  "http": "200",
+  "date": "2026-12-30T05:52:02",
+  "bytes": 5673,
+  "file": "literature/pdf/surf_history_archive/page.html",
+  "sha256": "d6a5ed77fdb70815b5ddc57200c2ec2e9c9f259413a223ac26400d8b65df5677"
+ },
+ "atf_magnet1993": {
+  "url": "https://ibic12.kek.jp/mirror/www.pasj.jp/web_publish/lam1993/22p-P42.pdf",
+  "what": "KEK-ATF damping ring, combined-function bending magnet (bending radius), 1993",
+  "http": "404",
+  "date": "2026-12-30T05:52:04",
+  "bytes": 196,
+  "error": "HTTP 404"
+ },
+ "atf_magnet_linac94": {
+  "url": "https://accelconf.web.cern.ch/l94/papers/MO-15.pdf",
+  "what": "Egawa et al., R&D status of the magnet system for the ATF damping ring, LINAC 1994 (bending radius)",
+  "http": "200",
+  "date": "2026-12-30T05:52:23",
+  "bytes": 2128875,
+  "file": "literature/pdf/atf_magnet_linac94/paper.pdf",
+  "sha256": "1fb9b64a8d3c3ca3aa896add73500b2fad7a0f608d298e8df6ad51fe2b7f6be4"
+ },
+ "surf_pac1989": {
+  "url": "https://epaper.kek.jp/p89/PDF/PAC1989_0461.PDF",
+  "what": "Hughey, SURF II, PAC 1989 (orbit radius, energy)",
+  "http": "200",
+  "date": "2026-12-30T05:52:24",
+  "bytes": 339538,
+  "file": "literature/pdf/surf_pac1989/paper.pdf",
+  "sha256": "5b520b1f6a2177a2c74a30d8aa2efac830251ec402267c5f1e82ddcdca66bf86"
+ },
+ "rhic_pac97": {
+  "url": "https://epaper.kek.jp/pac97/papers/pdf/2B003.PDF",
+  "what": "RHIC parameters, PAC 1997 (dipole bending radius)",
+  "http": "200",
+  "date": "2026-12-30T05:52:27",
+  "bytes": 126950,
+  "file": "literature/pdf/rhic_pac97/paper.pdf",
+  "sha256": "521debc9a6afc3ccdfab692e2e8bc3e4de179b193e24343ea3272b50160014b9"
+ },
+ "wisrd_ross2002": {
+  "url": "https://ICFA-NANOBEAM.web.cern.ch/slides/ross_WISRD.pdf",
+  "what": "Ross, slides 2002: energy spectrometer at SLC, beam-beam energy loss",
+  "http": "200",
+  "date": "2026-12-30T06:02:02",
+  "bytes": 17537,
+  "error": "not a PDF: b'<!DOCTYPE html>\\n<html lang=\"en\" class=\"login-pf\">\\n\\n<head>\\n  '"
+ },
+ "dt_params2023": {
+  "url": "https://arxiv.org/pdf/2305.09522",
+  "what": "All-atom molecular dynamics of channeling; table of the Doyle-Turner coefficients for C, Si, Ge (used for the crystal potentials)",
+  "http": "200",
+  "date": "2026-12-30T06:02:02",
+  "bytes": 2297821,
+  "file": "literature/pdf/dt_params2023/paper.pdf",
+  "sha256": "ef69d40e04bd8a17362a53fde1ff1dbec04007f36b3ee8006bd28123f944f7eb"
+ },
+ "radcor_review2023": {
+  "url": "https://arxiv.org/pdf/2306.14578",
+  "what": "Afanasev et al., Radiative corrections: from medium to high energy experiments (review)",
+  "http": "200",
+  "date": "2026-12-30T06:02:05",
+  "bytes": 2189977,
+  "file": "literature/pdf/radcor_review2023/paper.pdf",
+  "sha256": "b4702846af542900599396ec376e0ef685d88f94e396b5884c813580db38bab4"
+ },
+ "sld_highlights2001": {
+  "url": "https://arxiv.org/pdf/hep-ph/0110168",
+  "what": "Highlights of the SLD physics program (beam energy, beamstrahlung)",
+  "http": "200",
+  "date": "2026-12-30T06:02:06",
+  "bytes": 964510,
+  "file": "literature/pdf/sld_highlights2001/paper.pdf",
+  "sha256": "cf1cd03ed41bd6a7f5b19e200633f7f801499c32b29b2be2fbd74062c67949bc"
+ },
+ "fcc_fsr2025": {
+  "url": "https://arxiv.org/pdf/2505.00274",
+  "what": "FCC Feasibility Study Report, volume 2: accelerators",
+  "http": "200",
+  "date": "2026-12-30T06:03:08",
+  "bytes": 199229440,
+  "error": "curl: (28) Operation timed out after 60000 milliseconds with 199229440 out of 218539678 bytes received"
+ },
+ "pulsar_limit2023": {
+  "url": "https://arxiv.org/pdf/2306.11482",
+  "what": "Pulsar magnetospheres in the radiation reaction limit",
+  "http": "200",
+  "date": "2026-12-30T06:03:10",
+  "bytes": 4336892,
+  "file": "literature/pdf/pulsar_limit2023/paper.pdf",
+  "sha256": "e3b0327cd4c2a6469a701262818d4475980190a94d169fa8189dafab41082996"
+ },
+ "pulsar_validity2022": {
+  "url": "https://arxiv.org/pdf/2207.00624",
+  "what": "Validity of the Landau-Lifshitz approximation in astrophysical fields",
+  "http": "200",
+  "date": "2026-12-30T06:03:14",
+  "bytes": 8897205,
+  "file": "literature/pdf/pulsar_validity2022/paper.pdf",
+  "sha256": "665545c8da5feecebb001217d65214c20d23f4904b6467a1fd4d3b9e8dad8a1a"
+ },
+ "pulsar_validity2022b": {
+  "url": "https://arxiv.org/pdf/2202.12712",
+  "what": "Landau-Lifshitz equation and radiation reaction limit in pulsar fields",
+  "http": "200",
+  "date": "2026-12-30T06:03:17",
+  "bytes": 4362052,
+  "file": "literature/pdf/pulsar_validity2022b/paper.pdf",
+  "sha256": "022ddc52a1f7038beef5bbce2d3fe2ddb661b0b0ed95ccdf71371a7d35dcbe8f"
+ },
+ "pulsar_review2024": {
+  "url": "https://arxiv.org/pdf/2403.06180",
+  "what": "The modelling of pulsar magnetosphere and radiation (review)",
+  "http": "200",
+  "date": "2026-12-30T06:03:20",
+  "bytes": 3571191,
+  "file": "literature/pdf/pulsar_review2024/paper.pdf",
+  "sha256": "55468c09f208cafa9c2115e04dee5627a5c28a411055c6171110fb583909da9d"
+ },
+ "pulsar_lightcurves2024": {
+  "url": "https://arxiv.org/pdf/2412.02307",
+  "what": "Synthetic pulsar light curves from global kinetic simulations",
+  "http": "200",
+  "date": "2026-12-30T06:03:25",
+  "bytes": 8931917,
+  "file": "literature/pdf/pulsar_lightcurves2024/paper.pdf",
+  "sha256": "bf7c00ff72748b27734fa1ba492153f0c0eadee85b8d70e1252bd418dfcae489"
+ },
+ "fcc_cdr_table": {
+  "url": "https://hep-fcc.github.io/FCCeePhysicsPerformance/General/parameters_CDR_table.pdf",
+  "what": "FCC-ee parameter table of the design report (182.5 GeV)",
+  "http": "404",
+  "date": "2026-12-30T06:04:30",
+  "bytes": 9379,
+  "error": "HTTP 404"
+ },
+ "delphi_isr1997": {
+  "url": "https://hal.in2p3.fr/in2p3-00001114/document",
+  "what": "DELPHI, muon pairs with a hard photon from the initial state, 1991-1994",
+  "http": "200",
+  "date": "2026-12-30T06:04:30",
+  "bytes": 479039,
+  "file": "literature/pdf/delphi_isr1997/paper.pdf",
+  "sha256": "f0028ceb45904650a85917da3345ec37c964a8f3671390e8a1c3eed2ed7f2d0f"
+ },
+ "fcc_oide2016": {
+  "url": "https://arxiv.org/pdf/1610.07170",
+  "what": "Oide et al., Design of beam optics for FCC-ee (energy, bending radius, loss per turn)",
+  "http": "200",
+  "date": "2026-12-30T06:04:31",
+  "bytes": 2883568,
+  "file": "literature/pdf/fcc_oide2016/paper.pdf",
+  "sha256": "3d07cad957c2ce0f5ad7b2b38e9b3ab64df811d058fe1ad46ada20826532ed2d"
+ },
+ "sands1970": {
+  "url": "https://digital.library.unt.edu/ark:/67531/metadc865991/m2/1/high_res_d/4064201.pdf",
+  "what": "Sands, The Physics of Electron Storage Rings, SLAC-121 (classical power, damping, 1970)",
+  "http": "200",
+  "date": "2026-12-30T06:04:32",
+  "bytes": 7031826,
+  "file": "literature/pdf/sands1970/paper.pdf",
+  "sha256": "b64c0de0c3c1a0a0aef62c1d27bb6a32e8a53afb7001d03405d19e92486703d0"
+ },
+ "lowemit2015": {
+  "url": "https://arxiv.org/pdf/1507.02213",
+  "what": "Low-emittance storage rings (lecture, formulas used in design)",
+  "http": "200",
+  "date": "2026-12-30T06:04:33",
+  "bytes": 1687193,
+  "file": "literature/pdf/lowemit2015/paper.pdf",
+  "sha256": "c6993910bf1133eee6e0d389c45651b1b7c7e15f3f7bce24c5a1c4fecbf6d746"
+ },
+ "si_channel2013": {
+  "url": "https://arxiv.org/pdf/1307.6777",
+  "what": "Simulations of electron channeling in bent silicon (thermal amplitude of silicon)",
+  "http": "200",
+  "date": "2026-12-30T06:05:18",
+  "bytes": 187396,
+  "file": "literature/pdf/si_channel2013/paper.pdf",
+  "sha256": "706208558eeb60a1989a8ba2cf3c959bc70378ee848aa69dbeb8c1d6b47b9843"
+ },
+ "babar_isr2023": {
+  "url": "https://arxiv.org/pdf/2308.05233",
+  "what": "BaBar, measurement of additional radiation in e+e- -> mu mu gamma and pi pi gamma (hard photons, test of generators)",
+  "http": "200",
+  "date": "2026-12-30T06:08:14",
+  "bytes": 921621,
+  "file": "literature/pdf/babar_isr2023/paper.pdf",
+  "sha256": "7a402bb22725e9536d31b70221eff3d4f6777bc441d094d718252e230ee5143c"
+ },
+ "mami_isr2017": {
+  "url": "https://arxiv.org/pdf/1612.06707",
+  "what": "Mihovilovic et al., initial-state radiation in electron-proton scattering at MAMI, radiative tail against calculation",
+  "http": "200",
+  "date": "2026-12-30T06:08:16",
+  "bytes": 581432,
+  "file": "literature/pdf/mami_isr2017/paper.pdf",
+  "sha256": "5c6fddec9f009bf42f635c9d2946c4d08edd601f32b9f601e1239e9a6da09a24"
+ },
+ "mami_isr2021": {
+  "url": "https://arxiv.org/pdf/1905.11182",
+  "what": "Mihovilovic et al., proton charge radius from initial-state radiation (follow-up)",
+  "http": "200",
+  "date": "2026-12-30T06:08:17",
+  "bytes": 440909,
+  "file": "literature/pdf/mami_isr2021/paper.pdf",
+  "sha256": "bb132d9891fff6ad5b9562e5508b363a798287cf6c554929958681ee5b9b7336"
+ },
+ "e320_abs2026": {
+  "url": "https://www.lasphys.com/workshops/abstracts/files/2026/2e/29/1a/31f08c0c5306af23a0b660dbce/abstract.pdf",
+  "what": "lead of phase 5: E-320 abstract 2026",
+  "http": "403",
+  "date": "2026-12-30T06:28:36",
+  "bytes": 1242,
+  "error": "HTTP 403"
+ },
+ "slc_loss_apac98": {
+  "url": "https://accelconf.web.cern.ch/a98/APAC98/5D036.PDF",
+  "what": "lead of phase 5: SLC, APAC 1998 5D036",
+  "http": "200",
+  "date": "2026-12-30T06:28:36",
+  "bytes": 166760,
+  "file": "literature/pdf/slc_loss_apac98/paper.pdf",
+  "sha256": "030b82af4eb139bfd3cd6dda3f6cd222514c9ae107ab5e1e3d23a6837abe8f72"
+ },
+ "slc_insp_16fefb": {
+  "url": "https://s3.cern.ch/inspire-prod-files-1/16fefb68fd83c4c512483e9eee2726ac",
+  "what": "lead of phase 5: INSPIRE copy, SLC beam-beam",
+  "http": "200",
+  "date": "2026-12-30T06:28:36",
+  "bytes": 2277936,
+  "file": "literature/pdf/slc_insp_16fefb/paper.pdf",
+  "sha256": "cca042b95989956d385cfcc74d5c05b967bf7a4cdf9fd99101f887e65405333d"
+ },
+ "slc_loss_1023260": {
+  "url": "https://www.osti.gov/servlets/purl/1023260",
+  "what": "lead of phase 5: SLC, energy loss during beam-beam deflection scans (OSTI 1023260)",
+  "http": "404",
+  "date": "2026-12-30T06:28:36",
+  "bytes": 266477,
+  "error": "HTTP 404"
+ },
+ "damping_epac92_0682": {
+  "url": "https://accelconf.web.cern.ch/e92/PDF/EPAC1992_0682.PDF",
+  "what": "lead of phase 5: EPAC 1992 0682",
+  "http": "200",
+  "date": "2026-12-30T06:28:37",
+  "bytes": 318919,
+  "file": "literature/pdf/damping_epac92_0682/paper.pdf",
+  "sha256": "294d762f38f040f63dadd8ea1748a5a4fe67c44442a536daef2e47487372d3a2"
+ },
+ "slc_loss_666070": {
+  "url": "https://www.osti.gov/servlets/purl/666070",
+  "what": "lead of phase 5: SLC beam-beam energy loss (OSTI 666070)",
+  "http": "200",
+  "date": "2026-12-30T06:28:38",
+  "bytes": 279260,
+  "file": "literature/pdf/slc_loss_666070/paper.pdf",
+  "sha256": "40aaac62f474907e73741ef600daf91e79612d94eb38746140bbc8f179532c8b"
+ },
+ "slc_pub5649": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5500/slac-pub-5649.pdf",
+  "what": "lead of phase 5: SLAC-PUB-5649",
+  "http": "200",
+  "date": "2026-12-30T06:28:39",
+  "bytes": 1520148,
+  "file": "literature/pdf/slc_pub5649/paper.pdf",
+  "sha256": "c6f5e4bff75be75807f1927c1ddc7c4e25a3133325a6b81784c1f3875c02174d"
+ },
+ "slc_1448000": {
+  "url": "https://www.osti.gov/servlets/purl/1448000",
+  "what": "lead of phase 5: OSTI 1448000",
+  "http": "200",
+  "date": "2026-12-30T06:28:41",
+  "bytes": 182569,
+  "file": "literature/pdf/slc_1448000/paper.pdf",
+  "sha256": "2af081b8881d1945e7c8f6aeb5bb922943a2b623aa9efe72f3ede9f4e77b54ae"
+ },
+ "slc_pub5581": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5500/slac-pub-5581.pdf",
+  "what": "lead of phase 5: SLAC-PUB-5581",
+  "http": "200",
+  "date": "2026-12-30T06:28:42",
+  "bytes": 596819,
+  "file": "literature/pdf/slc_pub5581/paper.pdf",
+  "sha256": "cdc047937581539dbc88c4ebc0777dc0948620b6dd66b616d6fdc4b25a5a0994"
+ },
+ "damping_srrc": {
+  "url": "https://www.osti.gov/servlets/purl/72993",
+  "what": "lead of phase 5: Damping rates of the SRRC storage ring",
+  "http": "200",
+  "date": "2026-12-30T06:28:43",
+  "bytes": 343650,
+  "file": "literature/pdf/damping_srrc/paper.pdf",
+  "sha256": "86c4febaf25c1f2ea2980967e399ad67343cf967ee23932338e2ceea36e1ca9f"
+ },
+ "slc_pub5111": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5000/slac-pub-5111.pdf",
+  "what": "lead of phase 5: SLAC-PUB-5111",
+  "http": "200",
+  "date": "2026-12-30T06:28:44",
+  "bytes": 528089,
+  "file": "literature/pdf/slc_pub5111/paper.pdf",
+  "sha256": "7283f744625039d3f9d40fb04eb53f92cb82a6346d0e0736477773bf1d3a395d"
+ },
+ "damping_slc_pub5789": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5750/slac-pub-5789.pdf",
+  "what": "lead of phase 5: SLAC-PUB-5789, SLC damping ring, damping times with the measured field",
+  "http": "200",
+  "date": "2026-12-30T06:28:47",
+  "bytes": 353982,
+  "file": "literature/pdf/damping_slc_pub5789/paper.pdf",
+  "sha256": "8401e0942ae4b9d028c781341727b1c994a89b86851d35bd39d751641b14dd7c"
+ },
+ "e320_epjp2026": {
+  "url": "https://www.osti.gov/pages/servlets/purl/3375021",
+  "what": "lead of phase 5: Eur. Phys. J. Plus 141, 568 (2026)",
+  "http": "200",
+  "date": "2026-12-30T06:28:47",
+  "bytes": 1550228,
+  "file": "literature/pdf/e320_epjp2026/paper.pdf",
+  "sha256": "e0dc6431a6dc58eb83ec692089c02f5ceb8f5acdca598f4075b7368a6e5b242f"
+ },
+ "review_ufn1995": {
+  "url": "https://ufn.ru/ufn95/ufn95_4/ufn954c.pdf",
+  "what": "Ternov 1995, Synchrotron radiation, Physics-Uspekhi 38, 409 (review)",
+  "http": "200",
+  "date": "2026-12-30T06:29:35",
+  "bytes": 773443,
+  "file": "literature/pdf/review_ufn1995/paper.pdf",
+  "sha256": "a20caa1aa2c62985b9f65d492c27e44254348510498661a3b16b3b6a33fbb0bf",
+  "note": "second attempt with a longer time limit"
+ },
+ "nist_xray_be": {
+  "url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z04.html",
+  "what": "NIST tables of X-ray mass attenuation coefficients (Hubbell and Seltzer), beryllium",
+  "http": "200",
+  "date": "2026-12-31T00:42:24",
+  "bytes": 8603,
+  "file": "literature/pdf/nist_xray_be/table.html",
+  "sha256": "5b04af760ce3f0a4678600c1a08159befcc8f4b818970beb63ba788755014f2f"
+ },
+ "nist_xray_al": {
+  "url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z13.html",
+  "what": "NIST tables of X-ray mass attenuation coefficients (Hubbell and Seltzer), aluminium",
+  "http": "200",
+  "date": "2026-12-31T00:42:25",
+  "bytes": 9144,
+  "file": "literature/pdf/nist_xray_al/table.html",
+  "sha256": "ad69bc2c3b5e167bb60d48b6d80f7bfa91ce23e1b76a8dfb12822eef7054f7d1"
+ }
+}

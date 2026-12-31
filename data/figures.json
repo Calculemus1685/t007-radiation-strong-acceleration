@@ -1,0 +1,564 @@
+{
+ "na63_2021_positrons": {
+  "kind": "spectra",
+  "source": "na63_verif2021, Fig. 2, p. 5 (PDF page 6); 50 GeV positrons, silicon (110), 6.2 mm, entry angle below 30 microrad",
+  "pdf": "literature/pdf/na63_verif2021/paper.pdf",
+  "page": 6,
+  "data": "bars",
+  "data_colour": [
+   0,
+   45,
+   74
+  ],
+  "curves": {
+   "LL": [
+    [
+     85,
+     33,
+     10
+    ],
+    null
+   ],
+   "no_reaction": [
+    [
+     93,
+     69,
+     13
+    ],
+    null
+   ]
+  },
+  "panels": [
+   {
+    "name": "6.2 mm",
+    "x": [
+     245.87,
+     0,
+     449.55,
+     50
+    ],
+    "y": [
+     173.29,
+     0,
+     83.83,
+     0.08
+    ],
+    "frame_top": 69.3,
+    "legend": [
+     361.89,
+     443.97,
+     74.88,
+     122.15
+    ],
+    "coherent_below_GeV": 15
+   }
+  ]
+ },
+ "na63_2021_electrons": {
+  "kind": "spectra",
+  "source": "na63_verif2021, Fig. 3, p. 6 (PDF page 7); 80 GeV electrons, diamond <100>, 1.5 mm, entry angle below 35 microrad",
+  "pdf": "literature/pdf/na63_verif2021/paper.pdf",
+  "page": 7,
+  "data": "bars",
+  "data_colour": [
+   0,
+   45,
+   74
+  ],
+  "curves": {
+   "LL": [
+    [
+     47,
+     67,
+     19
+    ],
+    null
+   ],
+   "no_reaction": [
+    [
+     93,
+     69,
+     13
+    ],
+    null
+   ],
+   "LL_with_G": [
+    [
+     85,
+     33,
+     10
+    ],
+    null
+   ],
+   "stochastic": [
+    [
+     30,
+     75,
+     93
+    ],
+    null
+   ]
+  },
+  "panels": [
+   {
+    "name": "1.5 mm",
+    "x": [
+     255.18,
+     0,
+     439.98,
+     80
+    ],
+    "y": [
+     180.39,
+     0,
+     72.56,
+     1.0
+    ],
+    "legend": [
+     350.39,
+     436.11,
+     76.43,
+     137.19
+    ]
+   }
+  ]
+ },
+ "na63_2019": {
+  "kind": "spectra",
+  "source": "na63_2019, Fig. 4, p. 4; 50 GeV positrons, silicon (110)",
+  "pdf": "literature/pdf/na63_2019/paper.pdf",
+  "page": 4,
+  "data": "bars",
+  "data_colour": [
+   0,
+   0,
+   0
+  ],
+  "curves": {
+   "stochastic_beyond_LCFA": [
+    [
+     0,
+     45,
+     74
+    ],
+    null
+   ],
+   "no_reaction": [
+    [
+     85,
+     33,
+     10
+    ],
+    null
+   ],
+   "stochastic_LCFA": [
+    [
+     93,
+     69,
+     13
+    ],
+    null
+   ]
+  },
+  "panels": [
+   {
+    "name": "6.2 mm, 100 microrad",
+    "x": [
+     42.49,
+     0,
+     240.56,
+     50
+    ],
+    "y": [
+     164.19,
+     0,
+     7.68,
+     0.1
+    ],
+    "legend": [
+     134.18,
+     233.98,
+     52.76,
+     119.11
+    ],
+    "coherent_below_GeV": 15
+   },
+   {
+    "name": "2.0 mm, 100 microrad",
+    "x": [
+     286.15,
+     0,
+     484.22,
+     50
+    ],
+    "y": [
+     164.19,
+     0,
+     7.68,
+     0.14
+    ],
+    "legend": [
+     377.84,
+     477.64,
+     52.76,
+     119.11
+    ],
+    "coherent_below_GeV": 15
+   },
+   {
+    "name": "6.2 mm, 85 microrad",
+    "x": [
+     42.49,
+     0,
+     240.56,
+     50
+    ],
+    "y": [
+     331.33,
+     0,
+     174.82,
+     0.08
+    ],
+    "legend": [
+     134.18,
+     233.98,
+     219.9,
+     286.25
+    ],
+    "coherent_below_GeV": 15
+   },
+   {
+    "name": "4.2 mm, 85 microrad",
+    "x": [
+     286.15,
+     0,
+     484.22,
+     50
+    ],
+    "y": [
+     331.33,
+     0,
+     174.82,
+     0.08
+    ],
+    "legend": [
+     377.84,
+     477.64,
+     219.9,
+     286.25
+    ],
+    "coherent_below_GeV": 15
+   }
+  ],
+  "own_frame": "placed on the page as a form with its own origin; used by code/second_reading.py"
+ },
+ "na63_2019_thin": {
+  "kind": "spectra",
+  "source": "na63_2019, Fig. 3, p. 3; 50 GeV positrons, silicon (110), 1.1 mm",
+  "pdf": "literature/pdf/na63_2019/paper.pdf",
+  "page": 3,
+  "data": "bars",
+  "data_colour": [
+   0,
+   0,
+   0
+  ],
+  "curves": {
+   "stochastic_beyond_LCFA": [
+    [
+     0,
+     45,
+     74
+    ],
+    null
+   ],
+   "no_reaction": [
+    [
+     85,
+     33,
+     10
+    ],
+    null
+   ],
+   "stochastic_LCFA": [
+    [
+     93,
+     69,
+     13
+    ],
+    null
+   ]
+  },
+  "panels": [
+   {
+    "name": "1.1 mm, 85 microrad",
+    "x": [
+     355.38,
+     0,
+     538.73,
+     50
+    ],
+    "y": [
+     214.96,
+     0,
+     66.52,
+     0.1
+    ],
+    "legend": [
+     433.5,
+     533,
+     106.5,
+     174
+    ],
+    "coherent_below_GeV": 15
+   }
+  ],
+  "own_frame": "placed on the page as a form with its own origin; used by code/second_reading.py",
+  "note": "51 of 55 points: those at 38.7, 41.4, 47.7 and 48.7 GeV lie at or below zero and are cut off by the axis.",
+  "page_half": "right"
+ },
+ "na63_2018": {
+  "kind": "spectra",
+  "source": "na63_2018, Fig. 3, p. 11; 178.2 GeV positrons, silicon <111>",
+  "pdf": "literature/pdf/na63_2018/paper.pdf",
+  "page": 11,
+  "data": "markers",
+  "marker_points": 13,
+  "curves": {
+   "stochastic": [
+    [
+     100,
+     0,
+     0
+    ],
+    null
+   ],
+   "no_reaction_quantum": [
+    [
+     0,
+     100,
+     0
+    ],
+    null
+   ],
+   "LL_with_G_classical_spectrum": [
+    [
+     0,
+     0,
+     100
+    ],
+    null
+   ],
+   "LL": [
+    [
+     100,
+     0,
+     100
+    ],
+    null
+   ]
+  },
+  "panels": [
+   {
+    "name": "3.8 mm",
+    "x": [
+     118.96,
+     0,
+     287.11,
+     150
+    ],
+    "y": [
+     257.34,
+     0,
+     163.61,
+     25
+    ]
+   },
+   {
+    "name": "10 mm",
+    "x": [
+     316.71,
+     0,
+     500.23,
+     150
+    ],
+    "y": [
+     257.34,
+     0,
+     163.61,
+     9
+    ]
+   }
+  ],
+  "curve_note": "LL_with_G_classical_spectrum is the SCRRM of the paper (supplement, pp. 11-12): path with the reduced force, but classical spectrum"
+ },
+ "na63_2012": {
+  "kind": "points",
+  "source": "na63_2012, Fig. 10, p. 10; electrons, germanium <110>, 0.2 mm",
+  "pdf": "literature/pdf/na63_2012/paper.pdf",
+  "page": 10,
+  "data_colour": [
+   0,
+   0,
+   0
+  ],
+  "panels": [
+   {
+    "name": "pair spectrometer",
+    "xname": "electron energy, GeV",
+    "yname": "radiated energy over that of the unaligned crystal, above 18 GeV (3 GeV at 10 and 20 GeV)",
+    "x": [
+     85.87,
+     0,
+     263.35,
+     160
+    ],
+    "y": [
+     468.48,
+     0,
+     321.45,
+     20
+    ],
+    "legend": [
+     213.23,
+     267.13,
+     415.22,
+     459.29
+    ],
+    "data_dashed": false,
+    "line_through_points": true,
+    "curves": {
+     "theory": [
+      [
+       100,
+       0,
+       0
+      ],
+      false
+     ]
+    }
+   },
+   {
+    "name": "lead glass",
+    "xname": "electron energy, GeV",
+    "yname": "radiated energy over that of the unaligned crystal, above 2 GeV",
+    "x": [
+     85.87,
+     0,
+     263.35,
+     160
+    ],
+    "y": [
+     468.48,
+     0,
+     321.45,
+     20
+    ],
+    "legend": [
+     213.23,
+     267.13,
+     415.22,
+     459.29
+    ],
+    "data_dashed": true,
+    "line_through_points": true,
+    "curves": {
+     "theory": [
+      [
+       100,
+       0,
+       0
+      ],
+      true
+     ]
+    }
+   }
+  ]
+ },
+ "tungsten_second_hand": {
+  "kind": "points",
+  "source": "baier_2006, Fig. 2(a), p. 10; data of Kirsebom et al. 2001 (closed), electrons, tungsten <111>, 0.2 mm",
+  "pdf": "literature/pdf/baier_2006/paper.pdf",
+  "page": 10,
+  "data_colour": [
+   0,
+   0,
+   0
+  ],
+  "panels": [
+   {
+    "name": "tungsten",
+    "xname": "electron energy, GeV",
+    "yname": "enhancement of the radiated energy",
+    "x": [
+     123.07,
+     50,
+     274.41,
+     300
+    ],
+    "y": [
+     329.16,
+     2,
+     78.16,
+     11
+    ],
+    "frame_top": 64.24,
+    "minlen": 640,
+    "curves": {
+     "theory": [
+      [
+       0,
+       0,
+       0
+      ],
+      false
+     ]
+    },
+    "frame_left": 98.84,
+    "curve_leaves_frame": true
+   }
+  ]
+ },
+ "tungsten_second_reading": {
+  "kind": "points",
+  "source": "beamstr_trust2009, Fig. 3, printed p. 6 (PDF p. 7); same data and theory as tungsten_second_hand, drawn independently",
+  "pdf": "literature/pdf/beamstr_trust2009/paper.pdf",
+  "page": 7,
+  "data_colour": [
+   0,
+   0,
+   0
+  ],
+  "panels": [
+   {
+    "name": "tungsten",
+    "xname": "electron energy, GeV",
+    "yname": "enhancement of the radiated energy",
+    "x": [
+     175.15,
+     0,
+     436.75,
+     250
+    ],
+    "y": [
+     275.27,
+     0,
+     145.37,
+     10
+    ],
+    "minlen": 20,
+    "curve_leaves_frame": true,
+    "curves": {
+     "theory": [
+      [
+       100,
+       0,
+       0
+      ],
+      false
+     ]
+    }
+   }
+  ]
+ }
+}

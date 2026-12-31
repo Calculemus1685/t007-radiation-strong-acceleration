@@ -1,0 +1,55 @@
+{
+ "what": "Ranges in which the approximations are used. chi is printed in the source or computed by code/published_predictions.py from the conditions given here.",
+ "beam_beam": {
+  "formula": "quantum: factor G and photon-by-photon codes (GUINEA-PIG, CAIN); barklow2023, section 6",
+  "note": "mean chi of the bunch from (5/6) N r_e^2 gamma/(alpha sigma_z (sigma_x+sigma_y)), no pinch",
+  "designs": [
+   {"name": "LEP2", "built": true, "E_GeV": 104.5, "N": 58e10, "sx": 270e-6, "sy": 3.5e-6, "sz": 16e-3, "printed": 0.25e-4, "source": "cepc_beamstr, Table 1"},
+   {"name": "CEPC 240", "E_GeV": 120, "N": 37.1e10, "sx": 73.7e-6, "sy": 0.16e-6, "sz": 2.26e-3, "printed": 4.7e-4, "source": "cepc_beamstr, Table 1"},
+   {"name": "ILC 250", "E_GeV": 125, "N": 2e10, "sx": 729e-9, "sy": 7.7e-9, "sz": 300e-6, "printed": 0.02, "source": "cepc_beamstr, Table 1"},
+   {"name": "ILC 500", "E_GeV": 250, "N": 2e10, "sx": 474e-9, "sy": 5.9e-9, "sz": 300e-6, "printed": 0.062, "source": "cepc_beamstr, Table 1"},
+   {"name": "ILC 1000", "printed": 0.27, "printed_max": 0.94, "source": "ilc_clic_beambeam, Table 1 (mean and maximum)"},
+   {"name": "CLIC 3000", "printed": 3.34, "printed_max": 10.9, "source": "ilc_clic_beambeam, Table 1 (mean and maximum)"},
+   {"name": "plasma, flat, 1 TeV", "E_GeV": 500, "N": 5e9, "sx": 58.07e-9, "sy": 1.43e-9, "sz": 5e-6, "printed": 15, "source": "barklow2023, Table 1"},
+   {"name": "plasma, flat, 3 TeV", "E_GeV": 1500, "N": 5e9, "sx": 33.53e-9, "sy": 0.83e-9, "sz": 5e-6, "printed": 78, "source": "barklow2023, Table 1"},
+   {"name": "plasma, flat, 15 TeV", "E_GeV": 7500, "N": 5e9, "sx": 15e-9, "sy": 0.4e-9, "sz": 5e-6, "printed": 867, "source": "barklow2023, Table 1"},
+   {"name": "plasma, round, 15 TeV", "E_GeV": 7500, "N": 5e9, "sx": 1.01e-9, "sy": 1.01e-9, "sz": 5e-6, "printed": 6590, "source": "barklow2023, Table 1"},
+   {"name": "structure, flat, 1 TeV", "E_GeV": 500, "N": 3.13e9, "sx": 58.07e-9, "sy": 1.43e-9, "sz": 40e-6, "printed": 1, "source": "barklow2023, Table 1"},
+   {"name": "structure, flat, 3 TeV", "E_GeV": 1500, "N": 3.13e9, "sx": 33.53e-9, "sy": 0.83e-9, "sz": 40e-6, "printed": 6, "source": "barklow2023, Table 1 (added in phase 4)"},
+   {"name": "structure, round, 15 TeV", "E_GeV": 7500, "N": 3.13e9, "sx": 1.01e-9, "sy": 1.01e-9, "sz": 40e-6, "printed": 515, "source": "barklow2023, Table 1 (added in phase 4)"},
+   {"name": "laser plasma, flat, 1 TeV", "E_GeV": 500, "N": 1.2e9, "sx": 50.55e-9, "sy": 1.01e-9, "sz": 8.4e-6, "printed": 2, "source": "barklow2023, Table 1 (added in phase 4)"},
+   {"name": "laser plasma, flat, 3 TeV", "E_GeV": 1500, "N": 1.2e9, "sx": 9.77e-9, "sy": 0.49e-9, "sz": 8.4e-6, "printed": 37, "source": "barklow2023, Table 1 (added in phase 4)"},
+   {"name": "laser plasma, round, 15 TeV", "E_GeV": 7500, "N": 7.5e9, "sx": 1.01e-9, "sy": 1.01e-9, "sz": 2.2e-6, "printed": 22466, "source": "barklow2023, Table 1"}
+  ],
+  "fccee_photon": {"E_GeV": 182.5, "mean_photon_MeV": 62, "source": "fccee_beamstr, Table IV (v530, top-quark energy); chi = mean photon energy / (8/(15 sqrt 3) x 1.5 E)"}
+ },
+ "rings": {
+  "formula": "classical power, gamma^4/rho; sands1970; lowemit2015, eqs. 32 to 36",
+  "designs": [
+   {"name": "FCC-ee 45.6", "E_GeV": 45.6, "rho_m": 11190, "loss_GeV": 0.0346, "source": "fcc_oide2016, Table I"},
+   {"name": "FCC-ee 175", "E_GeV": 175, "rho_m": 11190, "loss_GeV": 7.47, "source": "fcc_oide2016, Table I"}
+  ],
+  "from_table": ["surf2_tungsten", "als_heat_1.5GeV", "alba_loss_2018", "lep_loss_scale", "bessy2_light", "mls_light", "iota_damping_vertical", "sps_protons_270_minus_120", "hera_p_loss"]
+ },
+ "pulsars": {
+  "formula": "classical power and Landau-Lifshitz force: pulsar_cerutti2016 eq. 6 (field scaled down), pulsar_petri2019, pulsar_validity2022 and pulsar_limit2023 (unscaled fields)",
+  "limit": {
+   "what": "particle at the speed where radiation balances the electric field: chi = sqrt(3 E/(2 alpha E_c)), pulsar_petri2019 eqs. 22 and 25 without its factor 3/2; field E = B R/r_L at the surface, eq. 27",
+   "R_m": 12000, "R_source": "pulsar_petri2019, eq. 17b",
+   "stars": [{"name": "millisecond pulsar", "P_s": 0.005, "B_T": 1e5}, {"name": "young pulsar", "P_s": 1, "B_T": 1e8}, {"name": "magnetar", "P_s": 10, "B_T": 1e10}],
+   "stars_source": "pulsar_validity2022, section on neutron star environments and Table 1"
+  },
+  "polar_cap": {"gamma": 2.3e7, "rho_m": 8.8e4, "source": "pulsar_timokhin2015, section 8 (Crab-like: primary energy 2.3e7, radius of curvature 8.8e6 cm); classical curvature formula, eq. 21"},
+  "cascade_pairs": {"chi": 0.142857, "source": "pulsar_timokhin2015: photons absorbed at chi_a = 1/7; a pair particle with half the photon energy has the same chi; classical characteristic energy eq. 14, quantum rate (Sokolov and Ternov) in the numerical part"}
+ },
+ "scattering": {
+  "chi": null,
+  "why": "sum over photon emission between incoming and outgoing momenta, order by order in alpha (radcor_review2023, section 2.1): no outer field, no path, no formation in a constant field",
+  "own_test": [
+   {"what": "electron-proton scattering, radiative tail to 200 MeV below the elastic line", "result": "electromagnetic processes 'understood to a few parts per thousand'; the overall height was set to 1 by the mean ratio", "source": "mami_isr2017, p. 4 and 5"},
+   {"what": "second hard photon at small angle, measured over the generator Phokhara (muons)", "value": 0.763, "error": 0.019, "source": "babar_isr2023, summary"},
+   {"what": "the same, large angle", "value": 0.96, "error": 0.03, "source": "babar_isr2023, summary"},
+   {"what": "sum of additional photons, measured over the generator AfkQed (muons)", "value": 1.061, "error": 0.015, "source": "babar_isr2023, summary"}
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "what": "SLC damping ring at 1.153 GeV calculated with two shapes of the magnet field",
+ "source": "damping_epac92_0682, Table 1, p. 1 of the PDF, read on the page image",
+ "E_GeV": 1.153,
+ "hard_edge": {
+  "loss_keV": 79.7,
+  "tau_x_ms": 3.4,
+  "tau_y_ms": 3.4
+ },
+ "soft_edge": {
+  "loss_keV": 69.7,
+  "tau_x_ms": 3.84,
+  "tau_y_ms": 3.88
+ },
+ "remark": "authors, p. 3: the remaining difference of about 10% 'may be attributed to a systematic orbit offset due to a misalignments of the magnet support girders'"
+}

@@ -1,0 +1,36 @@
+{
+ "what": "Inputs of code/crystal_loss.py. Every number from an open source; the published losses are only compared, never used.",
+ "doyle_turner": {
+  "source": "dt_params2023 (arXiv:2305.09522), Table A1; a in angstrom, b in angstrom^2",
+  "C": {"Z": 6, "a": [0.7307, 1.1951, 0.4563, 0.1247], "b": [36.9951, 11.2966, 2.8139, 0.3456]},
+  "Si": {"Z": 14, "a": [2.1293, 2.5333, 0.8349, 0.3216], "b": [57.7748, 16.4756, 2.8796, 0.3860]}
+ },
+ "crystals": {
+  "C": {"lattice_A": 3.57, "u1_A": 0.04, "source": "na63_proposal2015, section 4"},
+  "Si": {"plane_spacing_A": 1.92, "u1_A": 0.075, "source": "spacing: dt_params2023, caption of Table C; thermal amplitude: si_channel2013"}
+ },
+ "published": {
+  "source": "na63_2020 (arXiv:2008.10411), Table II, p. 9; positrons: loss with the pure Landau-Lifshitz force; electrons: with the factor G",
+  "columns": ["crystal", "thickness_mm", "E_GeV", "cut", "chi_mean", "chi_rms", "loss_eq4_percent", "loss_percent"],
+  "rows": [
+   ["C", 1.0, 40, "none", 0.0305, 0.050, 40, 26], ["C", 1.0, 40, "2-4 psi1", 0.0293, 0.048, 37, 24], ["C", 1.0, 40, "below psi1", 0.0337, 0.054, 47, 20],
+   ["C", 1.0, 80, "none", 0.0563, 0.091, 68, 34], ["C", 1.0, 80, "2-4 psi1", 0.0551, 0.090, 66, 33], ["C", 1.0, 80, "below psi1", 0.0640, 0.101, 83, 42],
+   ["C", 1.5, 40, "none", 0.0282, 0.046, 52, 34], ["C", 1.5, 40, "2-4 psi1", 0.0277, 0.046, 50, 33], ["C", 1.5, 40, "below psi1", 0.0311, 0.050, 61, 41],
+   ["C", 1.5, 80, "none", 0.0511, 0.084, 86, 45], ["C", 1.5, 80, "2-4 psi1", 0.0505, 0.084, 85, 44], ["C", 1.5, 80, "below psi1", 0.0576, 0.093, 104, 54],
+   ["Si", 1.1, 50, "none", 0.0155, 0.021, 5, 6], ["Si", 1.1, 50, "below 30 microrad", 0.0140, 0.017, 4, 5],
+   ["Si", 2.0, 50, "none", 0.0155, 0.020, 9, 12], ["Si", 2.0, 50, "below 30 microrad", 0.0130, 0.017, 7, 9],
+   ["Si", 4.2, 50, "none", 0.0143, 0.017, 17, 21], ["Si", 4.2, 50, "below 30 microrad", 0.0124, 0.014, 13, 16],
+   ["Si", 6.2, 50, "none", 0.0139, 0.017, 24, 30], ["Si", 6.2, 50, "below 30 microrad", 0.0116, 0.014, 17, 20]
+  ]
+ },
+ "psi1_microrad": {"40": 50, "80": 35, "source": "na63_2020, Table I"},
+ "beam_rms_microrad": {"C 40": [192, 89], "C 80": [129, 75], "Si 1.1": 100, "Si 2.0": 100, "Si 4.2": 85, "Si 6.2": 85,
+  "source": "na63_2020, captions of Figs. 4 and 6; the caption speaks of two and three figures, there are four thicknesses: 100 taken for the two thin ones"},
+ "axial": {
+  "source": "tungsten <111>, 293 K: baier_2006 (hep-ph/0607235), Table 1, eq. 5 and Fig. 2a; germanium <110>, 280 K: na63_2012 (arXiv:1206.6577), section II, eqs. 3 to 5, crystal 0.2 mm = 0.87% of a radiation length (Fig. 4), thresholds on p. 7",
+  "notes": "incoherent: ordinary bremsstrahlung left in the aligned crystal, as a share of the unaligned one; tungsten 0.2 between 0.33 at 35 GeV and 0.10 at 243 GeV, computed from eq. 31 of baier_2006; germanium 0, NA63 give the field part only. X0 of tungsten: Bethe-Maximon length computed from eq. 9 of baier_2006",
+  "w": {"figure": "tungsten_second_hand", "panel": "tungsten", "eps_s_GeV": 34.8, "x0": 39.7, "eta": 0.115, "thickness_mm": 0.2, "X0_mm": 3.519, "incoherent": 0.2, "printed_includes_loss": true, "E_GeV": [35, 70, 110, 149, 243], "threshold_GeV": [0, 0, 0, 0, 0]},
+  "ge_pairs": {"figure": "na63_2012", "panel": "pair spectrometer", "V0_eV": 110, "a_s_A": 0.337, "x0": 15.8, "eta": 0.115, "thickness_mm": 0.2, "X0_mm": 22.99, "incoherent": 0, "printed_includes_loss": false, "E_GeV": [10, 20, 50, 100, 120, 150], "threshold_GeV": [3, 3, 18, 18, 18, 18]},
+  "ge_glass": {"figure": "na63_2012", "panel": "lead glass", "V0_eV": 110, "a_s_A": 0.337, "x0": 15.8, "eta": 0.115, "thickness_mm": 0.2, "X0_mm": 22.99, "incoherent": 0, "printed_includes_loss": false, "E_GeV": [10, 20, 50, 100, 120, 150], "threshold_GeV": [2, 2, 2, 2, 2, 2]}
+ }
+}

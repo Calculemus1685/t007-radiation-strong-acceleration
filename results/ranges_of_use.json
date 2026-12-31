@@ -1,0 +1,336 @@
+{
+ "ranges": [
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "LEP2",
+   "built": true,
+   "chi_printed": 2.5e-05,
+   "chi_max_printed": null,
+   "source": "cepc_beamstr, Table 1",
+   "chi_computed": 2.4578986408598785e-05
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "CEPC 240",
+   "built": false,
+   "chi_printed": 0.00047,
+   "chi_max_printed": null,
+   "source": "cepc_beamstr, Table 1",
+   "chi_computed": 0.0004732977195442198
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "ILC 250",
+   "built": false,
+   "chi_printed": 0.02,
+   "chi_max_printed": null,
+   "source": "cepc_beamstr, Table 1",
+   "chi_computed": 0.02007359154077123
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "ILC 500",
+   "built": false,
+   "chi_printed": 0.062,
+   "chi_max_printed": null,
+   "source": "cepc_beamstr, Table 1",
+   "chi_computed": 0.06163040170071336
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "ILC 1000",
+   "built": false,
+   "chi_printed": 0.27,
+   "chi_max_printed": 0.94,
+   "source": "ilc_clic_beambeam, Table 1 (mean and maximum)"
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "CLIC 3000",
+   "built": false,
+   "chi_printed": 3.34,
+   "chi_max_printed": 10.9,
+   "source": "ilc_clic_beambeam, Table 1 (mean and maximum)"
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "plasma, flat, 1 TeV",
+   "built": false,
+   "chi_printed": 15,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 14.912485601431424
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "plasma, flat, 3 TeV",
+   "built": false,
+   "chi_printed": 78,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 77.47027589800666
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "plasma, flat, 15 TeV",
+   "built": false,
+   "chi_printed": 867,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 864.2463246284123
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "plasma, round, 15 TeV",
+   "built": false,
+   "chi_printed": 6590,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 6588.808613503736
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "structure, flat, 1 TeV",
+   "built": false,
+   "chi_printed": 1,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 1.166901998312009
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "structure, flat, 3 TeV",
+   "built": false,
+   "chi_printed": 6,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1 (added in phase 4)",
+   "chi_computed": 6.0620490890190215
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "structure, round, 15 TeV",
+   "built": false,
+   "chi_printed": 515,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1 (added in phase 4)",
+   "chi_computed": 515.5742740066673
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "laser plasma, flat, 1 TeV",
+   "built": false,
+   "chi_printed": 2,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1 (added in phase 4)",
+   "chi_computed": 2.4584198528348935
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "laser plasma, flat, 3 TeV",
+   "built": false,
+   "chi_printed": 37,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1 (added in phase 4)",
+   "chi_computed": 37.063195208236
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "laser plasma, round, 15 TeV",
+   "built": false,
+   "chi_printed": 22466,
+   "chi_max_printed": null,
+   "source": "barklow2023, Table 1",
+   "chi_computed": 22461.84754603546
+  },
+  {
+   "use": "colliding beams",
+   "formula": "quantum",
+   "name": "FCC-ee 365",
+   "built": false,
+   "source": "fccee_beamstr, Table IV (v530, top-quark energy); chi = mean photon energy / (8/(15 sqrt 3) x 1.5 E)",
+   "chi_computed": 0.0007355284251319888
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "FCC-ee 45.6",
+   "built": false,
+   "source": "fcc_oide2016, Table I",
+   "chi_computed": 2.748058945588877e-07,
+   "loss_computed_GeV": 0.034181385286775036,
+   "loss_printed_GeV": 0.0346
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "FCC-ee 175",
+   "built": false,
+   "source": "fcc_oide2016, Table I",
+   "chi_computed": 4.047365786042789e-06,
+   "loss_computed_GeV": 7.414510485787977,
+   "loss_printed_GeV": 7.47
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "SURF II, NIST",
+   "built": true,
+   "source": "nist_jres1998",
+   "chi_computed": 1.5878886270369958e-07
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "Advanced Light Source, Berkeley (calorimeter)",
+   "built": true,
+   "source": "calorimetry_osti876323",
+   "chi_computed": 6.79502793814487e-07
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "ALBA, Barcelona",
+   "built": true,
+   "source": "loss_alba_ibic2018",
+   "chi_computed": 1.8649201660076494e-06
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "LEP 2, CERN",
+   "built": true,
+   "source": "lep2_energy",
+   "chi_computed": 3.5476168672009776e-06
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "BESSY II, Berlin",
+   "built": true,
+   "source": "bessy2_epac2004",
+   "chi_computed": 9.900065316440088e-07
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "Metrology Light Source, Berlin",
+   "built": true,
+   "source": "mls_insp",
+   "chi_computed": 3.4581322126828073e-07
+  },
+  {
+   "use": "storage rings",
+   "formula": "classical",
+   "name": "IOTA, Fermilab, single electron",
+   "built": true,
+   "source": "iota_track2020",
+   "chi_computed": 1.6690839570674256e-08
+  },
+  {
+   "use": "proton rings",
+   "formula": "classical",
+   "name": "SPS, CERN",
+   "built": true,
+   "source": "sps_ions_pac97",
+   "chi_computed": 2.3498492853515984e-14
+  },
+  {
+   "use": "proton rings",
+   "formula": "classical",
+   "name": "HERA-p, DESY",
+   "built": true,
+   "source": "hera_energyloss2002",
+   "chi_computed": 1.979815373668943e-14
+  },
+  {
+   "use": "pulsars",
+   "formula": "classical",
+   "name": "millisecond pulsar, radiation balances the surface field",
+   "built": true,
+   "chi_computed": 0.015304944065322689,
+   "source": "pulsar_petri2019 eqs. 25, 27; pulsar_validity2022 Table 1",
+   "G_there": 0.9186570552723464
+  },
+  {
+   "use": "pulsars",
+   "formula": "classical",
+   "name": "young pulsar, radiation balances the surface field",
+   "built": true,
+   "chi_computed": 0.03422289532189352,
+   "source": "pulsar_petri2019 eqs. 25, 27; pulsar_validity2022 Table 1",
+   "G_there": 0.8385873310609362
+  },
+  {
+   "use": "pulsars",
+   "formula": "classical",
+   "name": "magnetar, radiation balances the surface field",
+   "built": true,
+   "chi_computed": 0.10822229734270482,
+   "source": "pulsar_petri2019 eqs. 25, 27; pulsar_validity2022 Table 1",
+   "G_there": 0.6382761161917268
+  },
+  {
+   "use": "pulsars",
+   "formula": "classical",
+   "name": "polar cap, primary particles",
+   "built": true,
+   "chi_computed": 0.0023213437781050075,
+   "source": "pulsar_timokhin2015, section 8 (Crab-like: primary energy 2.3e7, radius of curvature 8.8e6 cm); classical curvature formula, eq. 21",
+   "G_there": 0.9864317110061129
+  },
+  {
+   "use": "pulsars",
+   "formula": "classical and quantum",
+   "name": "polar cap, pairs of the cascade",
+   "built": true,
+   "chi_computed": 0.142857,
+   "source": "pulsar_timokhin2015: photons absorbed at chi_a = 1/7; a pair particle with half the photon energy has the same chi; classical characteristic energy eq. 14, quantum rate (Sokolov and Ternov) in the numerical part",
+   "G_there": 0.5774333397006606
+  }
+ ],
+ "scattering": {
+  "chi": null,
+  "why": "sum over photon emission between incoming and outgoing momenta, order by order in alpha (radcor_review2023, section 2.1): no outer field, no path, no formation in a constant field",
+  "own_test": [
+   {
+    "what": "electron-proton scattering, radiative tail to 200 MeV below the elastic line",
+    "result": "electromagnetic processes 'understood to a few parts per thousand'; the overall height was set to 1 by the mean ratio",
+    "source": "mami_isr2017, p. 4 and 5"
+   },
+   {
+    "what": "second hard photon at small angle, measured over the generator Phokhara (muons)",
+    "value": 0.763,
+    "error": 0.019,
+    "source": "babar_isr2023, summary"
+   },
+   {
+    "what": "the same, large angle",
+    "value": 0.96,
+    "error": 0.03,
+    "source": "babar_isr2023, summary"
+   },
+   {
+    "what": "sum of additional photons, measured over the generator AfkQed (muons)",
+    "value": 1.061,
+    "error": 0.015,
+    "source": "babar_isr2023, summary"
+   }
+  ]
+ }
+}

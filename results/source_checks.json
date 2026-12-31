@@ -1,0 +1,296 @@
+[
+ {
+  "source": "loss_als_pac2001",
+  "what": "94 against 92 keV per turn",
+  "pattern": "about 94 keV",
+  "found": true
+ },
+ {
+  "source": "loss_als_pac2001",
+  "what": "94 against 92 keV per turn",
+  "pattern": "92 keV",
+  "found": true
+ },
+ {
+  "source": "damping_slc_pac95",
+  "what": "calculated damping times, SLC 1995",
+  "pattern": "3\\.52",
+  "found": true
+ },
+ {
+  "source": "damping_slc_pac95",
+  "what": "calculated damping times, SLC 1995",
+  "pattern": "3\\.56",
+  "found": true
+ },
+ {
+  "source": "damping_slc_pac95",
+  "what": "calculated damping times, SLC 1995",
+  "pattern": "1\\.79",
+  "found": true
+ },
+ {
+  "source": "damping_slc_pac95",
+  "what": "calculated damping times, SLC 1995",
+  "pattern": "standard deviation of the corresponding set",
+  "found": true
+ },
+ {
+  "source": "damping_slc_epac92",
+  "what": "damping times at seven tunes",
+  "pattern": "3\\.86f0\\.08",
+  "found": true
+ },
+ {
+  "source": "damping_slc_epac92",
+  "what": "damping times at seven tunes",
+  "pattern": "4\\.40f0\\.17",
+  "found": true
+ },
+ {
+  "source": "damping_slc_epac92",
+  "what": "damping times at seven tunes",
+  "pattern": "9\\.31f0\\.84",
+  "found": true
+ },
+ {
+  "source": "damping_slc_epac92",
+  "what": "damping times at seven tunes",
+  "pattern": "4\\.12f0\\.09",
+  "found": true
+ },
+ {
+  "source": "damping_slc_epac92",
+  "what": "damping times at seven tunes",
+  "pattern": "1 % change of particle momentum",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "31\\.1\\+/-0\\.59",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "17\\.2\\+/-0\\.43",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "22\\.2 ?\\+/-0\\.38",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "28\\.5 ms",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "21\\.1 ms",
+  "found": true
+ },
+ {
+  "source": "damping_atf2005",
+  "what": "ATF, measured and calculated",
+  "pattern": "in good agreement with the SAD",
+  "found": true
+ },
+ {
+  "source": "iota_track2020",
+  "what": "IOTA",
+  "pattern": "2\\.730\\(32\\)",
+  "found": true
+ },
+ {
+  "source": "iota_track2020",
+  "what": "IOTA",
+  "pattern": "1\\.28\\(6\\)",
+  "found": true
+ },
+ {
+  "source": "iota_track2020",
+  "what": "IOTA",
+  "pattern": "7\\.6% correction",
+  "found": true
+ },
+ {
+  "source": "iota_track2020",
+  "what": "IOTA",
+  "pattern": "97\\.90",
+  "found": true
+ },
+ {
+  "source": "sps_ions_pac97",
+  "what": "SPS protons and ions",
+  "pattern": "741\\.3",
+  "found": true
+ },
+ {
+  "source": "sps_ions_pac97",
+  "what": "SPS protons and ions",
+  "pattern": "287\\.8",
+  "found": true
+ },
+ {
+  "source": "sps_ions_pac97",
+  "what": "SPS protons and ions",
+  "pattern": "113\\.4",
+  "found": true
+ },
+ {
+  "source": "ilc_clic_beambeam",
+  "what": "chi of ILC 1 TeV and CLIC",
+  "pattern": "0\\.27 3\\.34",
+  "found": true
+ },
+ {
+  "source": "ilc_clic_beambeam",
+  "what": "chi of ILC 1 TeV and CLIC",
+  "pattern": "0\\.94 10\\.9",
+  "found": true
+ },
+ {
+  "source": "fcc_oide2016",
+  "what": "FCC-ee",
+  "pattern": "11\\.190",
+  "found": true
+ },
+ {
+  "source": "fcc_oide2016",
+  "what": "FCC-ee",
+  "pattern": "0\\.0346 7\\.47",
+  "found": true
+ },
+ {
+  "source": "barklow2023",
+  "what": "chi of ten advanced designs",
+  "pattern": "15 78 867 6590 1 6 515 2 37 22466",
+  "found": true
+ },
+ {
+  "source": "barklow2023",
+  "what": "chi of ten advanced designs",
+  "pattern": "58\\.07 33\\.53 15 1\\.01 58\\.07 33\\.53 1\\.01 50\\.55 9\\.77 1\\.01",
+  "found": true
+ },
+ {
+  "source": "cepc_beamstr",
+  "what": "chi of LEP2, CEPC, ILC",
+  "pattern": "0\\.25 4\\.7 200 620",
+  "found": true
+ },
+ {
+  "source": "mami_isr2017",
+  "what": "radiative tail",
+  "pattern": "few parts per thousand",
+  "found": true
+ },
+ {
+  "source": "babar_isr2023",
+  "what": "BaBar",
+  "pattern": "0\\.763 ?± ?0\\.019",
+  "found": true
+ },
+ {
+  "source": "babar_isr2023",
+  "what": "BaBar",
+  "pattern": "0\\.96 ?± ?0\\.03",
+  "found": true
+ },
+ {
+  "source": "babar_isr2023",
+  "what": "BaBar",
+  "pattern": "1\\.061 ± 0\\.015",
+  "found": true
+ },
+ {
+  "source": "baier_2006",
+  "what": "field of the tungsten crystal, Table 1",
+  "pattern": "W 293 413 39\\.7 0\\.108 0\\.115 7\\.43 0\\.76 34\\.8",
+  "found": true
+ },
+ {
+  "source": "na63_2012",
+  "what": "field of the germanium crystal, thresholds, classical shape",
+  "pattern": "V0 = 110 eV",
+  "found": true
+ },
+ {
+  "source": "na63_2012",
+  "what": "field of the germanium crystal, thresholds, classical shape",
+  "pattern": "0\\.337 ?Å, and x0 = 15\\.8",
+  "found": true
+ },
+ {
+  "source": "na63_2012",
+  "what": "field of the germanium crystal, thresholds, classical shape",
+  "pattern": "2 GeV for LG measurements and 18 GeV for PS",
+  "found": true
+ },
+ {
+  "source": "na63_2012",
+  "what": "field of the germanium crystal, thresholds, classical shape",
+  "pattern": "classical formula is clearly inadequate",
+  "found": true
+ },
+ {
+  "source": "na63_2020",
+  "what": "beams of the silicon experiment",
+  "pattern": "slightly tilted",
+  "found": true
+ },
+ {
+  "source": "na63_2020",
+  "what": "beams of the silicon experiment",
+  "pattern": "generally are larger",
+  "found": true
+ },
+ {
+  "source": "na63_2020",
+  "what": "beams of the silicon experiment",
+  "pattern": "3/4",
+  "found": true
+ },
+ {
+  "source": "na63_verif2021",
+  "what": "diamond, 80 GeV",
+  "pattern": "80 GeV electrons traversing a 1\\.5 mm thick diamond",
+  "found": true
+ },
+ {
+  "source": "damping_slc_pub3690",
+  "page": 1,
+  "what": "84.0 and 84.4 keV per turn; vertical damping 3.4 against 3.45 ms; 0.95 GeV: 6.7, 4.6 against 6.4, 7.1 ms",
+  "found": "read on the page image"
+ },
+ {
+  "source": "damping_slc_epac92",
+  "page": 2,
+  "what": "Tables 1 and 2, all values (phase 4)",
+  "found": "read on the page image"
+ },
+ {
+  "source": "damping_atf2005",
+  "page": 3,
+  "what": "Tables 2 and 3",
+  "found": "read on the page image"
+ },
+ {
+  "source": "calorimetry_osti876323",
+  "page": 69,
+  "what": "Appendix C",
+  "found": "read on the page image"
+ },
+ {
+  "source": "nist_jres1998",
+  "page": 11,
+  "what": "Table 2",
+  "found": "read on the page image"
+ }
+]

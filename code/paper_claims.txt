@@ -1,0 +1,334 @@
+# id | value as printed | expression (names: see check_numbers.py)
+# coordinates
+Ec_electron | 1.3233e18 | CO["critical_field_V_per_m"]["electron"]
+Bc_electron | 4.4140e9 | CO["critical_field_T"]["electron"]
+a_chi1_electron | 2.327e29 | CO["proper_acceleration_at_chi_1_m_per_s2"]["electron"]
+a_chi1_proton | 4.274e32 | CO["proper_acceleration_at_chi_1_m_per_s2"]["proton"]
+eta_rest_chi1 | 0.00486 | CO["eta_rest_at_chi_1"]
+G_0.001 | 0.994 | Gx(1e-3)
+G_0.01 | 0.945 | Gx(1e-2)
+G_0.1 | 0.655 | Gx(0.1)
+G_1 | 0.182 | Gx(1)
+G_10 | 0.0187 | Gx(10)
+chi_G99 | 0.0017 | CO["chi_where_G_equals"]["0.99"]
+chi_G90 | 0.0193 | CO["chi_where_G_equals"]["0.9"]
+chi_G50 | 0.20 | CO["chi_where_G_equals"]["0.5"]
+# the table
+entries | 106 | len(E)
+entries_main | 92 | len(MAIN)
+entries_second | 14 | len(E) - len(MAIN)
+closed | 13 | len(M["closed"])
+class_A | 44 | len(A)
+class_B | 28 | sum(e["class"] == "B" for e in MAIN)
+class_C | 11 | sum(e["class"] == "C" for e in MAIN)
+class_D | 9 | sum(e["class"] == "D" for e in MAIN)
+class_A_error | 38 | len(AE)
+class_A_groups | 5 | len({e["group"] for e in AE})
+A_chi_min | 1.6e-7 | CMP["reach"]["A"]["chi"][0]
+A_chi_max | 1.9e-6 | CMP["reach"]["A"]["chi"][1]
+A_gamma_max | 5830 | CMP["reach"]["A"]["gamma"][1]
+A_eta_max | 5.3e-5 | CMP["reach"]["A"]["eta_lab"][1]
+B_chi_min | 0.0116 | CMP["reach"]["B"]["chi"][0]
+B_chi_max | 4.86 | CMP["reach"]["B"]["chi"][1]
+# class A means
+energy_n | 7 | MA["energy"]["n"]
+energy_R | 0.999 | MA["energy"]["R"]
+energy_err | 0.010 | MA["energy"]["err"]
+energy3_R | 0.996 | DA["energy"]["three places, NIST tables"]["R"]
+energy3_err | 0.012 | DA["energy"]["three places, NIST tables"]["err"]
+energy3_biggs_R | 0.991 | DA["energy"]["three places, Biggs tables"]["R"]
+heat_biggs_15 | 0.961 | DA["energy"]["heat, Biggs tables"]["als_heat_1.5GeV"]
+surf_tungsten | 0.989 | V["surf2_tungsten"]["R"]
+hl_n | 10 | MA["motion, horizontal and longitudinal, usual settings"]["n"]
+hl_R | 0.993 | MA["motion, horizontal and longitudinal, usual settings"]["R"]
+hl_err | 0.016 | MA["motion, horizontal and longitudinal, usual settings"]["err"]
+vert_n | 9 | DA["vertical"]["usual settings"]["n"]
+vert_R | 0.927 | DA["vertical"]["usual settings"]["R"]
+vert_err | 0.009 | DA["vertical"]["usual settings"]["err"]
+vert_err_scaled | 0.013 | DA["vertical"]["usual settings"]["err_scaled"]
+vert_all_n | 15 | DA["vertical"]["all"]["n"]
+vert_all_R | 0.951 | DA["vertical"]["all"]["R"]
+vert_all_err_scaled | 0.010 | DA["vertical"]["all"]["err_scaled"]
+vert_scan_R | 0.966 | DA["vertical"]["SLC 1992, seven tunes"]["R"]
+vert_scan_err_scaled | 0.013 | DA["vertical"]["SLC 1992, seven tunes"]["err_scaled"]
+vert_SLC_usual | 0.894 | DA["vertical"]["SLC, usual settings"]["R"]
+vert_SLC_usual_err | 0.020 | DA["vertical"]["SLC, usual settings"]["err_scaled"]
+vert_ATF | 0.939 | DA["vertical"]["ATF"]["R"]
+vert_ATF_err | 0.016 | DA["vertical"]["ATF"]["err_scaled"]
+common_2s_SLC_pct | 4.9 | 100*DA["vertical"]["SLC, usual settings"]["common_error_for_2_sigma"]
+common_2s_ATF_pct | 2.6 | 100*DA["vertical"]["ATF"]["common_error_for_2_sigma"]
+slc_pv_R | 0.854 | V["slc_damping_1995_pv"]["R"]
+slc_pv_sigma | 4.4 | ROW["slc_damping_1995_pv"]["sigma"]
+atf_v_R | 0.916 | V["atf_damping_off_vertical_first_set"]["R"]
+atf_v_sigma | 4.4 | ROW["atf_damping_off_vertical_first_set"]["sigma"]
+beyond_limit | 8 | len(CMP["beyond_limit_absolute"])
+beyond_usual | 2 | len(DA["usual settings only"])
+beyond_1.5 | 4 | len(DA["limit"]["errors x 1.5, common error 0%"])
+beyond_1.5_usual | 0 | sum("_tune" not in i for i in DA["limit"]["errors x 1.5, common error 0%"])
+beyond_5pct_usual | 0 | sum("_tune" not in i for i in DA["limit"]["errors x 1, common error 5%"])
+beyond_3pct_usual | 1 | sum("_tune" not in i for i in DA["limit"]["errors x 1, common error 3%"])
+scan_h_min | 3.74 | DA["tune scan"]["horizontal_ms"][0]
+scan_h_max | 9.31 | DA["tune scan"]["horizontal_ms"][1]
+scan_h_pred | 3.84 | DA["tune scan"]["horizontal_predicted_ms"]
+scan_v_min | 3.83 | DA["tune scan"]["vertical_ms"][0]
+scan_v_max | 4.40 | DA["tune scan"]["vertical_ms"][1]
+scan_v_pred | 3.88 | DA["tune scan"]["vertical_predicted_ms"]
+scan_h_beyond | 5 | DA["tune scan"]["horizontal_beyond_limit"]
+scan_v_beyond | 1 | DA["tune scan"]["vertical_beyond_limit"]
+sumxy_R | 0.958 | DA["sum of rates"]["x+y"]["R"]
+sumxy_err | 0.011 | DA["sum of rates"]["x+y"]["err_scaled"]
+sumxy_sigma | -3.9 | DA["sum of rates"]["x+y"]["sigma_scaled"]
+sumxy_energy_pct | 1.4 | DA["sum of rates"]["x+y"]["energy_error_that_does_it_percent"]
+sumxyz_R | 0.940 | DA["sum of rates"]["x+y+z"]["R"]
+sumxyz_err | 0.028 | DA["sum of rates"]["x+y+z"]["err_scaled"]
+slc_loss_measured | 84.0 | V["slc_loss_1985"]["value"]
+slc_loss_predicted | 84.4 | V["slc_loss_1985"]["prediction"]
+slc_loss_needed | 72 | DA["SLC loss per turn"]["loss_needed_for_measured_vertical_keV"]
+slc_tau_from_loss | 3.92 | DA["SLC loss per turn"]["tau_1.153_from_84.0"]
+wiggler_R | 1.05 | DA["damping added by the wigglers, ATF"]["vertical_first_set"]["R"]
+wiggler_err | 0.08 | DA["damping added by the wigglers, ATF"]["vertical_first_set"]["err"]
+expected_chance | 0.0003 | DA["chance"]["expected_among_usual"]
+lep_factor | 0.9970 | V["lep_loss_scale"]["R"]
+lep_err | 0.0005 | V["lep_loss_scale"]["R_error"]
+# class B
+diamond_1 | 0.597 | AP("c_el_2021_1.5mm", "1q")["R"]
+diamond_2 | 1.458 | AP("c_el_2021_1.5mm", "2q")["R"]
+diamond_3 | 0.984 | AP("c_el_2021_1.5mm", "3")["R"]
+diamond_4 | 0.951 | AP("c_el_2021_1.5mm", "4")["R"]
+diamond_loss | 49 | ROW["c_el_2021_1.5mm"]["approximations"]["measured_loss_percent"]
+diamond_own_1 | 248 | CRY("C", 1.5, 80, "below psi1", "none")
+diamond_own_2 | 71 | CRY("C", 1.5, 80, "below psi1", "LL")
+diamond_own_3 | 55 | CRY("C", 1.5, 80, "below psi1", "LLG")
+diamond_E2 | 0.70 | AP("c_el_2021_1.5mm", "2 computed")["R"]
+silicon_E2 | 0.76 | AP("si_pos_2021_6.2mm", "2 computed")["R"]
+silicon_loss | 17 | ROW["si_pos_2021_6.2mm"]["approximations"]["measured_loss_percent"]
+w149_R | 1.001 | AP("w_149GeV", "3")["R"]
+w149_err | 0.051 | AP("w_149GeV", "3")["err"]
+ge100_R | 1.04 | AP("ge_pairs_100GeV", "3")["R"]
+ge100_err | 0.11 | AP("ge_pairs_100GeV", "3")["err"]
+glass120_R | 0.642 | AP("ge_glass_120GeV", "3")["R"]
+si2019_min | 0.813 | min(AP(i, "4")["R"] for i in ROW if i.startswith("si_pos_2019"))
+si2019_max | 0.932 | max(AP(i, "4")["R"] for i in ROW if i.startswith("si_pos_2019"))
+need_glass120_pct | 17.7 | 100*R3["ge_glass_120GeV"]["common_error_needed_for_2_sigma"]
+need_si2019_pct | 9.2 | 100*max(R3[i]["common_error_needed_for_2_sigma"] for i in R3 if i.startswith("si_pos_2019"))
+reading_2019_pct | 1.3 | 100*max(abs(x - 1) for f in ("na63_2019", "na63_2019_thin") for x in READ(f, ("stochastic_beyond_LCFA", "no_reaction", "stochastic_LCFA")))
+reading_dia_pct | 1.9 | 100*max(abs(x - 1) for x in READ("na63_2021_electrons", ("no_reaction", "LL_with_G", "stochastic")))
+reading_LL_pct | 6.5 | 100*max(abs(x - 1) for f in ("na63_2021_electrons", "na63_2021_positrons") for x in READ(f, ("LL",)))
+slope_dia | 1.78 | VA["power_change_per_change_of_chi"]["0.058"]
+slope_w | 1.01 | VA["power_change_per_change_of_chi"]["2.98"]
+poder_2 | 0.57 | V["poder_2018_LL"]["R"]
+poder_3 | 0.80 | V["poder_2018_LL_with_G"]["R"]
+laser_LL_pct | 39.2 | 100*PP["laser"]["gamma_4000_LL"]["loss"]
+laser_G_pct | 27.7 | 100*PP["laser"]["gamma_4000_LL_with_G"]["loss"]
+# ranges of use
+fcc175_chi | 4.0e-6 | chi("FCC-ee 175")
+fcc45_chi | 2.7e-7 | chi("FCC-ee 45.6")
+fcc_over_top | 2.2 | VA["FCC-ee 175 GeV over highest absolute test"]["chi"]
+fcc_gamma_over_top | 59 | VA["FCC-ee 175 GeV over highest absolute test"]["gamma"]
+fcc_eta_over_top | 127 | VA["FCC-ee 175 GeV over highest absolute test"]["eta_lab"]
+clic_over_top | 1.8e6 | VA["FCC-ee 175 GeV over highest absolute test"]["chi, CLIC"]
+cepc_chi | 4.7e-4 | chi("CEPC 240")
+cepc_quantum_pct | 0.25 | 100*VA["quantum_correction_at"]["0.00047"]
+fcc_quantum_pct | 0.40 | 100*VA["quantum_correction_at"]["0.00074"]
+ilc500_chi | 0.062 | chi("ILC 500")
+clic_chi | 3.34 | chi("CLIC 3000")
+clic_chi_max | 10.9 | USE["CLIC 3000"]["chi_max_printed"]
+plasma_chi_max | 22466 | max(chi(n) for n in USE)
+designs_VI | 7 | sum(r["use"] == "colliding beams" and chi(r["name"]) >= 10 for r in RU["ranges"])
+designs_V | 4 | sum(r["use"] == "colliding beams" and 1 <= chi(r["name"]) < 10 for r in RU["ranges"])
+pulsar_ms | 0.015 | chi("millisecond pulsar, radiation balances the surface field")
+pulsar_magnetar | 0.108 | chi("magnetar, radiation balances the surface field")
+pulsar_G_ms | 0.92 | USE["millisecond pulsar, radiation balances the surface field"]["G_there"]
+pulsar_G_magnetar | 0.64 | USE["magnetar, radiation balances the surface field"]["G_there"]
+sps_chi | 2.3e-14 | chi("SPS, CERN")
+sps_R | 0.961 | V["sps_protons_270_minus_120"]["R"]
+sps_spread_pct | 7.1 | 100*VA["sps_error_from_two_pressures"]
+babar_small | 0.763 | SCAT[1]["value"]
+babar_large | 0.96 | SCAT[2]["value"]
+# variations
+fixed_cases | 10 | sum(c["kind"] == "fixed" for c in CASE.values())
+added_cases | 33 | sum(c["kind"] != "fixed" for c in CASE.values())
+O1_VI | 10 | STAB["colliding beams: VI"]["fixed"]
+O1_V_tested | 3 | STAB["colliding beams: V"]["tested in"]
+O1_III_tested | 4 | STAB["colliding beams: III"]["tested in"]
+O1_pulsar_tested | 4 | STAB["pulsars: III"]["tested in"]
+O1_1e4_tested | 0 | STAB["colliding beams: I 1e-4"]["tested in"]
+O1_base | 7 | len(VA["base"]["O1_met"])
+# added in phase 5
+a_max_absolute | 4.3e23 | max(e["a_m_per_s2"] for e in AE)
+q_at_A_max | 1.0e-5 | VA["quantum_correction_at"]["1.9e-06"]
+A_gamma_min | 587 | CMP["reach"]["A"]["gamma"][0]
+A_best_pct | 1.2 | 100*min(e["R_error"] for e in AE)
+motion_n | 31 | sum(e["quantity"] == "motion" for e in AE)
+tune_n | 12 | sum("_tune" in e["id"] for e in AE)
+usual_n | 26 | sum("_tune" not in e["id"] for e in AE)
+softedge_loss | 84.5 | FV["SLC ring, loss per turn at 1.21 GeV from the soft-edge model, keV"]
+softedge_less_pct | 13 | 100*(1 - FV["SLC ring, loss per turn, soft over hard edge"])
+area_data | 28.5 | DIA["data"]
+share_dia_pct | 58 | 100*FV["share of the energy of the table that the plotted curve holds"]["diamond"]
+share_si_pct | 31 | 100*FV["share of the energy of the table that the plotted curve holds"]["silicon"]
+dia_E3 | 0.89 | AP("c_el_2021_1.5mm", "3 computed")["R"]
+dia_stat_pct | 1.7 | 100*AP("c_el_2021_1.5mm", "3")["err"]
+si21_LL | 1.032 | AP("si_pos_2021_6.2mm", "2q")["R"]
+si21_LL_err | 0.020 | AP("si_pos_2021_6.2mm", "2q")["err"]
+si21_none | 0.751 | AP("si_pos_2021_6.2mm", "1q")["R"]
+w_min | 0.90 | min(AP(i, "3")["R"] for i in ROW if i.startswith("w_"))
+w_max | 1.07 | max(AP(i, "3")["R"] for i in ROW if i.startswith("w_"))
+ge50_min | 0.87 | min(AP(f"ge_pairs_{n}GeV", "3")["R"] for n in (50, 100, 120, 150))
+ge50_max | 1.19 | max(AP(f"ge_pairs_{n}GeV", "3")["R"] for n in (50, 100, 120, 150))
+glass_min | 0.64 | min(AP(f"ge_glass_{n}GeV", "3")["R"] for n in (50, 100, 120, 150))
+glass_max | 0.75 | max(AP(f"ge_glass_{n}GeV", "3")["R"] for n in (50, 100, 120, 150))
+stoch_vs_G_sigma | 1.9 | ROW["c_el_2021_1.5mm"]["separates_by_sigma"]["3|4"]
+crystal_cases | 20 | len(PUB)
+crystal_within_5 | 14 | sum(abs(q - 1) < .05 for q in PUB)
+crystal_within_15 | 19 | sum(abs(q - 1) < .15 for q in PUB)
+lep2_over_top | 1.9 | VA["FCC-ee 175 GeV over highest absolute test"]["chi, LEP 2"]
+fcc365_chi | 7.4e-4 | chi("FCC-ee 365")
+ilc1000_chi | 0.27 | chi("ILC 1000")
+young_chi | 0.034 | chi("young pulsar, radiation balances the surface field")
+polar_chi | 0.0023 | chi("polar cap, primary particles")
+polar_quantum_pct | 1.4 | 100*(1 - USE["polar cap, primary particles"]["G_there"])
+hera_chi | 2.0e-14 | chi("HERA-p, DESY")
+alba_R | 1.04 | V["alba_loss_2018"]["R"]
+alba_err | 0.10 | V["alba_loss_2018"]["R_error"]
+e144_R | 1.12 | V["e144_ir"]["R"]
+e144_err | 0.34 | V["e144_ir"]["R_error"]
+not_drawn | 2 | FV["crystal entries not drawn"]
+adv_designs | 10 | sum(r["name"].startswith(("plasma", "structure", "laser")) for r in RU["ranges"])
+expected_4.4 | 2 | sum(ROW[i]["sigma"] > 4.3 and "_tune" not in i for i in ROW if ROW[i].get("sigma") and V[i]["class"] == "A" and V[i]["table"] == "main")
+# added in the revision
+surf_R | 0.994 | DA["energy"]["SURF II"]["R"]
+surf_err | 0.013 | DA["energy"]["SURF II"]["err"]
+heat_R | 1.001 | DA["energy"]["heat, NIST tables"]
+total_R | 1.004 | DA["energy"]["total power, two places"]["R"]
+total_err | 0.029 | DA["energy"]["total power, two places"]["err"]
+total_biggs_R | 0.974 | DA["energy"]["total power, two places, Biggs tables"]["R"]
+weight_surf_pct | 82 | 100*DA["energy"]["weights of the three places"]["SURF II"]
+weight_heat_pct | 16 | 100*DA["energy"]["weights of the three places"]["heat"]
+weight_alba_pct | 1 | 100*DA["energy"]["weights of the three places"]["ALBA"]
+heat_chi | 1.1e-6 | max(e["chi"] for e in AE if e["group"] == "als_calorimetry")
+surf_chi | 1.6e-7 | V["surf2_tungsten"]["chi"]
+cl_of | 17 | S2["0%"]["classical"]["of"]
+cl_noloss | 14 | N3("0%", "classical, no loss")
+cl_loss | 13 | N3("0%", "classical")
+cl_noloss_15 | 13 | N3("15%", "classical, no loss")
+cl_loss_15 | 13 | N3("15%", "classical")
+cl_loss_30 | 0 | N3("30%", "classical")
+cl_noloss_30 | 4 | N3("30%", "classical, no loss")
+cl_mild | 11 | N3("0%", "classical, to E")
+cl_mild_15 | 6 | N3("15%", "classical, to E")
+cl_mild_noloss_15 | 13 | N3("15%", "classical, no loss, to E")
+cl_and_q | 4 | len(set(S2["0%"]["classical"]["beyond_3"]) & set(S2["0%"]["quantum"]["beyond_3"]))
+nl_of | 6 | S2["0%"]["quantum light, no loss"]["of"]
+nl_beyond | 6 | N3("0%", "quantum light, no loss")
+nl_15 | 0 | N3("15%", "quantum light, no loss")
+q_of | 23 | S2["0%"]["quantum"]["of"]
+q_beyond | 9 | N3("0%", "quantum")
+q_10 | 1 | N3("10%", "quantum")
+q_15 | 0 | N3("15%", "quantum")
+q_15_scaled | 1 | len(S2["15%"]["quantum"]["beyond_3, scaled"])
+q_printed | 9 | len(S2["0%"]["quantum, printed error only"])
+dia_sigma_printed | 2.9 | -R3["c_el_2021_1.5mm"]["sigma, printed error only"]["quantum"]
+dia_sigma | 2.0 | -R3["c_el_2021_1.5mm"]["sigma"]["quantum"]
+cl_loss_min | 0.22 | min(R3[i]["classical"]["R"] for i in S2["0%"]["classical"]["beyond_3"])
+cl_loss_max | 0.52 | max(R3[i]["classical"]["R"] for i in S2["0%"]["classical"]["beyond_3"])
+cl_chi_from | 0.32 | min(R3[i]["chi_power"] for i in S2["0%"]["classical"]["beyond_3"])
+chiP_max | 6.1 | max(r["chi_power"] for r in R3.values())
+chiP_dia | 0.21 | R3["c_el_2021_1.5mm"]["chi_power"]
+chiP_si | 0.026 | min(r["chi_power"] for r in R3.values())
+w_loss_min | 0.44 | TU["R_with_loss"][0]
+w_loss_max | 0.52 | TU["R_with_loss"][1]
+w_noloss_min | 0.025 | TU["R_no_loss"][0]
+w_noloss_max | 0.11 | TU["R_no_loss"][1]
+w_mild_min | 0.74 | TU["R_with_loss_to_E"][0]
+w_mild_max | 1.64 | TU["R_with_loss_to_E"][1]
+w_mild_chi2 | 75 | JO["tungsten"]["classical, to E"]["chi2_if_free"]
+w_limit | 17.6 | next(r["largest_possible"] for r in MT if r["id"] == "w_35GeV")
+w_own_pct | 1.5 | 100*(TU["own_over_printed"]["w_"][1] - 1)
+ge_own_min | 0.89 | TU["own_over_printed"]["ge_"][0]
+ge_own_max | 1.24 | TU["own_over_printed"]["ge_"][1]
+w_height_cl | 0.489 | JO["tungsten"]["classical"]["height_if_free"]
+w_height_cl_err | 0.016 | JO["tungsten"]["classical"]["height_error"]
+w_height_q | 1.007 | JO["tungsten"]["quantum"]["height_if_free"]
+w_height_q_err | 0.031 | JO["tungsten"]["quantum"]["height_error"]
+w_p15_cl | 0.014 | JO["tungsten"]["classical"]["15%"]["p"]
+w_p30_cl | 0.34 | JO["tungsten"]["classical"]["30%"]["p"]
+ge_height_cl | 0.29 | JO["germanium, pair spectrometer"]["classical"]["height_if_free"]
+ge_p15_cl | 1.4e-4 | JO["germanium, pair spectrometer"]["classical"]["15%"]["p"]
+old_factor_min | 1.7 | TU["old_rescaling_over_matched"][0]
+old_factor_max | 2.0 | TU["old_rescaling_over_matched"][1]
+si85_height | 0.820 | JO["silicon, 85 microrad beam"]["quantum"]["height_if_free"]
+si85_chi2 | 1.3 | JO["silicon, 85 microrad beam"]["quantum"]["chi2_if_free"]
+si85_nl_chi2 | 57 | JO["silicon, 85 microrad beam"]["quantum light, no loss"]["chi2_if_free"]
+si100_height | 0.913 | JO["silicon, 100 microrad beam"]["quantum"]["height_if_free"]
+si100_chi2 | 4.4 | JO["silicon, 100 microrad beam"]["quantum"]["chi2_if_free"]
+si100_nl_chi2 | 77 | JO["silicon, 100 microrad beam"]["quantum light, no loss"]["chi2_if_free"]
+si_thin_loss_pct | 5 | 100*SI["si_pos_2019_1.1mm_85microrad"]["loss_changes_prediction_by"]
+si_thick_loss_pct | 21 | 100*SI["si_pos_2019_6.2mm_85microrad"]["loss_changes_prediction_by"]
+si85_low | 0.813 | min(SI[i]["quantum"] for i in SI if "85micro" in i)
+si85_high | 0.831 | max(SI[i]["quantum"] for i in SI if "85micro" in i)
+si100_low | 0.891 | min(SI[i]["quantum"] for i in SI if "100micro" in i)
+si100_high | 0.932 | max(SI[i]["quantum"] for i in SI if "100micro" in i)
+pulsar_ms_pct | 8 | 100*(1 - USE["millisecond pulsar, radiation balances the surface field"]["G_there"])
+pulsar_young_pct | 16 | 100*(1 - USE["young pulsar, radiation balances the surface field"]["G_there"])
+pulsar_magnetar_pct | 36 | 100*(1 - USE["magnetar, radiation balances the surface field"]["G_there"])
+ge20_loss_R | 0.65 | R3["ge_glass_20GeV"]["classical"]["R"]
+fixed_min | 0.35 | TU["fixed_distance_over_printed"][0]
+fixed_max | 0.46 | TU["fixed_distance_over_printed"][1]
+gaps_above_I | 5 | sum(not x.split(": ")[1].startswith("I ") for x in VA["base"]["O1_met"])
+queries | 73 | sum(len(v) for v in SEARCH["web"].values())
+queries_arxiv | 8 | len(SEARCH["arXiv"])
+queries_inspire | 37 | len(SEARCH["INSPIRE"])
+sources_listed | 149 | sum(1 for _ in open(ROOT / "code" / "sources.csv")) - 1
+surf_err_pct | 1.3 | 100*DA["energy"]["SURF II"]["err"]
+w_factor_cl | 2.0 | 1/JO["tungsten"]["classical"]["height_if_free"]
+ge_factor_cl | 3.5 | 1/JO["germanium, pair spectrometer"]["classical"]["height_if_free"]
+ge_height_q | 0.92 | JO["germanium, pair spectrometer"]["quantum"]["height_if_free"]
+ge_height_q_err | 0.05 | JO["germanium, pair spectrometer"]["quantum"]["height_error"]
+ge_noloss_min | 9 | min(100*(1 - r["quantum"]/r["quantum, no loss"]) for r in MT if r["id"].startswith("ge_"))
+ge_noloss_max | 24 | max(100*(1 - r["quantum"]/r["quantum, no loss"]) for r in MT if r["id"].startswith("ge_"))
+glass_left | 2 | sum(abs(R3[r["id"]]["quantum"]["R"] - r["quantum"]/r["quantum, no loss"]) > 3*R3[r["id"]]["quantum"]["err"] for r in MT if r["id"].startswith("ge_glass"))
+# added in the second revision
+heat_share_max | 42 | 100*max(r["share_printed"] for r in HS["runs"])
+heat_share_15 | 19 | 100*max(r["share_printed"] for r in HS["runs"] if r["E_GeV"] == 1.522)
+heat_share_min | 2.4 | 100*HS["share_printed_thickest_filter"]
+heat_own_pct | 0.15 | 100*max(abs(r["own_over_printed"] - 1) for r in HS["runs"])
+heat_lo | 2.9 | HS["runs"][0]["photons_5_to_95_percent_of_heat_keV"][0]
+heat_hi | 13.6 | HS["runs"][0]["photons_5_to_95_percent_of_heat_keV"][1]
+heat_biggs | 0.969 | sum(DA["energy"]["heat, Biggs tables"].values())/3
+heat_field_min | 1.9 | min(r["percent_change_of_heat_for_1_percent_more"]["field"] for r in HS["runs"])
+heat_field_max | 4.3 | max(r["percent_change_of_heat_for_1_percent_more"]["field"] for r in HS["runs"])
+w2_heat_pct | 92 | 100*DA["energy"]["weights of the two places"]["heat"]
+chi_no_alba | 1.1e-6 | DA["energy"]["highest absolute chi without ALBA"]
+read_si_pct | 1.1 | 100*CB["reading_error"]["si_pos_2019"]
+read_dia_pct | 1.9 | 100*CB["reading_error"]["c_el"]
+read_w_pct | 0.5 | 100*CB["reading_error"]["w_"]
+ge_path_pct | 7 | 100*max(1 - r["chi_mean_power_weighted_along_path"]/r["chi_mean_power_weighted"] for r in MT if r["id"].startswith("ge_"))
+w_path_min | 16 | 100*min(1 - r["chi_mean_power_weighted_along_path"]/r["chi_mean_power_weighted"] for r in MT if r["id"].startswith("w_"))
+w_path_max | 20 | 100*max(1 - r["chi_mean_power_weighted_along_path"]/r["chi_mean_power_weighted"] for r in MT if r["id"].startswith("w_"))
+w243_path | 4.9 | next(r["chi_mean_power_weighted_along_path"] for r in MT if r["id"] == "w_243GeV")
+sh_no | 346 | SH["diamond"]["no_reaction"]["2 to 42 GeV"]["chi2, 0% per point added"]
+sh_ph | 20 | SH["diamond"]["stochastic"]["2 to 42 GeV"]["chi2, 0% per point added"]
+sh_G | 75 | SH["diamond"]["LL_with_G"]["2 to 42 GeV"]["chi2, 0% per point added"]
+sh_dof | 21 | SH["diamond"]["stochastic"]["2 to 42 GeV"]["dof"]
+sh_no5 | 203 | SH["diamond"]["no_reaction"]["2 to 42 GeV"]["chi2, 5% per point added"]
+sh_ph5 | 14 | SH["diamond"]["stochastic"]["2 to 42 GeV"]["chi2, 5% per point added"]
+sh_G5 | 43 | SH["diamond"]["LL_with_G"]["2 to 42 GeV"]["chi2, 5% per point added"]
+sh_no_all | 517 | SH["diamond"]["no_reaction"]["all points"]["chi2, 0% per point added"]
+sh_ph_all | 174 | SH["diamond"]["stochastic"]["all points"]["chi2, 0% per point added"]
+sh_dof_all | 35 | SH["diamond"]["stochastic"]["all points"]["dof"]
+run85_5 | 6.1 | RUN["85microrad"]["quantum light, no loss"]["5%"]["chi2"]
+run100_5 | 6.3 | RUN["100microrad"]["quantum light, no loss"]["5%"]["chi2"]
+run85_lim | 3.4 | 100*RUN["85microrad"]["error per run at which the calculation without loss is off by 3 sigma only"]
+run100_lim | 4.1 | 100*RUN["100microrad"]["error per run at which the calculation without loss is off by 3 sigma only"]
+si_shape_min | 197 | min(q["with loss"]["2 to 42 GeV"]["chi2, 0% per point added"] for n, q in SH.items() if n.startswith("silicon"))
+si_shape_dof | 43 | SH["silicon 6.2 mm, 85 microrad"]["with loss"]["2 to 42 GeV"]["dof"]
+si_shape_better | 5 | sum(all(q["with loss"][w]["chi2, 0% per point added"] < q["without loss"][w]["chi2, 0% per point added"] for w in ("2 to 42 GeV", "all points")) for n, q in SH.items() if n.startswith("silicon"))
+bg_pct | 89 | 100*BG["b"]
+bg_b | 0.889 | BG["b"]
+bg_q_up | 1.00 | BG["pair spectrometer"]["quantum"]["b +0.01"]["common height"]
+bg_q_down | 0.85 | BG["pair spectrometer"]["quantum"]["b -0.01"]["common height"]
+bg_cl_pct | 97 | 100*BG["pair spectrometer"]["classical"]["b that makes the common height 1"]
+bg_cl_beyond_min | 4 | min(q["beyond 3"] for k, q in BG["pair spectrometer"]["classical"].items() if k.startswith("b ") and "that" not in k)
+bg_cl_beyond_max | 4 | max(q["beyond 3"] for k, q in BG["pair spectrometer"]["classical"].items() if k.startswith("b ") and "that" not in k)
+ge50_chi | 0.24 | R3["ge_pairs_50GeV"]["chi"]

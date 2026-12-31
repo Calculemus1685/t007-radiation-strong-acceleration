@@ -1,0 +1,17 @@
+{
+ "crystal entries not drawn": 2,
+ "diamond, area under the plotted spectrum, percent of the beam energy": {
+  "no_reaction": 48.08420446875,
+  "LL": 19.6518575625,
+  "LL_with_G": 29.14207715625,
+  "stochastic": 30.14654690625,
+  "data": 28.522244034375
+ },
+ "silicon 2021, area under the plotted Landau-Lifshitz curve, percent of the beam energy": 5.242311597192075,
+ "SLC ring, loss per turn at 1.21 GeV from the soft-edge model, keV": 84.53898518072357,
+ "SLC ring, loss per turn, soft over hard edge": 0.8745294855708908,
+ "share of the energy of the table that the plotted curve holds": {
+  "diamond": 0.5802882747162484,
+  "silicon": 0.31204235697571875
+ }
+}

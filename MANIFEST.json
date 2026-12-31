@@ -1,0 +1,598 @@
+{
+ ".github/README.md": {
+  "bytes": 3327,
+  "sha256": "45e64c247a0d099ad382f2df0a3133668e2b8a701fc7f355f327ba1710abbb69"
+ },
+ ".gitignore": {
+  "bytes": 162,
+  "sha256": "6321b41b08202fe33cc9b347c34895d9cfdbad3d397ab46238523b448bd304d1"
+ },
+ "ASSUMPTIONS.md": {
+  "bytes": 13649,
+  "sha256": "801204079fa8b90360f4a0919b46c10ca6cf313c18cdda26a917bd6dd36eb593"
+ },
+ "DISCREPANCIES.md": {
+  "bytes": 18963,
+  "sha256": "a15f52c585a370599b891b979a8bef9ed7a4691c4aa03b81b5c2ee0c12d1182e"
+ },
+ "LICENSE": {
+  "bytes": 1103,
+  "sha256": "e80b312f2bdbee8e00ee575d992c12ad9f6d2085cad7021157d9f57ab47088db"
+ },
+ "METHOD.md": {
+  "bytes": 12073,
+  "sha256": "73a11d1b860f0c21da81f2c2ab6af79c2f2d503148f8ae015a4bdcbd7c04af63"
+ },
+ "OBJECTIONS.md": {
+  "bytes": 8967,
+  "sha256": "f7f81ff27324c1d6cd12f91b4ae462c7e82941fb0fd62a3e7f4e6711125c981b"
+ },
+ "README.md": {
+  "bytes": 4246,
+  "sha256": "a30f31655b856b28c9147a95f3c4503a032982cd416a3d1dccba8a378eef069f"
+ },
+ "code/arxiv_versions.py": {
+  "bytes": 974,
+  "sha256": "36fa1ec4195032d40e97049641b85dc2f37188ec9d548552a300ad92d3c0ba9c"
+ },
+ "code/build_table.py": {
+  "bytes": 10874,
+  "sha256": "92c60e96c0cc4d14bdc6e781b4b14af64a69157825b9bac8f58eca7050686b29"
+ },
+ "code/case_spectrum.py": {
+  "bytes": 2197,
+  "sha256": "ee6bc38c4b8f7c819d4791e2b553ac5693244bfa5657de420d23cea98f99bc11"
+ },
+ "code/check_coordinates.py": {
+  "bytes": 9910,
+  "sha256": "8fa95690bf1120b8922edd2df1743362b117300c241b09ce5168231b158fcc84"
+ },
+ "code/check_numbers.py": {
+  "bytes": 3340,
+  "sha256": "f0d82869585825cd654049587cbdcb7fb6c7995947204c20985616452bd1046f"
+ },
+ "code/check_sources.py": {
+  "bytes": 3737,
+  "sha256": "cd9df7d6466307a0a3428dc2a00d7a91ce3ffc3b817d95c6b229b8ab76cda778"
+ },
+ "code/compare.py": {
+  "bytes": 14344,
+  "sha256": "58a5a0d4b5ea9760f1c541f75d64a822616adf336d03e21e54223190544f0fc4"
+ },
+ "code/coordinates.py": {
+  "bytes": 4048,
+  "sha256": "0ada5f147b8af8dcd4f0fb2ace01b0842571c738e598bdfff312b74d8b36362a"
+ },
+ "code/crystal_loss.py": {
+  "bytes": 9223,
+  "sha256": "f859903832589e3f5d55f9ddff0b1c808e1fb8ec3a209f3d528aaabba5cb2716"
+ },
+ "code/draft_template.tex": {
+  "bytes": 70011,
+  "sha256": "468229657250035118a329f9915712da03e9c32f9e601dc06ea7c161b1a3e86d"
+ },
+ "code/fetch_literature.py": {
+  "bytes": 2820,
+  "sha256": "d799fc876f9647e2cf54ba66efb2ba4fbd660da64ef2277633351b4c25454692"
+ },
+ "code/heat_share.py": {
+  "bytes": 4375,
+  "sha256": "deb49897deabbf17e45f09757531fa4f1f29695284465d8569be15fe41794a0d"
+ },
+ "code/make_draft.py": {
+  "bytes": 16105,
+  "sha256": "6d71af97bb972a0b32dc13f5d824df9c77488a455a52a0266d9254d52020a9f3"
+ },
+ "code/make_figures.py": {
+  "bytes": 12062,
+  "sha256": "b999e025d0d1f8cac25e2194f93a7e8bd12c08a881e1827428af050b165c4adf"
+ },
+ "code/matched.py": {
+  "bytes": 8887,
+  "sha256": "9b49f40b67f51d084d9819b3c3b1b2185335b0aca5479de83594adddacc90467"
+ },
+ "code/paper_claims.txt": {
+  "bytes": 22068,
+  "sha256": "30841b280ea78dd8b2b264a469cddbd13fba843938632225bf79c7542be657cb"
+ },
+ "code/published_predictions.py": {
+  "bytes": 8275,
+  "sha256": "8e1707bd81da74bc081bbc14bf848f9cc2c7e46f2e6272c60ec100776cdbff2f"
+ },
+ "code/read_figures.py": {
+  "bytes": 8639,
+  "sha256": "acf536f5a39134229be588cd523a9b3f350577afa3456666fd5f7b394116ed74"
+ },
+ "code/second_reading.py": {
+  "bytes": 6392,
+  "sha256": "4c3694530830794452f6cec4344f0e8c0f5ed4978d108c6aa5d589cd0a382166"
+ },
+ "code/sources.csv": {
+  "bytes": 21594,
+  "sha256": "8484b931ca3cb3ce0d7dde2727cdc09cc26f5b904d99a1949361572c75928d48",
+  "columns": [
+   "key",
+   "url",
+   "file",
+   "what"
+  ],
+  "rows": 149
+ },
+ "code/variations.py": {
+  "bytes": 28550,
+  "sha256": "1247cfeae00865c1a982062fd2f31d8c3282424a7a110054fb1ed85f3c31cffd"
+ },
+ "data/arxiv_versions.json": {
+  "bytes": 2343,
+  "sha256": "beb79ebe5b473b616080c34255923a75c48008091ac0c5bcb55a0628b8e51774",
+  "keys": [
+   "stamps",
+   "no_stamp_found"
+  ]
+ },
+ "data/coordinates.json": {
+  "bytes": 1563,
+  "sha256": "f185a20b387605761a0689f5f771aaa729365ad9ba56fd306eb3f20491ca7c8b",
+  "keys": [
+   "scipy",
+   "alpha",
+   "definitions",
+   "critical_field_V_per_m",
+   "critical_field_T",
+   "proper_acceleration_at_chi_1_m_per_s2",
+   "power_at_chi_1_W",
+   "eta_rest_at_chi_1",
+   "G",
+   "chi_where_G_equals",
+   "check_small_chi_slope_over_55sqrt3_16"
+  ]
+ },
+ "data/crystal_inputs.json": {
+  "bytes": 3802,
+  "sha256": "851d003ad84f15116d9a4612449b372ade5ada8fb227c8898aa6e2a8da5fa0af",
+  "keys": [
+   "what",
+   "doyle_turner",
+   "crystals",
+   "published",
+   "psi1_microrad",
+   "beam_rms_microrad",
+   "axial"
+  ]
+ },
+ "data/download_log.json": {
+  "bytes": 53707,
+  "sha256": "f18ca9beaa82fe33ce9fadc325e33acfe9b6e49d43f7f6f9511cfd0d0a70c824",
+  "keys": [
+   "na43_kirsebom2001",
+   "suppression_epac08",
+   "lep_qs_epac2000",
+   "na63_spsc2022",
+   "na43_18304168",
+   "sps_ions_pac97",
+   "lep_qs_core",
+   "e144_bamber1999",
+   "penning_hanneke_thesis",
+   "mls_klein2008",
+   "review_fedotov2022",
+   "mls_klein_e08",
+   "mls_ibic2016",
+   "esrf_pol",
+   "review_gonoskov2021",
+   "e320_2024",
+   "slc_zfactory",
+   "slc_disruption",
+   "review_blackburn2020",
+   "review_dipiazza2012",
+   "na63_2020",
+   "na63_2019",
+   "na63_2018",
+   "na63_2012",
+   "na63_proposal2015",
+   "na43_1998",
+   "rindler2023",
+   "cole2018",
+   "poder2018",
+   "los2026",
+   "los_framework",
+   "laser2026_singleshot",
+   "laser2026_precision",
+   "newroute2026",
+   "theory_unc2025",
+   "altschul2009",
+   "lep2_energy",
+   "lep1_energy",
+   "tevatron_sr",
+   "lhc_ions_2010"
+  ]
+ },
+ "data/figures.json": {
+  "bytes": 8072,
+  "sha256": "cb949606cec288535e74b4126f7ed0fe5cba49a6c3d62bd81c6f1699c0ea7609",
+  "keys": [
+   "na63_2021_positrons",
+   "na63_2021_electrons",
+   "na63_2019",
+   "na63_2019_thin",
+   "na63_2018",
+   "na63_2012",
+   "tungsten_second_hand",
+   "tungsten_second_reading"
+  ]
+ },
+ "data/heat_inputs.json": {
+  "bytes": 4311,
+  "sha256": "057b8459b88a78c10c77ec9d9fb64711aa261107c0db2348c8739458cd15ef6a",
+  "keys": [
+   "what",
+   "source",
+   "current_A",
+   "distance_m",
+   "beryllium_um",
+   "runs",
+   "other_printed_W_per_m",
+   "attenuation"
+  ]
+ },
+ "data/measurements.json": {
+  "bytes": 110100,
+  "sha256": "243a2db12a72713a05b00f2069be7a2d821907645cc61408c051816a0070bccf",
+  "keys": [
+   "_about",
+   "entries",
+   "closed"
+  ]
+ },
+ "data/ring_model.json": {
+  "bytes": 517,
+  "sha256": "9f5487f3593457bad2c017fc6182840a4c0f51506dee859e506dc58dddfb2dc1",
+  "keys": [
+   "what",
+   "source",
+   "E_GeV",
+   "hard_edge",
+   "soft_edge",
+   "remark"
+  ]
+ },
+ "data/search_log.json": {
+  "bytes": 15277,
+  "sha256": "d107cefd03ddd7ec06159ef762c116dc9c5a0d34632c6b103c908cbf29d38494",
+  "keys": [
+   "_about",
+   "web",
+   "arXiv",
+   "INSPIRE"
+  ]
+ },
+ "data/uses.json": {
+  "bytes": 5746,
+  "sha256": "69ac10bdec394b0411e6795031d5c167c77fd0495f4741a5a0fe5d94ad7e8c2c",
+  "keys": [
+   "what",
+   "beam_beam",
+   "rings",
+   "pulsars",
+   "scattering"
+  ]
+ },
+ "paper/figures/diamond.png": {
+  "bytes": 92151,
+  "sha256": "7d689e035b0a96791c8840a5b1e55796fde05e09c08698264ecdb9e25a151f8b"
+ },
+ "paper/figures/map.png": {
+  "bytes": 81669,
+  "sha256": "1d9ec551fe7fba242e1614c9c7f6ebd31c943910ee2201c9aa7afbfcf58187e9"
+ },
+ "paper/figures/ratio.png": {
+  "bytes": 74044,
+  "sha256": "9a5f563c5797540633370c984eff7dadcb28e3af96849c3618a30721d33a2f7b"
+ },
+ "paper/figures/tune.png": {
+  "bytes": 25505,
+  "sha256": "adbe91a286ed413dea065cedcb39d65cfeaee0b9f948d4668cd6493bd9bcde5a"
+ },
+ "paper/paper.md": {
+  "bytes": 75504,
+  "sha256": "ef35038bf3261f91e0767f901f20eb68a6e9d5c0ae59898ffc3130189ee1a5a8"
+ },
+ "paper/paper.pdf": {
+  "bytes": 501801,
+  "sha256": "2e5f6b0e89bf152ff5f010dbb99896d24ba86b3b32f7169edcd42cdcd8fc5f12"
+ },
+ "paper/paper.tex": {
+  "bytes": 74598,
+  "sha256": "a960cdac4ac4770d3419062db3ffa3d9c7fb4a1f264913cfe1fbb933f6df4f70"
+ },
+ "paper.json": {
+  "bytes": 10666,
+  "sha256": "5313c0dc7433f2b44bca148db618c2f2cd251e35d96a1af1c2430486388abbe8",
+  "keys": [
+   "title",
+   "date",
+   "version_of",
+   "authors",
+   "produced_with",
+   "responsible_researcher",
+   "contact",
+   "repository",
+   "review",
+   "review_verdicts",
+   "field",
+   "further_fields",
+   "keywords",
+   "licence",
+   "method",
+   "environment",
+   "recompute",
+   "data",
+   "findings",
+   "not_included"
+  ]
+ },
+ "report/REPLY.md": {
+  "bytes": 15785,
+  "sha256": "500a6157bef51dfff50404299cc58314cb28d7440011f137679db73e086eaff1"
+ },
+ "results/case_spectrum.json": {
+  "bytes": 7080,
+  "sha256": "be8abfa705a7f5a21db55bedd2bd95f5ddf056bed3231180743b7d9b9f87dda8",
+  "keys": [
+   "source",
+   "x",
+   "y",
+   "data",
+   "columns",
+   "curves"
+  ]
+ },
+ "results/comparison.csv": {
+  "bytes": 57465,
+  "sha256": "1e430c6662453340bc79cb1c9fd694dae9451d69288387abaa997d8cabdecd81",
+  "columns": [
+   "id",
+   "table",
+   "group",
+   "quantity",
+   "class",
+   "chi",
+   "bin",
+   "sigma",
+   "approximation",
+   "R",
+   "R_error",
+   "how"
+  ],
+  "rows": 334
+ },
+ "results/comparison.json": {
+  "bytes": 105672,
+  "sha256": "6d9e8face89cc01177c893352bdabfb81904a60164cc49ea06707205b4539ad6",
+  "keys": [
+   "rows",
+   "gaps",
+   "uses",
+   "scattering",
+   "damping_sums",
+   "means_absolute",
+   "beyond_limit_absolute",
+   "tension_absolute",
+   "n_absolute_with_error",
+   "reach"
+  ]
+ },
+ "results/coordinate_checks.json": {
+  "bytes": 17802,
+  "sha256": "33ea448a01292ae4e84a1f100202069080750a977a3710e9be3d750ecbba5ee1",
+  "entries": 60
+ },
+ "results/crystal_loss.json": {
+  "bytes": 24527,
+  "sha256": "5f7fbbd07fa31ca75080f27e23db67d4aee1051d0a74cbd9549e6d385107f1e5",
+  "keys": [
+   "cases",
+   "step_check"
+  ]
+ },
+ "results/figure_readings.json": {
+  "bytes": 12038,
+  "sha256": "f0bd61388bb3ed5a6b436fad8162002fcddda15d9b4300efc0d80ad04482002d",
+  "keys": [
+   "na63_2021_positrons",
+   "na63_2021_electrons",
+   "na63_2019",
+   "na63_2019_thin",
+   "na63_2018",
+   "na63_2012",
+   "tungsten_second_hand",
+   "tungsten_second_reading"
+  ]
+ },
+ "results/figure_values.json": {
+  "bytes": 666,
+  "sha256": "c0c4174dd1c465b1e58cf4b5874b3873eaac6b7e0210e468119144f8c492fad0",
+  "keys": [
+   "crystal entries not drawn",
+   "diamond, area under the plotted spectrum, percent of the beam energy",
+   "silicon 2021, area under the plotted Landau-Lifshitz curve, percent of the beam energy",
+   "SLC ring, loss per turn at 1.21 GeV from the soft-edge model, keV",
+   "SLC ring, loss per turn, soft over hard edge",
+   "share of the energy of the table that the plotted curve holds"
+  ]
+ },
+ "results/heat_share.json": {
+  "bytes": 5664,
+  "sha256": "bea980c2540efff40195753ef76ecdcc4d8400c9ac572a950a5dd0f1e7e4e3cb",
+  "keys": [
+   "runs",
+   "share_printed_thickest_filter"
+  ]
+ },
+ "results/matched.json": {
+  "bytes": 14156,
+  "sha256": "575749dbd3d39709e950be88a985e43b7e89f2e84e42e1866dc0c7a3eeafe56e",
+  "keys": [
+   "rows",
+   "spectrum_check"
+  ]
+ },
+ "results/measurements.csv": {
+  "bytes": 66784,
+  "sha256": "8d05f5813ecb4d591c584cc78215fbefd309066985fee3396beaf142413e6681",
+  "columns": [
+   "id",
+   "table",
+   "group",
+   "place",
+   "year",
+   "particle",
+   "quantity",
+   "observable",
+   "unit",
+   "value",
+   "error",
+   "error_kind",
+   "prediction",
+   "prediction_from",
+   "R",
+   "R_error",
+   "class",
+   "reason",
+   "gamma",
+   "chi",
+   "chi_max",
+   "region",
+   "region_max",
+   "a_m_per_s2",
+   "eta_lab",
+   "eta_rest",
+   "a0",
+   "chi_from",
+   "source",
+   "page",
+   "second_hand",
+   "own_evaluation",
+   "note"
+  ],
+  "rows": 106
+ },
+ "results/measurements.json": {
+  "bytes": 145767,
+  "sha256": "1b4785c19c0e75df0897e688405d6fa62745656f630a6d5b01f6a1e8c8e2961d",
+  "keys": [
+   "entries",
+   "closed"
+  ]
+ },
+ "results/paper_numbers.json": {
+  "bytes": 48330,
+  "sha256": "7969361f0c1c070b77ce37054291dededa25dd8f859939f794cdb6b77079ec9e",
+  "keys": [
+   "Ec_electron",
+   "Bc_electron",
+   "a_chi1_electron",
+   "a_chi1_proton",
+   "eta_rest_chi1",
+   "G_0.001",
+   "G_0.01",
+   "G_0.1",
+   "G_1",
+   "G_10",
+   "chi_G99",
+   "chi_G90",
+   "chi_G50",
+   "entries",
+   "entries_main",
+   "entries_second",
+   "closed",
+   "class_A",
+   "class_B",
+   "class_C",
+   "class_D",
+   "class_A_error",
+   "class_A_groups",
+   "A_chi_min",
+   "A_chi_max",
+   "A_gamma_max",
+   "A_eta_max",
+   "B_chi_min",
+   "B_chi_max",
+   "energy_n",
+   "energy_R",
+   "energy_err",
+   "energy3_R",
+   "energy3_err",
+   "energy3_biggs_R",
+   "heat_biggs_15",
+   "surf_tungsten",
+   "hl_n",
+   "hl_R",
+   "hl_err"
+  ]
+ },
+ "results/published_predictions.json": {
+  "bytes": 2020,
+  "sha256": "f4d09fbf58d779cea888d86f7579f8dc44f02e5fdcbc6daafffcd03e842a8e9a",
+  "keys": [
+   "beam_beam",
+   "laser"
+  ]
+ },
+ "results/ranges_of_use.json": {
+  "bytes": 9043,
+  "sha256": "0f57cca5106697ef0e9178aaf9651ec2bfe962f48fe38ef010ff4259a7c154ed",
+  "keys": [
+   "ranges",
+   "scattering"
+  ]
+ },
+ "results/second_reading.json": {
+  "bytes": 9782,
+  "sha256": "1b4d56d668271e8bd59d318c64e4fdd4dd3006b5f2716bbfdae614f58cb46344",
+  "entries": 7
+ },
+ "results/silicon_spectra.json": {
+  "bytes": 19447,
+  "sha256": "a173fb93aa3dd96d4c2a301942cf1ae0a5b67450b5fea7ad98314267f753aa98",
+  "keys": [
+   "source",
+   "columns",
+   "spectra"
+  ]
+ },
+ "results/source_checks.json": {
+  "bytes": 6352,
+  "sha256": "3528f049159c864a02039fb1b261d0025206ae82e1d18c2eb439b2aad86b6b68",
+  "entries": 49
+ },
+ "results/variations.json": {
+  "bytes": 145442,
+  "sha256": "936fa50e9e740b804b4521fe7f5fd8f601728992ff00ef51077be863b5d5fb63",
+  "keys": [
+   "base",
+   "cases",
+   "O1_stability_fixed",
+   "damping",
+   "class_B",
+   "power_change_per_change_of_chi",
+   "sps_error_from_two_pressures",
+   "classical_formula_in_II_and_III",
+   "FCC-ee 175 GeV over highest absolute test",
+   "quantum_correction_at",
+   "uses_gamma",
+   "uses_eta"
+  ]
+ },
+ "review/reply.md": {
+  "bytes": 15785,
+  "sha256": "500a6157bef51dfff50404299cc58314cb28d7440011f137679db73e086eaff1"
+ },
+ "review/review-2.md": {
+  "bytes": 11608,
+  "sha256": "cca1c8572c5c82c96a8af1d5d07c230766e7f44829cbe3470b080ad89f037e40"
+ },
+ "review/review.md": {
+  "bytes": 9874,
+  "sha256": "c719632aaf7c54806425eac8164955e640722b8da242c7dd0b92b8080dd7efb2"
+ }
+}

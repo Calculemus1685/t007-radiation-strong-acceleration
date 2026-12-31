@@ -1,0 +1,471 @@
+{
+ "na63_2021_positrons": {
+  "source": "na63_verif2021, Fig. 2, p. 5 (PDF page 6); 50 GeV positrons, silicon (110), 6.2 mm, entry angle below 30 microrad",
+  "readings": [
+   {
+    "panel": "6.2 mm",
+    "points": 44,
+    "photon_energy_GeV": [
+     0.4983307148468188,
+     49.49675962293794
+    ],
+    "measured_sum": 0.4362382743698577,
+    "measured_stat_error": 0.009108135627490627,
+    "ratio": {
+     "LL": {
+      "R": 1.0318643792718527,
+      "stat": 0.01985065923112277,
+      "R_below_15_GeV": 0.9539763291524999
+     },
+     "no_reaction": {
+      "R": 0.7510288476332863,
+      "stat": 0.01579700707846456,
+      "R_below_15_GeV": 0.6628545478689405
+     }
+    }
+   }
+  ]
+ },
+ "na63_2021_electrons": {
+  "source": "na63_verif2021, Fig. 3, p. 6 (PDF page 7); 80 GeV electrons, diamond <100>, 1.5 mm, entry angle below 35 microrad",
+  "readings": [
+   {
+    "panel": "1.5 mm",
+    "points": 36,
+    "photon_energy_GeV": [
+     0.4848484848484868,
+     75.93939393939395
+    ],
+    "measured_sum": 15.25536571187353,
+    "measured_stat_error": 0.2643562370589105,
+    "ratio": {
+     "LL": {
+      "R": 1.4579392831201843,
+      "stat": 0.025264248004624474
+     },
+     "no_reaction": {
+      "R": 0.5973431274966504,
+      "stat": 0.010351202612934426
+     },
+     "LL_with_G": {
+      "R": 0.9836382606828176,
+      "stat": 0.01704520980568132
+     },
+     "stochastic": {
+      "R": 0.9513767626506475,
+      "stat": 0.016486158755529834
+     }
+    }
+   }
+  ]
+ },
+ "na63_2019": {
+  "source": "na63_2019, Fig. 4, p. 4; 50 GeV positrons, silicon (110)",
+  "readings": [
+   {
+    "panel": "6.2 mm, 100 microrad",
+    "points": 55,
+    "photon_energy_GeV": [
+     0.4569091735245103,
+     49.55571262684909
+    ],
+    "measured_sum": 0.7266411025247708,
+    "measured_stat_error": 0.008545361945679635,
+    "ratio": {
+     "stochastic_beyond_LCFA": {
+      "R": 0.8906843072437919,
+      "stat": 0.010437977431493196,
+      "R_below_15_GeV": 0.9722896337954638
+     },
+     "no_reaction": {
+      "R": 0.7115618465088385,
+      "stat": 0.008338831654005938,
+      "R_below_15_GeV": 0.7827305096540552
+     },
+     "stochastic_LCFA": {
+      "R": 1.338506003513264,
+      "stat": 0.015686024041249306,
+      "R_below_15_GeV": 1.3511166861274528
+     }
+    }
+   },
+   {
+    "panel": "2.0 mm, 100 microrad",
+    "points": 55,
+    "photon_energy_GeV": [
+     0.4670066138234014,
+     49.540566466400755
+    ],
+    "measured_sum": 0.9318419592397958,
+    "measured_stat_error": 0.008097830567823944,
+    "ratio": {
+     "stochastic_beyond_LCFA": {
+      "R": 0.9315266274932026,
+      "stat": 0.008095090293004542,
+      "R_below_15_GeV": 1.0273261786656018
+     },
+     "no_reaction": {
+      "R": 0.8570321835613844,
+      "stat": 0.007447723666912436,
+      "R_below_15_GeV": 0.9527676447275856
+     },
+     "stochastic_LCFA": {
+      "R": 1.2809940470982468,
+      "stat": 0.011132008651182962,
+      "R_below_15_GeV": 1.2292964994729771
+     }
+    }
+   },
+   {
+    "panel": "6.2 mm, 85 microrad",
+    "points": 55,
+    "photon_energy_GeV": [
+     0.4569091735245103,
+     49.55571262684909
+    ],
+    "measured_sum": 0.494962300412931,
+    "measured_stat_error": 0.004924507956919946,
+    "ratio": {
+     "stochastic_beyond_LCFA": {
+      "R": 0.8142251922720151,
+      "stat": 0.008075529931353081,
+      "R_below_15_GeV": 0.849588907231529
+     },
+     "no_reaction": {
+      "R": 0.642443125830367,
+      "stat": 0.006371786013348923,
+      "R_below_15_GeV": 0.6761732048792859
+     },
+     "stochastic_LCFA": {
+      "R": 1.2326348756875658,
+      "stat": 0.01222534002573473,
+      "R_below_15_GeV": 1.2333785331259088
+     }
+    }
+   },
+   {
+    "panel": "4.2 mm, 85 microrad",
+    "points": 55,
+    "photon_energy_GeV": [
+     0.4670066138234014,
+     49.540566466400755
+    ],
+    "measured_sum": 0.5475509704543502,
+    "measured_stat_error": 0.005309321389796657,
+    "ratio": {
+     "stochastic_beyond_LCFA": {
+      "R": 0.8313731154763355,
+      "stat": 0.008061399400384034,
+      "R_below_15_GeV": 0.9112597974212907
+     },
+     "no_reaction": {
+      "R": 0.6988773861328925,
+      "stat": 0.0067766561567073275,
+      "R_below_15_GeV": 0.7682459139344927
+     },
+     "stochastic_LCFA": {
+      "R": 1.2272270167606112,
+      "stat": 0.011899791986153875,
+      "R_below_15_GeV": 1.2111969576449368
+     }
+    }
+   }
+  ]
+ },
+ "na63_2019_thin": {
+  "source": "na63_2019, Fig. 3, p. 3; 50 GeV positrons, silicon (110), 1.1 mm",
+  "readings": [
+   {
+    "panel": "1.1 mm, 85 microrad",
+    "points": 51,
+    "photon_energy_GeV": [
+     0.4417780201799848,
+     49.55549495500409
+    ],
+    "measured_sum": 0.7021657473777146,
+    "measured_stat_error": 0.011550334389157098,
+    "ratio": {
+     "stochastic_beyond_LCFA": {
+      "R": 0.8126002100229501,
+      "stat": 0.012857523675524432,
+      "R_below_15_GeV": 0.8570078768958475
+     },
+     "no_reaction": {
+      "R": 0.774510290310975,
+      "stat": 0.012254838568561792,
+      "R_below_15_GeV": 0.8161312790482177
+     },
+     "stochastic_LCFA": {
+      "R": 1.0770666757221552,
+      "stat": 0.017042095377781025,
+      "R_below_15_GeV": 1.0700881347844788
+     }
+    }
+   }
+  ]
+ },
+ "na63_2018": {
+  "source": "na63_2018, Fig. 3, p. 11; 178.2 GeV positrons, silicon <111>",
+  "readings": [
+   {
+    "panel": "3.8 mm",
+    "points": 149,
+    "photon_energy_GeV": [
+     0.9974353256021463,
+     148.99935860838534
+    ],
+    "measured_sum": 641.4443971495374,
+    "measured_stat_error": null,
+    "ratio": {
+     "stochastic": {
+      "R": 0.9433356816464726
+     },
+     "no_reaction_quantum": {
+      "R": 0.5314830586713203
+     },
+     "LL_with_G_classical_spectrum": {
+      "R": 0.6897411443130727
+     },
+     "LL": {
+      "R": 1.067341024787407
+     }
+    }
+   },
+   {
+    "panel": "10 mm",
+    "points": 149,
+    "photon_energy_GeV": [
+     1.0064892109851726,
+     148.9946599825632
+    ],
+    "measured_sum": 260.0361702700752,
+    "measured_stat_error": null,
+    "ratio": {
+     "stochastic": {
+      "R": 1.2344715795273442
+     },
+     "no_reaction_quantum": {
+      "R": 0.7022146741232046
+     },
+     "LL_with_G_classical_spectrum": {
+      "R": 1.0677947730797208
+     },
+     "LL": {
+      "R": 1.4895493592821079
+     }
+    }
+   }
+  ]
+ },
+ "na63_2012": {
+  "source": "na63_2012, Fig. 10, p. 10; electrons, germanium <110>, 0.2 mm",
+  "readings": [
+   {
+    "panel": "pair spectrometer",
+    "x": "electron energy, GeV",
+    "y": "radiated energy over that of the unaligned crystal, above 18 GeV (3 GeV at 10 and 20 GeV)",
+    "rows": [
+     {
+      "x": 10.03380662609871,
+      "value": 2.6618745295990363,
+      "error": 3.7765995851186838,
+      "error_up": 4.8917922322862974,
+      "error_down": 2.6614069379510705,
+      "error_down_cut_by_axis": true,
+      "theory": 0.06109375550325005
+     },
+     {
+      "x": 19.950416948388543,
+      "value": 4.700779640256709,
+      "error": 1.9471472692647744,
+      "error_up": 1.9564926851190663,
+      "error_down": 1.9378018534104822,
+      "error_down_cut_by_axis": false,
+      "theory": 2.37846536178872
+     },
+     {
+      "x": 49.97070092404778,
+      "value": 3.3967731896391746,
+      "error": 0.7566483030674012,
+      "error_up": 0.762071944007022,
+      "error_down": 0.7512246621277803,
+      "error_down_cut_by_axis": false,
+      "theory": 2.853225322066531
+     },
+     {
+      "x": 100.0045075501465,
+      "value": 10.931912361321206,
+      "error": 1.138957614092365,
+      "error_up": 1.1329511087189275,
+      "error_down": 1.1449641194658042,
+      "error_down_cut_by_axis": false,
+      "theory": 10.490872561549821
+     },
+     {
+      "x": 120.01803020058597,
+      "value": 10.686355087541337,
+      "error": 0.7053726246344256,
+      "error_up": 0.7020945485873433,
+      "error_down": 0.7086507006815062,
+      "error_down_cut_by_axis": false,
+      "theory": 12.273180094199894
+     },
+     {
+      "x": 150.03831417624522,
+      "value": 12.826360903101087,
+      "error": 1.8440645582534199,
+      "error_up": 1.8538276570567085,
+      "error_down": 1.8343014594501312,
+      "error_down_cut_by_axis": false,
+      "theory": 14.178882572262381
+     }
+    ]
+   },
+   {
+    "panel": "lead glass",
+    "x": "electron energy, GeV",
+    "y": "radiated energy over that of the unaligned crystal, above 2 GeV",
+    "rows": [
+     {
+      "x": 10.03380662609871,
+      "value": 2.1623912800889906,
+      "error": 1.4104795823981486,
+      "error_up": 1.4087761687309799,
+      "error_down": 1.4121829960653172,
+      "error_down_cut_by_axis": false,
+      "theory": 0.5761531660291492
+     },
+     {
+      "x": 19.950416948388543,
+      "value": 4.934856677412001,
+      "error": 0.9917725158130981,
+      "error_up": 1.0018994267844228,
+      "error_down": 0.9816456048417734,
+      "error_down_cut_by_axis": false,
+      "theory": 3.8912304276853504
+     },
+     {
+      "x": 49.97070092404778,
+      "value": 7.172227213121926,
+      "error": 0.5730654424267128,
+      "error_up": 0.5721956937678252,
+      "error_down": 0.5739351910856003,
+      "error_down_cut_by_axis": false,
+      "theory": 10.111366897460817
+     },
+     {
+      "x": 100.0045075501465,
+      "value": 11.417548109015652,
+      "error": 0.7712605454669132,
+      "error_up": 0.7790911890867811,
+      "error_down": 0.7634299018470436,
+      "error_down_cut_by_axis": false,
+      "theory": 15.178876787179055
+     },
+     {
+      "x": 120.01803020058597,
+      "value": 10.818580181343291,
+      "error": 0.41870706658505075,
+      "error_up": 0.4232157106515384,
+      "error_down": 0.4141984225185613,
+      "error_down_cut_by_axis": false,
+      "theory": 16.843156309840772
+     },
+     {
+      "x": 150.03831417624522,
+      "value": 12.900275225123563,
+      "error": 1.7486864925525394,
+      "error_up": 1.7506888638378744,
+      "error_down": 1.7466841212672062,
+      "error_down_cut_by_axis": false,
+      "theory": 18.98369223023442
+     }
+    ]
+   }
+  ]
+ },
+ "tungsten_second_hand": {
+  "source": "baier_2006, Fig. 2(a), p. 10; data of Kirsebom et al. 2001 (closed), electrons, tungsten <111>, 0.2 mm",
+  "readings": [
+   {
+    "panel": "tungsten",
+    "x": "electron energy, GeV",
+    "y": "enhancement of the radiated energy",
+    "rows": [
+     {
+      "x": 35.01717985991808,
+      "value": 5.899466819322709,
+      "error": 0.4994008332669315,
+      "theory": 6.445462522487826
+     },
+     {
+      "x": 70.03766353905114,
+      "value": 6.498873879482073,
+      "error": 0.9996420567729083,
+      "theory": 7.210307008531136
+     },
+     {
+      "x": 110.01387604070307,
+      "value": 8.098903447808766,
+      "error": 0.6003875115537864,
+      "theory": 7.585086925585811
+     },
+     {
+      "x": 148.9989427778512,
+      "value": 7.799725160956175,
+      "error": 0.40023499840637555,
+      "theory": 7.793912473306776
+     },
+     {
+      "x": 242.99259944495836,
+      "value": 8.499208479482071,
+      "error": 0.4994008332669315,
+      "theory": 8.0231984561753
+     }
+    ]
+   }
+  ]
+ },
+ "tungsten_second_reading": {
+  "source": "beamstr_trust2009, Fig. 3, printed p. 6 (PDF p. 7); same data and theory as tungsten_second_hand, drawn independently",
+  "readings": [
+   {
+    "panel": "tungsten",
+    "x": "electron energy, GeV",
+    "y": "enhancement of the radiated energy",
+    "rows": [
+     {
+      "x": 34.929281345565734,
+      "value": 5.896699392319663,
+      "error": 0.49918209028281746,
+      "theory": 6.412510198998486
+     },
+     {
+      "x": 70.00191131498471,
+      "value": 6.497522130933641,
+      "error": 0.9983641376513028,
+      "theory": 7.200176375690757
+     },
+     {
+      "x": 109.94839449541283,
+      "value": 8.096558670063247,
+      "error": 0.6006724014783029,
+      "theory": 7.5815458826316
+     },
+     {
+      "x": 149.03478593272172,
+      "value": 7.800357213318176,
+      "error": 0.3976917299112612,
+      "theory": 7.809191030568373
+     },
+     {
+      "x": 242.9759174311926,
+      "value": 8.502670343664168,
+      "error": 0.4991820546531258,
+      "theory": 8.03038231529474
+     }
+    ]
+   }
+  ]
+ }
+}

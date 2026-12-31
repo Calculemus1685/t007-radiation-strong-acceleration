@@ -1,0 +1,86 @@
+{
+ "beam_beam": {
+  "source": "slc_zfactory, Table 2",
+  "rows": {
+   "SLC": {
+    "lum_weighted_MeV": 21.79335577613558,
+    "whole_bunch_MeV": 26.705580804336034,
+    "disruption_x_y": [
+     0.6606568959364694,
+     1.4571738302387982
+    ],
+    "chi_max": 0.002930152529205429,
+    "printed_MeV": 49
+   },
+   "NLC-90": {
+    "lum_weighted_MeV": 107.78359337358732,
+    "whole_bunch_MeV": 134.6685673001879,
+    "disruption_x_y": [
+     0.1739903323556779,
+     14.206251148288972
+    ],
+    "chi_max": 0.022480311722195178,
+    "printed_MeV": 125
+   },
+   "NLC-90 (low)": {
+    "lum_weighted_MeV": 12.67441988288149,
+    "whole_bunch_MeV": 15.905547787087619,
+    "disruption_x_y": [
+     0.019489464597064292,
+     4.773924362284486
+    ],
+    "chi_max": 0.0076455570432561685,
+    "printed_MeV": 18
+   },
+   "TESLA-90": {
+    "lum_weighted_MeV": 37.67236422538456,
+    "whole_bunch_MeV": 47.25247690008233,
+    "disruption_x_y": [
+     0.2979156621590542,
+     33.30798360747535
+    ],
+    "chi_max": 0.007312725753140175,
+    "printed_MeV": 44
+   },
+   "TESLA-90 (low)": {
+    "lum_weighted_MeV": 4.295324695142662,
+    "whole_bunch_MeV": 5.398076208782922,
+    "disruption_x_y": [
+     0.03329853415739198,
+     11.168667889054076
+    ],
+    "chi_max": 0.0024748615989301334,
+    "printed_MeV": 1
+   }
+  }
+ },
+ "laser": {
+  "source": "poder2018, eq. 1 and p. 10: gamma 4000, a0 10, 42 fs, 'about 40%'",
+  "their_formula": 0.39227515136281843,
+  "gamma_4000_LL": {
+   "loss": 0.3922791416517595,
+   "chi_peak": 0.19436277320106754
+  },
+  "gamma_4000_LL_with_G": {
+   "loss": 0.27668040468838584,
+   "chi_peak": 0.2114020755338566
+  },
+  "gamma_2348_LL": {
+   "loss": 0.27481414616264255,
+   "chi_peak": 0.12403946330122678
+  },
+  "gamma_2348_LL_with_G": {
+   "loss": 0.2083521087678829,
+   "chi_peak": 0.12948201181953437
+  },
+  "peak_after_GeV": {
+   "LL": 0.8702230246048289,
+   "LL_with_G": 0.9499774694785404
+  },
+  "peak_after_printed_GeV": {
+   "LL": 0.78,
+   "LL_with_G": 0.9,
+   "measured": 0.96
+  }
+ }
+}
